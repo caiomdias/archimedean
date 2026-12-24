@@ -4,7 +4,7 @@ export interface OcrLine {
   poly: [number, number][];
 }
 
-const STAT = /\d\s?%|^[x×]?\d*[.,]\d+\s*[A-Za-z]/;
+const STAT = /\d\s?%|^[x×+-]?\d*[.,]\d+\s*[A-Za-z]/;
 const LETTERS = /[A-Za-z]/g;
 
 const xs = (line: OcrLine) => line.poly.map(([x]) => x);
@@ -36,4 +36,11 @@ export function cleanOcr(lines: OcrLine[]): string {
     .filter(({ text }) => (text.match(LETTERS)?.length ?? 0) >= 4 || STAT.test(text))
     .map(({ text }) => cleanLine(text))
     .join('\n');
+}
+
+/** Troca o nome lido, que pode ter letra errada, pelo da arma reconhecida. */
+export function withWeaponName(read: string, weapon: string): string {
+  const lines = read.split('\n');
+  const first = lines.findIndex((l) => STAT.test(l));
+  return [weapon, ...lines.slice(Math.max(first, 0))].join(' ');
 }

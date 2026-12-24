@@ -3,6 +3,7 @@ import { useEffect, useEffectEvent, useRef, useState, type MouseEvent } from 're
 import { Combobox } from '../../../components/ui/Combobox.tsx';
 import { useI18n } from '../../../i18n/index.ts';
 import { WEAPONS } from '../data/weapons.ts';
+import { withWeaponName } from '../ocr/cleanOcr.ts';
 import { readImage } from '../ocr/readImage.ts';
 import { interpret, type Interpretation } from '../utils/interpret.ts';
 import type { RivenSession } from './RivensPage.tsx';
@@ -53,7 +54,8 @@ export function RivenInput({ session, onOpen, large }: Props) {
       if (found?.reading?.draft.length) {
         if (printUrl) URL.revokeObjectURL(printUrl);
         printUrl = URL.createObjectURL(file);
-        open(found, read.replace(/\s+/g, ' '), printUrl);
+        // Arma suposta: o texto lido fica como veio, para a pessoa ver o que não bateu.
+        open(found, found.reading.weaponAssumed ? read.replace(/\s+/g, ' ') : withWeaponName(read, found.weapon.name), printUrl);
         return;
       }
       setNotice(t.input.imageEmpty);

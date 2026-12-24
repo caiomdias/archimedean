@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { WEAPONS } from '../data/weapons.ts';
 import { interpret } from '../utils/interpret.ts';
-import { cleanOcr, type OcrLine } from './cleanOcr.ts';
+import { cleanOcr, withWeaponName, type OcrLine } from './cleanOcr.ts';
 
 const line = (text: string, x: number, y: number, width = 200): OcrLine => ({
   text,
@@ -43,5 +43,19 @@ describe('cleanOcr', () => {
   it('print sem atributo não quebra', () => {
     expect(cleanOcr([line('Qual é o seu Riven?', 300, 100)])).toBe('Qual é o seu Riven?');
     expect(cleanOcr([])).toBe('');
+  });
+});
+
+describe('withWeaponName', () => {
+  it('troca o nome lido errado e o texto continua legível', () => {
+    const text = withWeaponName('Dual/iciss Vexi-\nmantitox\n+8,4% Toxin\nx1,04 Damage to Corpus', 'Dual Viciss');
+    expect(text).toBe('Dual Viciss +8,4% Toxin x1,04 Damage to Corpus');
+    const found = interpret(text, WEAPONS, null)[0]!;
+    expect(found.weapon.name).toBe('Dual Viciss');
+    expect(found.reading!.draft).toHaveLength(2);
+  });
+
+  it('não perde Alcance no começo, que não tem %', () => {
+    expect(withWeaponName('Tenet Agendus Toxi-\nloctinus\n+0,2 Range\n-17% Impact', 'Tenet Agendus')).toBe('Tenet Agendus +0,2 Range -17% Impact');
   });
 });
