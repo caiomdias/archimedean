@@ -1,0 +1,70 @@
+import type { EntryIssue } from '../features/rivens/utils/draft.ts';
+import type { Reason, Verdict } from '../features/rivens/utils/triage.ts';
+
+export type Lang = 'pt' | 'en';
+
+const pt = {
+  locale: 'pt-BR',
+  nav: { main: 'Módulos', rivens: 'Rivens', farm: 'Farm e craft', syndicates: 'Sindicatos', liches: 'Liches e Coda', market: 'Mercado', soon: 'Em breve', collapse: 'Recolher menu', expand: 'Expandir menu' },
+  topbar: { search: 'Buscar arma', noWeapon: 'Nenhuma arma com esse nome', language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
+  empty: { title: 'Qual é a arma do Riven?', body: 'Digite o nome na busca. A decisão aparece na hora, antes de preencher os atributos.' },
+  verdict: { keep: 'Guardar ou vender', 'god-roll-only': 'Só com roll excelente', transmute: 'Pode transmutar' } satisfies Record<Verdict, string>,
+  reason: {
+    incarnon: 'A arma tem Incarnon.',
+    'high-price': 'Preço alto mesmo sem reroll.',
+    'mid-price': 'Preço mediano: o valor está no roll.',
+    'low-price': 'Vale pouco sem reroll.',
+    'thin-data': 'Poucas trocas na semana, então o preço pode enganar.',
+    'no-data': 'Sem troca registrada na semana. Confira o mercado antes de se desfazer.',
+    'excellent-roll': 'Este roll é excelente e sobe a decisão um nível.',
+  } satisfies Record<Reason, string>,
+  transmuteCost: 'Junte 4 Rivens e 1 Riven Transmuter para gerar um velado.',
+  price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana de trocas no PC, semana publicada em ${d}` },
+  attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
+  card: {
+    pick: 'Escolha os atributos do Riven na lista.', one: 'Um Riven tem pelo menos 2 atributos positivos.', twoNegatives: 'Um Riven tem no máximo 1 atributo negativo. Confira os sinais.',
+    incomplete: 'Estes valores são de um Riven com mais atributos. Adicione o que falta.',
+    reads: (c: string) => `Lendo como ${c}`, rank0: 'Valores de rank 0', value: 'Valor de', remove: 'Remover', clear: 'Limpar atributos', negative: 'Negativo', to: 'a',
+    score: 'Nota do roll', pending: 'Preencha todos os valores para ver a nota.', fix: 'Corrija os valores marcados para ver a nota.', harmless: 'Negativo inofensivo',
+  },
+  issue: {
+    'invalid-number': 'Digite só o número, como 95.5.',
+    'cannot-be-negative': 'Este atributo nunca é negativo.',
+    'out-of-range': 'Fora do possível. Confira o valor ou se falta um atributo.',
+  } satisfies Record<EntryIssue, string>,
+};
+
+export type Messages = typeof pt;
+
+const en: Messages = {
+  locale: 'en-US',
+  nav: { main: 'Modules', rivens: 'Rivens', farm: 'Farm & craft', syndicates: 'Syndicates', liches: 'Liches & Coda', market: 'Market', soon: 'Soon', collapse: 'Collapse menu', expand: 'Expand menu' },
+  topbar: { search: 'Search weapon', noWeapon: 'No weapon with that name', language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
+  empty: { title: 'Which weapon is the Riven for?', body: 'Type its name in the search. The verdict shows right away, before you fill in any stats.' },
+  verdict: { keep: 'Keep or sell', 'god-roll-only': 'Only with a great roll', transmute: 'Safe to transmute' },
+  reason: {
+    incarnon: 'The weapon has an Incarnon form.',
+    'high-price': 'High price even unrolled.',
+    'mid-price': 'Average price: the value is in the roll.',
+    'low-price': 'Worth little unrolled.',
+    'thin-data': 'Few trades this week, so the price may mislead.',
+    'no-data': 'No trades recorded this week. Check the market before letting it go.',
+    'excellent-roll': 'This roll is excellent and raises the verdict one level.',
+  },
+  transmuteCost: 'Combine 4 Rivens and 1 Riven Transmuter for a veiled one.',
+  price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades, week published ${d}` },
+  attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
+  card: {
+    pick: 'Pick the Riven stats from the list.', one: 'A Riven has at least 2 positive stats.', twoNegatives: 'A Riven has at most 1 negative stat. Check the signs.',
+    incomplete: 'These values belong to a Riven with more stats. Add the missing one.',
+    reads: (c) => `Reading as ${c}`, rank0: 'Rank 0 values', value: 'Value of', remove: 'Remove', clear: 'Clear stats', negative: 'Negative', to: 'to',
+    score: 'Roll score', pending: 'Fill in every value to see the score.', fix: 'Fix the marked values to see the score.', harmless: 'Harmless negative',
+  },
+  issue: {
+    'invalid-number': 'Type just the number, like 95.5.',
+    'cannot-be-negative': 'This stat is never negative.',
+    'out-of-range': 'Not possible. Check the value or whether a stat is missing.',
+  },
+};
+
+export const MESSAGES: Record<Lang, Messages> = { pt, en };

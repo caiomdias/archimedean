@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/saira/wdth.css';
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --void: #1b1628;
+  --veil: #262038;
+  --veil-high: #342c4c;
+  --line: #4a4068;
+  --ink: #f0ecfa;
+  --ink-soft: #b9b0d0;
+  --riven: #bda3f7;
+  --keep: #63d694;
+  --hold: #f2bd55;
+  --burn: #ff8277;
+  --on-verdict: #16111f;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --void: #e9e4f4;
+  --veil: #f8f6fd;
+  --veil-high: #ddd5ee;
+  --line: #b5a8d3;
+  --ink: #241b3a;
+  --ink-soft: #5a4f78;
+  --riven: #6540b8;
+  --keep: #14713e;
+  --hold: #865600;
+  --burn: #b3261e;
+  --on-verdict: #ffffff;
+}
+
+@theme inline {
+  --font-sans: 'Saira Variable', system-ui, sans-serif;
+  --color-void: var(--void);
+  --color-veil: var(--veil);
+  --color-veil-high: var(--veil-high);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-riven: var(--riven);
+  --color-keep: var(--keep);
+  --color-hold: var(--hold);
+  --color-burn: var(--burn);
+  --color-on-verdict: var(--on-verdict);
+}
+
+@layer base {
+  body {
+    background: var(--void);
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--riven);
+    outline-offset: 2px;
+  }
+}
+
+/* Silhueta de carta de mod: topo recortado, como no jogo. */
+@utility mod-card {
+  clip-path: polygon(0 1.25rem, 1.25rem 0, calc(100% - 1.25rem) 0, 100% 1.25rem, 100% 100%, 0 100%);
+}
+
+@utility condensed {
+  font-stretch: 82%;
+}
