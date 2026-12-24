@@ -1,0 +1,9001 @@
+{
+ "generatedAt": "2026-12-24T11:54:33.422Z",
+ "pricesAt": "2026-12-21T01:00:03.000Z",
+ "platform": "pc",
+ "weapons": [
+  {
+   "slug": "acceltra",
+   "name": "Acceltra",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 70,
+    "min": 10,
+    "max": 300,
+    "stddev": 28.47,
+    "pop": 21
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 2,
+    "max": 3000,
+    "stddev": 333.4,
+    "pop": 22
+   }
+  },
+  {
+   "slug": "ack_and_brunt",
+   "name": "Ack & Brunt",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 20,
+    "min": 3,
+    "max": 88,
+    "stddev": 16.35,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 25,
+    "max": 3000,
+    "stddev": 1122.68,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "acrid",
+   "name": "Acrid",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 15,
+    "min": 2,
+    "max": 1200,
+    "stddev": 442.59,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 20,
+    "max": 40,
+    "stddev": 10,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "aegrit",
+   "name": "Aegrit",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.37,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 500,
+    "stddev": 154.12,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "aeolak",
+   "name": "Aeolak",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 1500,
+    "stddev": 264.41,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 10,
+    "max": 200,
+    "stddev": 75.22,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "afentis",
+   "name": "Afentis",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 513,
+    "stddev": 49.56,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 5,
+    "max": 1500,
+    "stddev": 285.24,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "afuris",
+   "name": "Afuris",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 300,
+    "stddev": 71.74,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 15,
+    "max": 420,
+    "stddev": 136.75,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akarius",
+   "name": "Akarius",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 400,
+    "min": 10,
+    "max": 2400,
+    "stddev": 110.98,
+    "pop": 53
+   },
+   "rerolled": {
+    "median": 439,
+    "min": 3,
+    "max": 4000,
+    "stddev": 331.64,
+    "pop": 100
+   }
+  },
+  {
+   "slug": "akaten",
+   "name": "Akaten",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 299,
+    "min": 20,
+    "max": 500,
+    "stddev": 94.55,
+    "pop": 20
+   },
+   "rerolled": {
+    "median": 400,
+    "min": 5,
+    "max": 4500,
+    "stddev": 639.09,
+    "pop": 12
+   }
+  },
+  {
+   "slug": "akbolto",
+   "name": "Akbolto",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.36,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 1000,
+    "stddev": 309.86,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 72.5,
+    "min": 45,
+    "max": 100,
+    "stddev": 27.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akbronco",
+   "name": "Akbronco",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.06,
+   "statusChance": 0.129,
+   "unrolled": {
+    "median": 12.5,
+    "min": 10,
+    "max": 4000,
+    "stddev": 1192.54,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 225,
+    "min": 50,
+    "max": 400,
+    "stddev": 175,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akjagara",
+   "name": "Akjagara",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 10,
+    "min": 2,
+    "max": 500,
+    "stddev": 118.81,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 93,
+    "min": 10,
+    "max": 800,
+    "stddev": 299.95,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "aklato",
+   "name": "Aklato",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.06,
+   "unrolled": {
+    "median": 1250,
+    "min": 500,
+    "max": 2000,
+    "stddev": 750,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "aklex",
+   "name": "Aklex",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 800,
+    "stddev": 236.76,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 87,
+    "min": 30,
+    "max": 250,
+    "stddev": 82.37,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akmagnus",
+   "name": "Akmagnus",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 5000,
+    "stddev": 940.92,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 140,
+    "min": 20,
+    "max": 400,
+    "stddev": 121.42,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "aksomati",
+   "name": "Aksomati",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 3800,
+    "stddev": 741.61,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 25,
+    "max": 350,
+    "stddev": 123.23,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "aksondol",
+   "name": "Aksondol",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 3,
+    "max": 1650,
+    "stddev": 212.31,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 15,
+    "max": 2750,
+    "stddev": 793.22,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akstiletto",
+   "name": "Akstiletto",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 10,
+    "min": 3,
+    "max": 500,
+    "stddev": 149.75,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 110,
+    "min": 50,
+    "max": 800,
+    "stddev": 249.46,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akvasto",
+   "name": "Akvasto",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 50,
+    "min": 20,
+    "max": 180,
+    "stddev": 69.44,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 25,
+    "max": 100,
+    "stddev": 34.24,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "akzani",
+   "name": "Akzani",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 4000,
+    "stddev": 1483.83,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 245,
+    "min": 40,
+    "max": 450,
+    "stddev": 205,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "alternox",
+   "name": "Alternox",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 15,
+    "min": 9,
+    "max": 600,
+    "stddev": 91.23,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 57.5,
+    "min": 10,
+    "max": 4300,
+    "stddev": 970.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "amanata",
+   "name": "Amanata",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 50,
+    "min": 10,
+    "max": 2500,
+    "stddev": 165.35,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 20,
+    "max": 4600,
+    "stddev": 558.42,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "ambassador",
+   "name": "Ambassador",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 14.5,
+    "min": 5,
+    "max": 1020,
+    "stddev": 191.76,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 10,
+    "max": 2300,
+    "stddev": 830.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "amphis",
+   "name": "Amphis",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 2045,
+    "min": 2045,
+    "max": 2045,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 820,
+    "min": 40,
+    "max": 1600,
+    "stddev": 780,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "amprex",
+   "name": "Amprex",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 19.5,
+    "min": 5,
+    "max": 4600,
+    "stddev": 584.97,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 67.5,
+    "min": 5,
+    "max": 800,
+    "stddev": 179.36,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "angstrum",
+   "name": "Angstrum",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.18,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 1200,
+    "stddev": 150.68,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 108.5,
+    "min": 10,
+    "max": 2000,
+    "stddev": 369.27,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "anku",
+   "name": "Anku",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 14.5,
+    "min": 9,
+    "max": 1000,
+    "stddev": 261.53,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "ankyros",
+   "name": "Ankyros",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 55.5,
+    "min": 7,
+    "max": 900,
+    "stddev": 374.53,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "arbucep",
+   "name": "Arbucep",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.349,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 214,
+    "stddev": 39.08,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 15,
+    "max": 700,
+    "stddev": 185.65,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "arca_plasmor",
+   "name": "Arca Plasmor",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 2300,
+    "stddev": 149.58,
+    "pop": 12
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 3,
+    "max": 1100,
+    "stddev": 202.4,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "arca_scisco",
+   "name": "Arca Scisco",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 9,
+    "min": 9,
+    "max": 9,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 342,
+    "min": 150,
+    "max": 760,
+    "stddev": 254.66,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "arca_titron",
+   "name": "Arca Titron",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 10000,
+    "stddev": 977.4,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 160,
+    "min": 10,
+    "max": 1000,
+    "stddev": 216.54,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "argo_and_vel",
+   "name": "Argo & Vel",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 21.5,
+    "min": 5,
+    "max": 250,
+    "stddev": 65.43,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 170,
+    "min": 20,
+    "max": 2350,
+    "stddev": 829.02,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "argonak",
+   "name": "Argonak",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 10,
+    "min": 7,
+    "max": 20,
+    "stddev": 4.68,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 902.5,
+    "min": 15,
+    "max": 2000,
+    "stddev": 708.54,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "artax",
+   "name": "Artax",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 75,
+    "stddev": 13.92,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 21,
+    "min": 21,
+    "max": 21,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "arum_spinosa",
+   "name": "Arum Spinosa",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.09,
+   "statusChance": 0.37,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 2800,
+    "stddev": 975.68,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 77.5,
+    "min": 5,
+    "max": 4298,
+    "stddev": 1838.24,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "astilla",
+   "name": "Astilla",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.37,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 715,
+    "stddev": 85.55,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 65,
+    "min": 10,
+    "max": 400,
+    "stddev": 120.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "athodai",
+   "name": "Athodai",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 250,
+    "stddev": 34.69,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 137.5,
+    "min": 5,
+    "max": 2200,
+    "stddev": 670.54,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "atomos",
+   "name": "Atomos",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.15,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 4600,
+    "stddev": 516.43,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 3700,
+    "stddev": 635.32,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "atterax",
+   "name": "Atterax",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 1000,
+    "stddev": 467.87,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "attica",
+   "name": "Attica",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 29.5,
+    "min": 8,
+    "max": 2330,
+    "stddev": 999.37,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1000,
+    "min": 30,
+    "max": 3000,
+    "stddev": 1236.56,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ax_52",
+   "name": "AX-52",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 30,
+    "min": 5,
+    "max": 3000,
+    "stddev": 256.54,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 3000,
+    "stddev": 397.47,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "azima",
+   "name": "Azima",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 10,
+    "min": 4,
+    "max": 1022,
+    "stddev": 207.72,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 15,
+    "max": 920,
+    "stddev": 350.8,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "azothane",
+   "name": "Azothane",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 5400,
+    "stddev": 752.9,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 12,
+    "max": 1500,
+    "stddev": 347.85,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "balla",
+   "name": "Balla",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 60,
+    "min": 5,
+    "max": 100,
+    "stddev": 17.54,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 10,
+    "max": 4600,
+    "stddev": 486.03,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "ballistica",
+   "name": "Ballistica",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 30,
+    "min": 8,
+    "max": 4000,
+    "stddev": 279.78,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 240,
+    "min": 9,
+    "max": 3000,
+    "stddev": 489.09,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "basmu",
+   "name": "Basmu",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2200,
+    "stddev": 251.85,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 15,
+    "max": 3000,
+    "stddev": 563.7,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "batoten",
+   "name": "Batoten",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 160,
+    "min": 20,
+    "max": 550,
+    "stddev": 67.02,
+    "pop": 14
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 5,
+    "max": 2999,
+    "stddev": 539.33,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "battacor",
+   "name": "Battacor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 15,
+    "min": 10,
+    "max": 79,
+    "stddev": 23.85,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 25,
+    "min": 15,
+    "max": 1000,
+    "stddev": 322.48,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "baza",
+   "name": "Baza",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 500,
+    "stddev": 89.36,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 4600,
+    "stddev": 1018.9,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "bo",
+   "name": "Bo",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.24,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 85,
+    "min": 2,
+    "max": 425,
+    "stddev": 32.08,
+    "pop": 15
+   },
+   "rerolled": {
+    "median": 232,
+    "min": 10,
+    "max": 5015,
+    "stddev": 448.13,
+    "pop": 12
+   }
+  },
+  {
+   "slug": "boar",
+   "name": "Boar",
+   "weaponClass": "shotgun",
+   "incarnon": true,
+   "critChance": 0.15,
+   "statusChance": 0.113,
+   "unrolled": {
+    "median": 100,
+    "min": 10,
+    "max": 2000,
+    "stddev": 78.31,
+    "pop": 55
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 3,
+    "max": 3501,
+    "stddev": 341.27,
+    "pop": 59
+   }
+  },
+  {
+   "slug": "boltace",
+   "name": "Boltace",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 14,
+    "min": 9,
+    "max": 30,
+    "stddev": 7.74,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 800,
+    "stddev": 286.65,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "bolto",
+   "name": "Bolto",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.022,
+   "unrolled": {
+    "median": 365,
+    "min": 20,
+    "max": 710,
+    "stddev": 345,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "boltor",
+   "name": "Boltor",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 275,
+    "stddev": 30.43,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 1500,
+    "stddev": 239.67,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "brakk",
+   "name": "Brakk",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.29,
+   "statusChance": 0.111,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 400,
+    "stddev": 105.05,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 30,
+    "max": 700,
+    "stddev": 245.81,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "braton",
+   "name": "Braton",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.16,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 20,
+    "min": 2,
+    "max": 2600,
+    "stddev": 273.09,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 85.5,
+    "min": 10,
+    "max": 4500,
+    "stddev": 493.42,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "broken_scepter",
+   "name": "Broken Scepter",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 750,
+    "min": 10,
+    "max": 2600,
+    "stddev": 1089.25,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "broken_war",
+   "name": "Broken War",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 3220,
+    "stddev": 702.84,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 5,
+    "max": 500,
+    "stddev": 103.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "bronco",
+   "name": "Bronco",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.06,
+   "statusChance": 0.129,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 370,
+    "stddev": 76.2,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 20,
+    "max": 123,
+    "stddev": 37.8,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "bubonico",
+   "name": "Bubonico",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.101,
+   "unrolled": {
+    "median": 26.5,
+    "min": 5,
+    "max": 150,
+    "stddev": 14.32,
+    "pop": 20
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 2,
+    "max": 2100,
+    "stddev": 343.49,
+    "pop": 10
+   }
+  },
+  {
+   "slug": "burst_laser",
+   "name": "Burst Laser",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 45,
+    "min": 4,
+    "max": 1000,
+    "stddev": 73,
+    "pop": 11
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 1000,
+    "stddev": 213.38,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "burston",
+   "name": "Burston",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.18,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 300.5,
+    "min": 3,
+    "max": 888,
+    "stddev": 71.48,
+    "pop": 33
+   },
+   "rerolled": {
+    "median": 385,
+    "min": 2,
+    "max": 6000,
+    "stddev": 442.89,
+    "pop": 66
+   }
+  },
+  {
+   "slug": "buzlok",
+   "name": "Buzlok",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 10,
+    "min": 2,
+    "max": 1046,
+    "stddev": 362.51,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 45,
+    "min": 45,
+    "max": 45,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cadus",
+   "name": "Cadus",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 4,
+    "min": 4,
+    "max": 4,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 15,
+    "max": 55,
+    "stddev": 20,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cantare",
+   "name": "Cantare",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 520,
+    "stddev": 119.5,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "cassowar",
+   "name": "Cassowar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.06,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 5,
+    "min": 5,
+    "max": 5,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 5,
+    "max": 3000,
+    "stddev": 1294,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "castanas",
+   "name": "Castanas",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 5,
+    "min": 5,
+    "max": 5,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 5,
+    "min": 5,
+    "max": 5,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "catabolyst",
+   "name": "Catabolyst",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.11,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 200,
+    "stddev": 36.65,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 57.5,
+    "min": 30,
+    "max": 600,
+    "stddev": 212.16,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "catchmoon",
+   "name": "Catchmoon",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2200,
+    "stddev": 416.03,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1150,
+    "stddev": 373.95,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "caustacyst",
+   "name": "Caustacyst",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.41,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 1000,
+    "stddev": 212.09,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 170,
+    "min": 20,
+    "max": 1000,
+    "stddev": 366.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cedo",
+   "name": "Cedo",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.02,
+   "unrolled": {
+    "median": 30,
+    "min": 2,
+    "max": 2300,
+    "stddev": 117.32,
+    "pop": 22
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 1500,
+    "stddev": 280.9,
+    "pop": 12
+   }
+  },
+  {
+   "slug": "ceramic_dagger",
+   "name": "Ceramic Dagger",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.1,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 2225,
+    "stddev": 199.81,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 175,
+    "min": 15,
+    "max": 1400,
+    "stddev": 257.77,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "cerata",
+   "name": "Cerata",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 10,
+    "min": 9,
+    "max": 200,
+    "stddev": 61.93,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 5,
+    "max": 150,
+    "stddev": 66.12,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cernos",
+   "name": "Cernos",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.36,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 8,
+    "max": 500,
+    "stddev": 158.08,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 500,
+    "stddev": 158.24,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cestra",
+   "name": "Cestra",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.06,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 12,
+    "min": 9,
+    "max": 100,
+    "stddev": 23.53,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 57.5,
+    "min": 8,
+    "max": 2005,
+    "stddev": 562.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cinta",
+   "name": "Cinta",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 135,
+    "stddev": 27.76,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 37.5,
+    "min": 5,
+    "max": 400,
+    "stddev": 124.66,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cobra_and_crane",
+   "name": "Cobra & Crane",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 20,
+    "min": 7,
+    "max": 4600,
+    "stddev": 1430.33,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 20,
+    "max": 50,
+    "stddev": 15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "coda_bassocyst",
+   "name": "Coda Bassocyst",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 35,
+    "min": 2,
+    "max": 1460,
+    "stddev": 87.46,
+    "pop": 21
+   },
+   "rerolled": {
+    "median": 167.5,
+    "min": 2,
+    "max": 2074,
+    "stddev": 372.26,
+    "pop": 11
+   }
+  },
+  {
+   "slug": "coda_motovore",
+   "name": "Coda Motovore",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 80,
+    "min": 2,
+    "max": 300,
+    "stddev": 25.08,
+    "pop": 16
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 20,
+    "max": 1500,
+    "stddev": 300.56,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "convectrix",
+   "name": "Convectrix",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.45,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 200,
+    "stddev": 30.81,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 10,
+    "max": 300,
+    "stddev": 73.97,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "corinth",
+   "name": "Corinth",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.09,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 920,
+    "stddev": 107.37,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 2,
+    "max": 2000,
+    "stddev": 387.79,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "cortege",
+   "name": "Cortege",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 15,
+    "min": 9,
+    "max": 50,
+    "stddev": 15.02,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 10,
+    "max": 300,
+    "stddev": 114.44,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "corufell",
+   "name": "Corufell",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 50,
+    "min": 5,
+    "max": 2300,
+    "stddev": 138.59,
+    "pop": 12
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 5000,
+    "stddev": 611.94,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "corvas",
+   "name": "Corvas",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.44,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 19,
+    "min": 10,
+    "max": 3000,
+    "stddev": 483.69,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 340,
+    "min": 4,
+    "max": 1500,
+    "stddev": 446.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cronus",
+   "name": "Cronus",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.06,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 7.5,
+    "min": 5,
+    "max": 10,
+    "stddev": 2.5,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "cryotra",
+   "name": "Cryotra",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 330,
+    "stddev": 58.42,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 12.5,
+    "min": 10,
+    "max": 100,
+    "stddev": 38.3,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cyanex",
+   "name": "Cyanex",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 8,
+    "max": 300,
+    "stddev": 42.03,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 10,
+    "max": 1000,
+    "stddev": 329.12,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cyath",
+   "name": "Cyath",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 500,
+    "stddev": 196.03,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 30,
+    "max": 145,
+    "stddev": 47.32,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "cycron",
+   "name": "Cycron",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 3000,
+    "stddev": 225.48,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 125,
+    "min": 12,
+    "max": 3800,
+    "stddev": 519.83,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "cyngas",
+   "name": "Cyngas",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 503,
+    "min": 2,
+    "max": 2300,
+    "stddev": 942.65,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "dabormu",
+   "name": "Dabormu",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 100,
+    "min": 10,
+    "max": 500,
+    "stddev": 79.01,
+    "pop": 15
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 5,
+    "max": 2900,
+    "stddev": 504,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "daikyu",
+   "name": "Daikyu",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 15.5,
+    "min": 5,
+    "max": 1800,
+    "stddev": 217.84,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 6,
+    "max": 2500,
+    "stddev": 520.73,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "dakra_prime",
+   "name": "Dakra Prime",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.36,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 30,
+    "min": 9,
+    "max": 112,
+    "stddev": 29.85,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 500,
+    "stddev": 214.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dark_dagger",
+   "name": "Dark Dagger",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.12,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 75,
+    "stddev": 14.83,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 41,
+    "min": 10,
+    "max": 7700,
+    "stddev": 2282.41,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dark_split_sword_(dual_swords)",
+   "name": "Dark Split-Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 12,
+    "min": 4,
+    "max": 3000,
+    "stddev": 666.99,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 30,
+    "max": 150,
+    "stddev": 50.99,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dark_sword",
+   "name": "Dark Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 13,
+    "min": 5,
+    "max": 1800,
+    "stddev": 380.6,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 235,
+    "min": 5,
+    "max": 1600,
+    "stddev": 555.6,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "deconstructor",
+   "name": "Deconstructor",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 35,
+    "min": 14,
+    "max": 125,
+    "stddev": 21.49,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 46.5,
+    "min": 25,
+    "max": 160,
+    "stddev": 48.07,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dehtat",
+   "name": "Dehtat",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 12.5,
+    "min": 5,
+    "max": 300,
+    "stddev": 96.47,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 20,
+    "max": 750,
+    "stddev": 277.95,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dera",
+   "name": "Dera",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.08,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 7,
+    "max": 150,
+    "stddev": 34.03,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 5,
+    "max": 830,
+    "stddev": 260.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "despair",
+   "name": "Despair",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.16,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 2300,
+    "stddev": 260.73,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 99.5,
+    "min": 10,
+    "max": 650,
+    "stddev": 178.18,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "destreza",
+   "name": "Destreza",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.32,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 30,
+    "min": 10,
+    "max": 1700,
+    "stddev": 147.63,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 15,
+    "max": 1500,
+    "stddev": 292.3,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "deth_machine_rifle",
+   "name": "Deth Machine Rifle",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 305,
+    "stddev": 45.61,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 45,
+    "min": 5,
+    "max": 150,
+    "stddev": 47.47,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "detron",
+   "name": "Detron",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.137,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 180,
+    "stddev": 41.49,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 2200,
+    "stddev": 725.63,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dex_dakra",
+   "name": "Dex Dakra",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 6,
+    "min": 6,
+    "max": 6,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "dex_nikana",
+   "name": "Dex Nikana",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.18,
+   "unrolled": null,
+   "rerolled": null
+  },
+  {
+   "slug": "dokrahm",
+   "name": "Dokrahm",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 69,
+    "min": 10,
+    "max": 999,
+    "stddev": 87.87,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 20,
+    "max": 4500,
+    "stddev": 711.41,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "dorrclave",
+   "name": "Dorrclave",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 15,
+    "min": 8,
+    "max": 2000,
+    "stddev": 330.1,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 10,
+    "max": 1077,
+    "stddev": 355.15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dragon_nikana",
+   "name": "Dragon Nikana",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 25,
+    "min": 6,
+    "max": 460,
+    "stddev": 131.4,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 10,
+    "max": 4600,
+    "stddev": 1665.33,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "drakgoon",
+   "name": "Drakgoon",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.09,
+   "unrolled": {
+    "median": 10,
+    "min": 2,
+    "max": 2000,
+    "stddev": 248.35,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 300,
+    "stddev": 77.71,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dread",
+   "name": "Dread",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.5,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 15.5,
+    "min": 9,
+    "max": 160,
+    "stddev": 20.55,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 2,
+    "max": 1000,
+    "stddev": 230.32,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "dual_cestra",
+   "name": "Dual Cestra",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 35,
+    "stddev": 12.08,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 20,
+    "min": 20,
+    "max": 30,
+    "stddev": 4.71,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_cleavers",
+   "name": "Dual Cleavers",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2000,
+    "stddev": 685.37,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 30,
+    "max": 1200,
+    "stddev": 551.54,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_coda_torxica",
+   "name": "Dual Coda Torxica",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 45,
+    "min": 10,
+    "max": 300,
+    "stddev": 24.24,
+    "pop": 16
+   },
+   "rerolled": {
+    "median": 181,
+    "min": 4,
+    "max": 2500,
+    "stddev": 361.5,
+    "pop": 7
+   }
+  },
+  {
+   "slug": "dual_decurion",
+   "name": "Dual Decurion",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 88,
+    "stddev": 11.49,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 316.5,
+    "min": 10,
+    "max": 1000,
+    "stddev": 292.09,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "dual_ether",
+   "name": "Dual Ether",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 20,
+    "min": 20,
+    "max": 20,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 755,
+    "min": 10,
+    "max": 1500,
+    "stddev": 745,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_heat_swords",
+   "name": "Dual Heat Swords",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 125,
+    "min": 10,
+    "max": 1050,
+    "stddev": 423.11,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 45,
+    "min": 30,
+    "max": 60,
+    "stddev": 15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_ichor",
+   "name": "Dual Ichor",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.25,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 80,
+    "min": 15,
+    "max": 1900,
+    "stddev": 103.2,
+    "pop": 13
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 6,
+    "max": 1500,
+    "stddev": 270.33,
+    "pop": 9
+   }
+  },
+  {
+   "slug": "dual_kamas",
+   "name": "Dual Kamas",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 1000,
+    "stddev": 281.7,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 72.5,
+    "min": 45,
+    "max": 100,
+    "stddev": 27.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_keres",
+   "name": "Dual Keres",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 450,
+    "stddev": 97.32,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 125,
+    "min": 10,
+    "max": 1000,
+    "stddev": 338.65,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_raza",
+   "name": "Dual Raza",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.1,
+   "unrolled": null,
+   "rerolled": null
+  },
+  {
+   "slug": "dual_skana",
+   "name": "Dual Skana",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 57.5,
+    "min": 15,
+    "max": 100,
+    "stddev": 42.5,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1400,
+    "min": 200,
+    "max": 2600,
+    "stddev": 1200,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "dual_toxocyst",
+   "name": "Dual Toxocyst",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.05,
+   "statusChance": 0.37,
+   "unrolled": {
+    "median": 130,
+    "min": 5,
+    "max": 600,
+    "stddev": 37.33,
+    "pop": 28
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 5,
+    "max": 4600,
+    "stddev": 454.8,
+    "pop": 29
+   }
+  },
+  {
+   "slug": "dual_viciss",
+   "name": "Dual Viciss",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 100,
+    "stddev": 16.09,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 1400,
+    "stddev": 299.54,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "dual_zoren",
+   "name": "Dual Zoren",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 640,
+    "stddev": 202.79,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 4,
+    "max": 1000,
+    "stddev": 330.8,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "edun",
+   "name": "Edun",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 80,
+    "stddev": 19.35,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 42.5,
+    "min": 10,
+    "max": 75,
+    "stddev": 32.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "efv_5_jupiter",
+   "name": "EFV-5 Jupiter",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 500,
+    "stddev": 86.88,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 15,
+    "max": 1800,
+    "stddev": 462.56,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "efv_8_mars",
+   "name": "EFV-8 Mars",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.17,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 300,
+    "stddev": 78.4,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 20,
+    "max": 920,
+    "stddev": 287.23,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ekhein",
+   "name": "Ekhein",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 27.5,
+    "min": 10,
+    "max": 200,
+    "stddev": 78.05,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "embolist",
+   "name": "Embolist",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.03,
+   "statusChance": 0.41,
+   "unrolled": {
+    "median": 10,
+    "min": 4,
+    "max": 14,
+    "stddev": 3.2,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "endura",
+   "name": "Endura",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 300,
+    "stddev": 124.97,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1000,
+    "min": 1000,
+    "max": 1000,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "enkaus",
+   "name": "Enkaus",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 300,
+    "stddev": 40.42,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 140,
+    "min": 30,
+    "max": 560,
+    "stddev": 187.61,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "epitaph",
+   "name": "Epitaph",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.04,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 50,
+    "min": 4,
+    "max": 1500,
+    "stddev": 77.73,
+    "pop": 17
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 5,
+    "max": 2000,
+    "stddev": 394.36,
+    "pop": 8
+   }
+  },
+  {
+   "slug": "ether_daggers",
+   "name": "Ether Daggers",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 775,
+    "min": 50,
+    "max": 1500,
+    "stddev": 725,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "ether_reaper",
+   "name": "Ether Reaper",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 200,
+    "min": 200,
+    "max": 200,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 100,
+    "max": 100,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ether_sword",
+   "name": "Ether Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 200,
+    "min": 200,
+    "max": 200,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 500,
+    "min": 500,
+    "max": 500,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "euphona_prime",
+   "name": "Euphona Prime",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.02,
+   "unrolled": {
+    "median": 15,
+    "min": 3,
+    "max": 1000,
+    "stddev": 224.26,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 6,
+    "max": 750,
+    "stddev": 222.82,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "evensong",
+   "name": "Evensong",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 12,
+    "min": 5,
+    "max": 2000,
+    "stddev": 345.57,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 15,
+    "max": 185,
+    "stddev": 62.18,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "exergis",
+   "name": "Exergis",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 30,
+    "min": 4,
+    "max": 500,
+    "stddev": 35.92,
+    "pop": 19
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 5,
+    "max": 1600,
+    "stddev": 365.65,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "falcor",
+   "name": "Falcor",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.12,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 150,
+    "stddev": 17.81,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 1000,
+    "stddev": 235.16,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "fang",
+   "name": "Fang",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 11,
+    "min": 8,
+    "max": 20,
+    "stddev": 4.59,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 400,
+    "min": 400,
+    "max": 400,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "felarx",
+   "name": "Felarx",
+   "weaponClass": "shotgun",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.055,
+   "unrolled": {
+    "median": 40,
+    "min": 2,
+    "max": 4600,
+    "stddev": 167.86,
+    "pop": 35
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 2,
+    "max": 2600,
+    "stddev": 411.72,
+    "pop": 26
+   }
+  },
+  {
+   "slug": "ferrox",
+   "name": "Ferrox",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 2000,
+    "stddev": 370.47,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 300,
+    "min": 20,
+    "max": 1000,
+    "stddev": 360.03,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "fluctus",
+   "name": "Fluctus",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 15,
+    "min": 10,
+    "max": 5000,
+    "stddev": 1112.58,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 45,
+    "min": 20,
+    "max": 90,
+    "stddev": 25.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "flux_rifle",
+   "name": "Flux Rifle",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 2000,
+    "stddev": 421.55,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 9,
+    "max": 1010,
+    "stddev": 236.16,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "fragor",
+   "name": "Fragor",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 400,
+    "stddev": 109.23,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 25,
+    "min": 10,
+    "max": 500,
+    "stddev": 227.54,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "fulmin",
+   "name": "Fulmin",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 30,
+    "min": 5,
+    "max": 300,
+    "stddev": 24.27,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 10,
+    "max": 2500,
+    "stddev": 329.57,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "furax",
+   "name": "Furax",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 20,
+    "min": 3,
+    "max": 250,
+    "stddev": 30.08,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 113,
+    "min": 15,
+    "max": 1500,
+    "stddev": 343.05,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "furis",
+   "name": "Furis",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.14,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 50,
+    "min": 5,
+    "max": 240,
+    "stddev": 21.5,
+    "pop": 16
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 10,
+    "max": 4600,
+    "stddev": 497.68,
+    "pop": 7
+   }
+  },
+  {
+   "slug": "fusilai",
+   "name": "Fusilai",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 170,
+    "min": 10,
+    "max": 2300,
+    "stddev": 830.99,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1000,
+    "min": 1000,
+    "max": 1000,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "galariak_prime",
+   "name": "Galariak Prime",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 10,
+    "min": 3,
+    "max": 2300,
+    "stddev": 510.33,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 265,
+    "min": 20,
+    "max": 370,
+    "stddev": 146.65,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "galatine",
+   "name": "Galatine",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 20,
+    "min": 6,
+    "max": 2300,
+    "stddev": 473.91,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 40,
+    "max": 500,
+    "stddev": 176.92,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "galvacord",
+   "name": "Galvacord",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.12,
+   "statusChance": 0.3,
+   "unrolled": null,
+   "rerolled": {
+    "median": 900,
+    "min": 600,
+    "max": 1200,
+    "stddev": 300,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "gammacor",
+   "name": "Gammacor",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 10,
+    "min": 8,
+    "max": 200,
+    "stddev": 39.88,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 25,
+    "max": 2900,
+    "stddev": 798.53,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "gazal_machete",
+   "name": "Gazal Machete",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 2350,
+    "stddev": 1104.27,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "gaze",
+   "name": "Gaze",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 4600,
+    "stddev": 975.15,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 83,
+    "min": 15,
+    "max": 500,
+    "stddev": 144.39,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ghoulsaw",
+   "name": "Ghoulsaw",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 223,
+    "stddev": 33.45,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 800,
+    "stddev": 221.07,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "glaive",
+   "name": "Glaive",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 30,
+    "min": 10,
+    "max": 2000,
+    "stddev": 142.82,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 10,
+    "max": 1900,
+    "stddev": 250.4,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "glaxion",
+   "name": "Glaxion",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 60,
+    "min": 2,
+    "max": 3036,
+    "stddev": 122.79,
+    "pop": 25
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 4,
+    "max": 3500,
+    "stddev": 294.98,
+    "pop": 14
+   }
+  },
+  {
+   "slug": "gorgon",
+   "name": "Gorgon",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 4300,
+    "stddev": 734.38,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 95,
+    "min": 40,
+    "max": 1000,
+    "stddev": 298.57,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "gotva_prime",
+   "name": "Gotva Prime",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 20,
+    "min": 8,
+    "max": 4600,
+    "stddev": 578.9,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 6,
+    "max": 2000,
+    "stddev": 411.35,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "grakata",
+   "name": "Grakata",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 12.5,
+    "min": 5,
+    "max": 6533,
+    "stddev": 1682.01,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 2,
+    "max": 4005,
+    "stddev": 1883.98,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "gram",
+   "name": "Gram",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 8,
+    "max": 200,
+    "stddev": 29.77,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 25,
+    "max": 500,
+    "stddev": 144.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "grattler",
+   "name": "Grattler",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 55,
+    "min": 10,
+    "max": 250,
+    "stddev": 17.46,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 5,
+    "max": 2000,
+    "stddev": 355.4,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "grimoire",
+   "name": "Grimoire",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 20,
+    "min": 7,
+    "max": 1000,
+    "stddev": 88.56,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 15,
+    "max": 5500,
+    "stddev": 972.19,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "grinlok",
+   "name": "Grinlok",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.37,
+   "unrolled": {
+    "median": 15,
+    "min": 10,
+    "max": 2300,
+    "stddev": 775.56,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1150,
+    "min": 1150,
+    "max": 1150,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "guandao",
+   "name": "Guandao",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 100,
+    "stddev": 18.8,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 10,
+    "max": 2399,
+    "stddev": 618.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "gunsen",
+   "name": "Gunsen",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 250,
+    "min": 10,
+    "max": 1100,
+    "stddev": 343.18,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 20,
+    "max": 200,
+    "stddev": 60.46,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "haalvu",
+   "name": "Haalvu",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 70,
+    "min": 20,
+    "max": 1100,
+    "stddev": 59.16,
+    "pop": 18
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 10,
+    "max": 3000,
+    "stddev": 362.45,
+    "pop": 9
+   }
+  },
+  {
+   "slug": "halikar",
+   "name": "Halikar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 35,
+    "min": 10,
+    "max": 600,
+    "stddev": 248.7,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 520,
+    "min": 520,
+    "max": 520,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "harmony",
+   "name": "Harmony",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 35,
+    "min": 5,
+    "max": 100,
+    "stddev": 15.7,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 1800,
+    "stddev": 395.99,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "harpak",
+   "name": "Harpak",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.17,
+   "unrolled": {
+    "median": 29,
+    "min": 9,
+    "max": 400,
+    "stddev": 164.29,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 15,
+    "max": 15,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hate",
+   "name": "Hate",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 50,
+    "min": 2,
+    "max": 5000,
+    "stddev": 240.07,
+    "pop": 18
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 5,
+    "max": 3500,
+    "stddev": 400.44,
+    "pop": 13
+   }
+  },
+  {
+   "slug": "heat_dagger",
+   "name": "Heat Dagger",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 160,
+    "min": 130,
+    "max": 190,
+    "stddev": 30,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "heat_sword",
+   "name": "Heat Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 562.5,
+    "min": 5,
+    "max": 1200,
+    "stddev": 524.03,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "hek",
+   "name": "Hek",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.133,
+   "unrolled": {
+    "median": 11,
+    "min": 3,
+    "max": 500,
+    "stddev": 76.99,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 500,
+    "stddev": 120.1,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "heliocor",
+   "name": "Heliocor",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.38,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 920,
+    "stddev": 125,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 666,
+    "stddev": 196.83,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "helstrum",
+   "name": "Helstrum",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 35,
+    "min": 10,
+    "max": 300,
+    "stddev": 35.69,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 9,
+    "max": 500,
+    "stddev": 154.98,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hema",
+   "name": "Hema",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 8,
+    "max": 500,
+    "stddev": 72.02,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 19,
+    "max": 1500,
+    "stddev": 339.72,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "hespar",
+   "name": "Hespar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 5000,
+    "stddev": 965.21,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 20,
+    "max": 150,
+    "stddev": 48.3,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "higasa",
+   "name": "Higasa",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 1500,
+    "stddev": 265.47,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 22.5,
+    "min": 10,
+    "max": 1000,
+    "stddev": 321.14,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hikou",
+   "name": "Hikou",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.06,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 20,
+    "min": 3,
+    "max": 900,
+    "stddev": 263.8,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 30,
+    "max": 100,
+    "stddev": 30.91,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hind",
+   "name": "Hind",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 2700,
+    "stddev": 701.2,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 47.5,
+    "min": 13,
+    "max": 125,
+    "stddev": 35.43,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hirudo",
+   "name": "Hirudo",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 10000,
+    "stddev": 1122.87,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 15,
+    "max": 1000,
+    "stddev": 258.7,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "hystrix",
+   "name": "Hystrix",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 800,
+    "stddev": 184.1,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 20,
+    "min": 10,
+    "max": 920,
+    "stddev": 391.24,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ignis",
+   "name": "Ignis",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.17,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2000,
+    "stddev": 216.04,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 62.5,
+    "min": 5,
+    "max": 4600,
+    "stddev": 573.95,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "imperator",
+   "name": "Imperator",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.12,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 500,
+    "stddev": 91.28,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 115,
+    "min": 12,
+    "max": 450,
+    "stddev": 157.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "innodem",
+   "name": "Innodem",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 400,
+    "stddev": 44.9,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 169,
+    "min": 24,
+    "max": 2534,
+    "stddev": 622.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "jat_kittag",
+   "name": "Jat Kittag",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 2000,
+    "stddev": 355,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 39,
+    "max": 500,
+    "stddev": 162.97,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "jat_kusar",
+   "name": "Jat Kusar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 17.5,
+    "min": 3,
+    "max": 99,
+    "stddev": 29.04,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 195,
+    "min": 40,
+    "max": 350,
+    "stddev": 155,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "javlok",
+   "name": "Javlok",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 145,
+    "min": 5,
+    "max": 3500,
+    "stddev": 1117.91,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 75,
+    "max": 75,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "jaw_sword",
+   "name": "Jaw Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 260,
+    "min": 20,
+    "max": 500,
+    "stddev": 240,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "kama",
+   "name": "Kama",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.12,
+   "statusChance": 0.1,
+   "unrolled": null,
+   "rerolled": null
+  },
+  {
+   "slug": "karak",
+   "name": "Karak",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.31,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 1100,
+    "stddev": 202.3,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 15,
+    "max": 2004,
+    "stddev": 637.77,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "karyst",
+   "name": "Karyst",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 30,
+    "min": 9,
+    "max": 767,
+    "stddev": 244.84,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1152.5,
+    "min": 300,
+    "max": 2005,
+    "stddev": 852.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "keratinos",
+   "name": "Keratinos",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 50,
+    "stddev": 11.05,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 30,
+    "max": 3500,
+    "stddev": 1633.42,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kesheg",
+   "name": "Kesheg",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.23,
+   "unrolled": {
+    "median": 14.5,
+    "min": 4,
+    "max": 25,
+    "stddev": 10.5,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 100,
+    "max": 100,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kestrel",
+   "name": "Kestrel",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 18,
+    "min": 5,
+    "max": 1200,
+    "stddev": 205.67,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 5,
+    "max": 1700,
+    "stddev": 581.99,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "knell",
+   "name": "Knell",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 11.5,
+    "min": 5,
+    "max": 1300,
+    "stddev": 302.39,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 20,
+    "min": 15,
+    "max": 425,
+    "stddev": 131.18,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kogake",
+   "name": "Kogake",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 17.5,
+    "min": 4,
+    "max": 380,
+    "stddev": 120.52,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 60,
+    "max": 60,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kohm",
+   "name": "Kohm",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 24,
+    "min": 5,
+    "max": 2200,
+    "stddev": 182.94,
+    "pop": 15
+   },
+   "rerolled": {
+    "median": 110,
+    "min": 4,
+    "max": 5100,
+    "stddev": 501.22,
+    "pop": 7
+   }
+  },
+  {
+   "slug": "kohmak",
+   "name": "Kohmak",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.11,
+   "statusChance": 0.138,
+   "unrolled": {
+    "median": 7.5,
+    "min": 5,
+    "max": 4600,
+    "stddev": 1988.97,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 750,
+    "min": 750,
+    "max": 750,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "komorex",
+   "name": "Komorex",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 12,
+    "min": 5,
+    "max": 3700,
+    "stddev": 778.41,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 70,
+    "max": 3800,
+    "stddev": 1610.82,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kompressa",
+   "name": "Kompressa",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 29,
+    "min": 3,
+    "max": 1500,
+    "stddev": 123.5,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 6,
+    "max": 4600,
+    "stddev": 528.54,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "korrudo",
+   "name": "Korrudo",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.31,
+   "statusChance": 0.09,
+   "unrolled": {
+    "median": 400,
+    "min": 400,
+    "max": 400,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "korumm",
+   "name": "Korumm",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 3,
+    "max": 40,
+    "stddev": 14.17,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 80,
+    "stddev": 28.67,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kraken",
+   "name": "Kraken",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 10,
+    "min": 8,
+    "max": 2308,
+    "stddev": 917.92,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 10,
+    "min": 10,
+    "max": 10,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kreska",
+   "name": "Kreska",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 8,
+    "min": 8,
+    "max": 8,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "krohkur",
+   "name": "Krohkur",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.29,
+   "statusChance": 0.19,
+   "unrolled": null,
+   "rerolled": {
+    "median": 1000,
+    "min": 1000,
+    "max": 1000,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kronen",
+   "name": "Kronen",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2300,
+    "stddev": 299.31,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 899,
+    "stddev": 227.63,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "kronsh",
+   "name": "Kronsh",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 2300,
+    "stddev": 652.65,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 510.5,
+    "min": 20,
+    "max": 1001,
+    "stddev": 490.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kulstar",
+   "name": "Kulstar",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.17,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 7.5,
+    "min": 4,
+    "max": 25,
+    "stddev": 7.45,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "kunai",
+   "name": "Kunai",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.08,
+   "statusChance": 0.08,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 200,
+    "stddev": 33.17,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 182.5,
+    "min": 15,
+    "max": 460,
+    "stddev": 179.97,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kuva_ayanga",
+   "name": "Kuva Ayanga",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 14,
+    "min": 5,
+    "max": 25,
+    "stddev": 5.88,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 350,
+    "min": 25,
+    "max": 1100,
+    "stddev": 348.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kuva_bramma",
+   "name": "Kuva Bramma",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 33,
+    "min": 10,
+    "max": 1025,
+    "stddev": 72.83,
+    "pop": 11
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 10,
+    "max": 2500,
+    "stddev": 340.45,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "kuva_chakkhurr",
+   "name": "Kuva Chakkhurr",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.5,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 16,
+    "min": 2,
+    "max": 4400,
+    "stddev": 607.18,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 6,
+    "max": 3000,
+    "stddev": 624.1,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kuva_shildeg",
+   "name": "Kuva Shildeg",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.31,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 40,
+    "stddev": 10.58,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 50,
+    "max": 50,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "kuva_twin_stubbas",
+   "name": "Kuva Twin Stubbas",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.31,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 50,
+    "stddev": 10.4,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 262,
+    "min": 10,
+    "max": 500,
+    "stddev": 195.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lacera",
+   "name": "Lacera",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.45,
+   "unrolled": {
+    "median": 15,
+    "min": 9,
+    "max": 75,
+    "stddev": 19.85,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 110,
+    "min": 5,
+    "max": 500,
+    "stddev": 173.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lacerten",
+   "name": "Lacerten",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 250,
+    "min": 10,
+    "max": 1250,
+    "stddev": 118.97,
+    "pop": 22
+   },
+   "rerolled": {
+    "median": 350,
+    "min": 2,
+    "max": 4000,
+    "stddev": 663.15,
+    "pop": 9
+   }
+  },
+  {
+   "slug": "laetum",
+   "name": "Laetum",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 160,
+    "min": 5,
+    "max": 400,
+    "stddev": 44.77,
+    "pop": 40
+   },
+   "rerolled": {
+    "median": 249,
+    "min": 3,
+    "max": 3000,
+    "stddev": 356.11,
+    "pop": 51
+   }
+  },
+  {
+   "slug": "lanka",
+   "name": "Lanka",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 380,
+    "stddev": 132.18,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 225,
+    "min": 19,
+    "max": 1000,
+    "stddev": 351.61,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "larkspur",
+   "name": "Larkspur",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 110,
+    "min": 9,
+    "max": 888,
+    "stddev": 55.65,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 10,
+    "max": 1500,
+    "stddev": 259.78,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "laser_rifle",
+   "name": "Laser Rifle",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 35,
+    "min": 5,
+    "max": 500,
+    "stddev": 48.9,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 47.5,
+    "min": 10,
+    "max": 180,
+    "stddev": 53.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lato",
+   "name": "Lato",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 50,
+    "stddev": 13.73,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 4000,
+    "stddev": 919.15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "latron",
+   "name": "Latron",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.26,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 40,
+    "min": 2,
+    "max": 1000,
+    "stddev": 59.54,
+    "pop": 13
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 20,
+    "max": 4600,
+    "stddev": 451.02,
+    "pop": 10
+   }
+  },
+  {
+   "slug": "lecta",
+   "name": "Lecta",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 17.5,
+    "min": 4,
+    "max": 1150,
+    "stddev": 309.14,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 17.5,
+    "min": 13,
+    "max": 80,
+    "stddev": 27.83,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lenz",
+   "name": "Lenz",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.5,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 30,
+    "min": 5,
+    "max": 2200,
+    "stddev": 574.17,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 10,
+    "max": 1000,
+    "stddev": 363.3,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lesion",
+   "name": "Lesion",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.37,
+   "unrolled": {
+    "median": 10,
+    "min": 3,
+    "max": 100,
+    "stddev": 25.01,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 55,
+    "min": 10,
+    "max": 80,
+    "stddev": 25.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "lex",
+   "name": "Lex",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.25,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2300,
+    "stddev": 247.11,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 77.5,
+    "min": 5,
+    "max": 900,
+    "stddev": 242.87,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "machete",
+   "name": "Machete",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 500,
+    "stddev": 193.8,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "magistar",
+   "name": "Magistar",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 440,
+    "min": 10,
+    "max": 600,
+    "stddev": 78.48,
+    "pop": 31
+   },
+   "rerolled": {
+    "median": 500,
+    "min": 5,
+    "max": 6100,
+    "stddev": 560.64,
+    "pop": 42
+   }
+  },
+  {
+   "slug": "magnus",
+   "name": "Magnus",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 435,
+    "min": 10,
+    "max": 2200,
+    "stddev": 684,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 750,
+    "min": 50,
+    "max": 900,
+    "stddev": 370.44,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "mandonel",
+   "name": "Mandonel",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 13,
+    "min": 8,
+    "max": 2100,
+    "stddev": 624.6,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 467,
+    "min": 30,
+    "max": 904,
+    "stddev": 437,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "marelok",
+   "name": "Marelok",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1150,
+    "stddev": 354.57,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "masseter",
+   "name": "Masseter",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 40,
+    "min": 9,
+    "max": 200,
+    "stddev": 61.75,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "mausolon",
+   "name": "Mausolon",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 230,
+    "stddev": 25.24,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 5,
+    "max": 1000,
+    "stddev": 266.13,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "mewan",
+   "name": "Mewan",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 20.5,
+    "min": 10,
+    "max": 100,
+    "stddev": 36.2,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 100,
+    "max": 100,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "mios",
+   "name": "Mios",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 35,
+    "min": 10,
+    "max": 1500,
+    "stddev": 638.14,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 65,
+    "min": 50,
+    "max": 80,
+    "stddev": 15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "mire",
+   "name": "Mire",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 100,
+    "stddev": 15.82,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 69.5,
+    "min": 3,
+    "max": 1400,
+    "stddev": 289.78,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "miter",
+   "name": "Miter",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.05,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 900,
+    "stddev": 133.37,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 260,
+    "min": 15,
+    "max": 1900,
+    "stddev": 443.72,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "morgha",
+   "name": "Morgha",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 17,
+    "min": 9,
+    "max": 50,
+    "stddev": 12.42,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 500,
+    "min": 500,
+    "max": 500,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "multron",
+   "name": "Multron",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 40,
+    "stddev": 8.39,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 15,
+    "max": 15,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "mutalist_cernos",
+   "name": "Mutalist Cernos",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.49,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 3000,
+    "stddev": 744.59,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 135,
+    "min": 15,
+    "max": 721,
+    "stddev": 287.21,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "mutalist_quanta",
+   "name": "Mutalist Quanta",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.025,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 17,
+    "min": 3,
+    "max": 40,
+    "stddev": 15.25,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "nagantaka",
+   "name": "Nagantaka",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.39,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 52,
+    "stddev": 14.44,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 14,
+    "max": 500,
+    "stddev": 189.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "nami_skyla",
+   "name": "Nami Skyla",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 18,
+    "min": 5,
+    "max": 1000,
+    "stddev": 183.89,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 10,
+    "max": 750,
+    "stddev": 284.16,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "nami_solo",
+   "name": "Nami Solo",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.15,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 80,
+    "min": 8,
+    "max": 1400,
+    "stddev": 92.85,
+    "pop": 16
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 3,
+    "max": 4200,
+    "stddev": 404.96,
+    "pop": 10
+   }
+  },
+  {
+   "slug": "nataruk",
+   "name": "Nataruk",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 30,
+    "min": 5,
+    "max": 4600,
+    "stddev": 367.89,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 2,
+    "max": 5000,
+    "stddev": 598.13,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "nepheri",
+   "name": "Nepheri",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 80,
+    "stddev": 14.67,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 77.5,
+    "min": 40,
+    "max": 300,
+    "stddev": 92.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "nikana",
+   "name": "Nikana",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 24.5,
+    "min": 8,
+    "max": 600,
+    "stddev": 72.63,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 97.5,
+    "min": 15,
+    "max": 2000,
+    "stddev": 406.7,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "ninkondi",
+   "name": "Ninkondi",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 19,
+    "min": 2,
+    "max": 1100,
+    "stddev": 277.34,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 195,
+    "min": 40,
+    "max": 500,
+    "stddev": 182.91,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "nukor",
+   "name": "Nukor",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.07,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 125,
+    "min": 5,
+    "max": 700,
+    "stddev": 38.91,
+    "pop": 35
+   },
+   "rerolled": {
+    "median": 180,
+    "min": 2,
+    "max": 3500,
+    "stddev": 341.51,
+    "pop": 35
+   }
+  },
+  {
+   "slug": "nunchasa",
+   "name": "Nunchasa",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 4600,
+    "stddev": 541.47,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 20,
+    "max": 2500,
+    "stddev": 526.37,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "obex",
+   "name": "Obex",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.25,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 140,
+    "stddev": 20.76,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 9,
+    "max": 3500,
+    "stddev": 749.15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ocucor",
+   "name": "Ocucor",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 280,
+    "min": 10,
+    "max": 1150,
+    "stddev": 62.05,
+    "pop": 37
+   },
+   "rerolled": {
+    "median": 330,
+    "min": 3,
+    "max": 4000,
+    "stddev": 385.46,
+    "pop": 47
+   }
+  },
+  {
+   "slug": "ogris",
+   "name": "Ogris",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.09,
+   "statusChance": 0.47,
+   "unrolled": {
+    "median": 67,
+    "min": 10,
+    "max": 575,
+    "stddev": 30.41,
+    "pop": 20
+   },
+   "rerolled": {
+    "median": 185,
+    "min": 5,
+    "max": 5000,
+    "stddev": 369.13,
+    "pop": 15
+   }
+  },
+  {
+   "slug": "ohma",
+   "name": "Ohma",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 100,
+    "stddev": 17.47,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 180,
+    "min": 20,
+    "max": 2000,
+    "stddev": 572.31,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "okina",
+   "name": "Okina",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 280,
+    "min": 20,
+    "max": 2300,
+    "stddev": 134.62,
+    "pop": 25
+   },
+   "rerolled": {
+    "median": 300,
+    "min": 2,
+    "max": 3800,
+    "stddev": 406.82,
+    "pop": 31
+   }
+  },
+  {
+   "slug": "onos",
+   "name": "Onos",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.26,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 2,
+    "max": 4600,
+    "stddev": 721.46,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 10,
+    "max": 500,
+    "stddev": 117.85,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ooltha",
+   "name": "Ooltha",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 117,
+    "min": 9,
+    "max": 225,
+    "stddev": 108,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 13,
+    "min": 13,
+    "max": 13,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "opticor",
+   "name": "Opticor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 100,
+    "stddev": 21.33,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 5,
+    "max": 700,
+    "stddev": 191.69,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "orthos",
+   "name": "Orthos",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 15,
+    "min": 9,
+    "max": 800,
+    "stddev": 114.28,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 1306,
+    "stddev": 435.02,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "orvius",
+   "name": "Orvius",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 40,
+    "min": 7,
+    "max": 90,
+    "stddev": 34.12,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 2200,
+    "min": 2200,
+    "max": 2200,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "pandero",
+   "name": "Pandero",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 500,
+    "stddev": 148.56,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 75,
+    "max": 200,
+    "stddev": 58.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "pangolin_sword",
+   "name": "Pangolin Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 15,
+    "min": 3,
+    "max": 1000,
+    "stddev": 261.99,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 99,
+    "min": 33,
+    "max": 100,
+    "stddev": 31.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "panthera",
+   "name": "Panthera",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 1520,
+    "stddev": 410.08,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 400,
+    "stddev": 157.67,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "paracesis",
+   "name": "Paracesis",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.31,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 500,
+    "stddev": 59.84,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 350,
+    "stddev": 104.23,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "paracyst",
+   "name": "Paracyst",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 1152.5,
+    "min": 5,
+    "max": 2300,
+    "stddev": 1147.5,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 70,
+    "max": 70,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "paris",
+   "name": "Paris",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.45,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 500,
+    "stddev": 58.46,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 135,
+    "min": 10,
+    "max": 2000,
+    "stddev": 349.9,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "pathocyst",
+   "name": "Pathocyst",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 30,
+    "min": 10,
+    "max": 500,
+    "stddev": 40.45,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 77.5,
+    "min": 10,
+    "max": 2280,
+    "stddev": 511.99,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "pennant",
+   "name": "Pennant",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 500,
+    "stddev": 106.84,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 6000,
+    "stddev": 1398.48,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "penta",
+   "name": "Penta",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 14,
+    "min": 5,
+    "max": 7500,
+    "stddev": 1980.81,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 8,
+    "max": 500,
+    "stddev": 222.69,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "perigale",
+   "name": "Perigale",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 600,
+    "stddev": 56.84,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 2000,
+    "stddev": 401.15,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "phaedra",
+   "name": "Phaedra",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 440,
+    "stddev": 172.32,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "phage",
+   "name": "Phage",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.155,
+   "unrolled": {
+    "median": 11,
+    "min": 4,
+    "max": 83,
+    "stddev": 15.13,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 5,
+    "max": 1500,
+    "stddev": 509.07,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "phantasma",
+   "name": "Phantasma",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.11,
+   "statusChance": 0.222,
+   "unrolled": {
+    "median": 50,
+    "min": 3,
+    "max": 3066,
+    "stddev": 116.36,
+    "pop": 56
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 3,
+    "max": 3500,
+    "stddev": 414.33,
+    "pop": 39
+   }
+  },
+  {
+   "slug": "phenmor",
+   "name": "Phenmor",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 48,
+    "min": 5,
+    "max": 7500,
+    "stddev": 401.07,
+    "pop": 15
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 5,
+    "max": 2000,
+    "stddev": 366.66,
+    "pop": 10
+   }
+  },
+  {
+   "slug": "plague_keewar",
+   "name": "Plague Keewar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 15,
+    "min": 10,
+    "max": 1000,
+    "stddev": 283.36,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 215,
+    "min": 10,
+    "max": 1000,
+    "stddev": 383.6,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "plague_kripath",
+   "name": "Plague Kripath",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 700,
+    "stddev": 130.72,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 28.5,
+    "min": 2,
+    "max": 200,
+    "stddev": 58.42,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "plasma_sword",
+   "name": "Plasma Sword",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 500,
+    "min": 35,
+    "max": 1800,
+    "stddev": 746.95,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "plinx",
+   "name": "Plinx",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.44,
+   "statusChance": 0.12,
+   "unrolled": {
+    "median": 20,
+    "min": 2,
+    "max": 4600,
+    "stddev": 489.19,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 2,
+    "max": 2500,
+    "stddev": 625.64,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "pox",
+   "name": "Pox",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.45,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 125,
+    "stddev": 16.66,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 185,
+    "min": 7,
+    "max": 1200,
+    "stddev": 389.86,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "praedos",
+   "name": "Praedos",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.2,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 50,
+    "min": 7,
+    "max": 500,
+    "stddev": 37.69,
+    "pop": 12
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 2000,
+    "stddev": 342.34,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "pride",
+   "name": "Pride",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 45,
+    "min": 4,
+    "max": 1500,
+    "stddev": 529.8,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 700,
+    "min": 100,
+    "max": 1005,
+    "stddev": 375.95,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "proboscis_cernos",
+   "name": "Proboscis Cernos",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.07,
+   "statusChance": 0.43,
+   "unrolled": {
+    "median": 18,
+    "min": 5,
+    "max": 100,
+    "stddev": 16.71,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 2001,
+    "stddev": 608.79,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "prova",
+   "name": "Prova",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1000,
+    "stddev": 464.35,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "pulmonars",
+   "name": "Pulmonars",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 20,
+    "stddev": 4.9,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "pupacyst",
+   "name": "Pupacyst",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 4,
+    "min": 3,
+    "max": 5,
+    "stddev": 1,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 10,
+    "max": 942,
+    "stddev": 422.78,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "purgator_1",
+   "name": "Purgator 1",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.31,
+   "statusChance": 0.19,
+   "unrolled": {
+    "median": 17.5,
+    "min": 8,
+    "max": 3800,
+    "stddev": 528.78,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 27.5,
+    "min": 10,
+    "max": 400,
+    "stddev": 105.49,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "pyrana",
+   "name": "Pyrana",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.036,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 1024,
+    "stddev": 105.55,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 10,
+    "max": 2000,
+    "stddev": 512.3,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "quanta",
+   "name": "Quanta",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.31,
+   "statusChance": 0.45,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 80,
+    "stddev": 16.51,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 20,
+    "max": 135,
+    "stddev": 44.72,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "quartakk",
+   "name": "Quartakk",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 100,
+    "stddev": 23.93,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 30,
+    "max": 1100,
+    "stddev": 406.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "quassus",
+   "name": "Quassus",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2000,
+    "stddev": 251.3,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 20,
+    "max": 1000,
+    "stddev": 250.87,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "quatz",
+   "name": "Quatz",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.27,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 15,
+    "stddev": 5,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 370,
+    "min": 160,
+    "max": 580,
+    "stddev": 210,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "quellor",
+   "name": "Quellor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.12,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 2500,
+    "stddev": 426.54,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 47,
+    "min": 4,
+    "max": 4000,
+    "stddev": 1216.35,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "rabvee",
+   "name": "Rabvee",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 20,
+    "min": 7,
+    "max": 2150,
+    "stddev": 362.95,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 175,
+    "min": 18,
+    "max": 2200,
+    "stddev": 689.08,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "rain_and_shine",
+   "name": "Rain & Shine",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 50,
+    "min": 10,
+    "max": 200,
+    "stddev": 33.66,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 135,
+    "min": 25,
+    "max": 500,
+    "stddev": 142.41,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "rattleguts",
+   "name": "Rattleguts",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 8,
+    "min": 3,
+    "max": 35,
+    "stddev": 10.64,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 8,
+    "max": 900,
+    "stddev": 346.53,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "rauta",
+   "name": "Rauta",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 25,
+    "min": 3,
+    "max": 590,
+    "stddev": 44.76,
+    "pop": 21
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 3100,
+    "stddev": 342.34,
+    "pop": 7
+   }
+  },
+  {
+   "slug": "reaper_prime",
+   "name": "Reaper Prime",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.35,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 15,
+    "min": 8,
+    "max": 1000,
+    "stddev": 169.36,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 10,
+    "max": 800,
+    "stddev": 208.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "reconifex",
+   "name": "Reconifex",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 400,
+    "stddev": 47.65,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 2000,
+    "stddev": 563.94,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "redeemer",
+   "name": "Redeemer",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2000,
+    "stddev": 211.15,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 2000,
+    "stddev": 374.83,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "riot_848",
+   "name": "Riot-848",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 20,
+    "min": 7,
+    "max": 1001,
+    "stddev": 129.33,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 25,
+    "max": 400,
+    "stddev": 149.16,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ripkas",
+   "name": "Ripkas",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2000,
+    "stddev": 264.41,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 15,
+    "max": 800,
+    "stddev": 228.2,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "rubico",
+   "name": "Rubico",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.38,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1100,
+    "stddev": 145.59,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 3085,
+    "stddev": 496.74,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "rumblejack",
+   "name": "Rumblejack",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 200,
+    "stddev": 74.88,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 11,
+    "min": 11,
+    "max": 11,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "ruvox",
+   "name": "Ruvox",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.26,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 150,
+    "stddev": 23.35,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 25,
+    "max": 500,
+    "stddev": 142.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sagek_prime",
+   "name": "Sagek Prime",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.01,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 550,
+    "stddev": 104.71,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 220,
+    "min": 40,
+    "max": 588,
+    "stddev": 222.24,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sampotes",
+   "name": "Sampotes",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 31,
+    "min": 9,
+    "max": 350,
+    "stddev": 33.18,
+    "pop": 10
+   },
+   "rerolled": {
+    "median": 122.5,
+    "min": 5,
+    "max": 1500,
+    "stddev": 318.01,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "sarofang",
+   "name": "Sarofang",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 70,
+    "stddev": 13.87,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 229.5,
+    "min": 10,
+    "max": 10000,
+    "stddev": 3639.4,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sarpa",
+   "name": "Sarpa",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 14,
+    "min": 9,
+    "max": 1300,
+    "stddev": 443.67,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "scindo",
+   "name": "Scindo",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 10,
+    "min": 4,
+    "max": 2300,
+    "stddev": 714.47,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 5,
+    "max": 800,
+    "stddev": 281.45,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "scoliac",
+   "name": "Scoliac",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.29,
+   "unrolled": {
+    "median": 45,
+    "min": 10,
+    "max": 1000,
+    "stddev": 380.05,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "scourge",
+   "name": "Scourge",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15.5,
+    "min": 5,
+    "max": 2200,
+    "stddev": 388.42,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 15,
+    "max": 1197,
+    "stddev": 376.44,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "scyotid",
+   "name": "Scyotid",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 15.5,
+    "min": 5,
+    "max": 1025,
+    "stddev": 196.71,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 20,
+    "max": 200,
+    "stddev": 55.23,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "seer",
+   "name": "Seer",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 555,
+    "stddev": 131.83,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 50,
+    "max": 50,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sepfahn",
+   "name": "Sepfahn",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 23,
+    "min": 10,
+    "max": 1100,
+    "stddev": 171,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 120,
+    "min": 20,
+    "max": 3000,
+    "stddev": 670.09,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sepulcrum",
+   "name": "Sepulcrum",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 16.5,
+    "min": 9,
+    "max": 1200,
+    "stddev": 241.52,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 100,
+    "max": 100,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "serro",
+   "name": "Serro",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 11,
+    "min": 10,
+    "max": 12,
+    "stddev": 1,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1000,
+    "min": 1000,
+    "max": 1000,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "shaku",
+   "name": "Shaku",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 10,
+    "min": 10,
+    "max": 10,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "shedu",
+   "name": "Shedu",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.23,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 200,
+    "stddev": 32.65,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 15,
+    "max": 1500,
+    "stddev": 270.8,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "sheev",
+   "name": "Sheev",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 4600,
+    "min": 4600,
+    "max": 4600,
+    "stddev": 0,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "sibear",
+   "name": "Sibear",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.15,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 4600,
+    "stddev": 501.53,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 161.5,
+    "min": 15,
+    "max": 1200,
+    "stddev": 307.3,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "sicarus",
+   "name": "Sicarus",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.25,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 22,
+    "min": 5,
+    "max": 500,
+    "stddev": 39.02,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 180,
+    "min": 15,
+    "max": 4000,
+    "stddev": 539.07,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "sigma_and_octantis",
+   "name": "Sigma & Octantis",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 10,
+    "min": 8,
+    "max": 500,
+    "stddev": 129.71,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 180,
+    "min": 30,
+    "max": 2300,
+    "stddev": 863.68,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "silva_and_aegis",
+   "name": "Silva & Aegis",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1500,
+    "stddev": 197.73,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 15,
+    "max": 2000,
+    "stddev": 505.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "simulor",
+   "name": "Simulor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 10,
+    "min": 7,
+    "max": 4600,
+    "stddev": 1078.02,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 10,
+    "max": 900,
+    "stddev": 320.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "skana",
+   "name": "Skana",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.28,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 1500,
+    "stddev": 127.4,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 194,
+    "min": 10,
+    "max": 4600,
+    "stddev": 721.34,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "skiajati",
+   "name": "Skiajati",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 15,
+    "min": 4,
+    "max": 1000,
+    "stddev": 220.01,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 35,
+    "min": 10,
+    "max": 310,
+    "stddev": 90.57,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "slaytra",
+   "name": "Slaytra",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 200,
+    "min": 5,
+    "max": 1100,
+    "stddev": 462.85,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 320,
+    "min": 120,
+    "max": 520,
+    "stddev": 200,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "snipetron",
+   "name": "Snipetron",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.16,
+   "unrolled": {
+    "median": 625,
+    "min": 4,
+    "max": 4000,
+    "stddev": 1574.12,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 255.5,
+    "min": 11,
+    "max": 500,
+    "stddev": 244.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sobek",
+   "name": "Sobek",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 30,
+    "min": 3,
+    "max": 4600,
+    "stddev": 243.04,
+    "pop": 21
+   },
+   "rerolled": {
+    "median": 142.5,
+    "min": 5,
+    "max": 5000,
+    "stddev": 422.03,
+    "pop": 14
+   }
+  },
+  {
+   "slug": "soma",
+   "name": "Soma",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.1,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 1300,
+    "stddev": 125.52,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 6,
+    "max": 2200,
+    "stddev": 324.48,
+    "pop": 5
+   }
+  },
+  {
+   "slug": "sonicor",
+   "name": "Sonicor",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 9,
+    "min": 5,
+    "max": 4600,
+    "stddev": 1437.75,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1300,
+    "min": 1300,
+    "max": 1300,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "spectra",
+   "name": "Spectra",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 10,
+    "min": 10,
+    "max": 388,
+    "stddev": 148.01,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 15,
+    "min": 15,
+    "max": 15,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "spinnerex",
+   "name": "Spinnerex",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 100,
+    "stddev": 17.79,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 500,
+    "stddev": 139.51,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "spira",
+   "name": "Spira",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 8,
+    "min": 4,
+    "max": 300,
+    "stddev": 87.61,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "sporelacer",
+   "name": "Sporelacer",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 800,
+    "stddev": 135.14,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 85,
+    "min": 5,
+    "max": 1000,
+    "stddev": 244.55,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "sporothrix",
+   "name": "Sporothrix",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.55,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 100,
+    "stddev": 16.42,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 3,
+    "max": 1140,
+    "stddev": 243.15,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "stahlta",
+   "name": "Stahlta",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 4600,
+    "stddev": 422.2,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 2,
+    "max": 2000,
+    "stddev": 350.23,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "staticor",
+   "name": "Staticor",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 25,
+    "min": 9,
+    "max": 1100,
+    "stddev": 343.38,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1100,
+    "min": 1100,
+    "max": 1100,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "steflos",
+   "name": "Steflos",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.18,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 685,
+    "stddev": 65.54,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 12,
+    "max": 2020,
+    "stddev": 454.59,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "stinger",
+   "name": "Stinger",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 2200,
+    "stddev": 570.71,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 12.5,
+    "min": 10,
+    "max": 15,
+    "stddev": 2.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "stradavar",
+   "name": "Stradavar",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.12,
+   "unrolled": {
+    "median": 10,
+    "min": 4,
+    "max": 30,
+    "stddev": 8.16,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 187.5,
+    "min": 10,
+    "max": 1200,
+    "stddev": 436.01,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "stropha",
+   "name": "Stropha",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 200,
+    "stddev": 34.18,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 15,
+    "max": 2000,
+    "stddev": 493.81,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "strun",
+   "name": "Strun",
+   "weaponClass": "shotgun",
+   "incarnon": true,
+   "critChance": 0.24,
+   "statusChance": 0.12,
+   "unrolled": {
+    "median": 40,
+    "min": 10,
+    "max": 4600,
+    "stddev": 263.49,
+    "pop": 30
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 2,
+    "max": 4600,
+    "stddev": 465.27,
+    "pop": 20
+   }
+  },
+  {
+   "slug": "stubba",
+   "name": "Stubba",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.13,
+   "unrolled": {
+    "median": 960,
+    "min": 920,
+    "max": 1000,
+    "stddev": 40,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "stug",
+   "name": "Stug",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.05,
+   "statusChance": 0,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 4600,
+    "stddev": 743.35,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 10,
+    "max": 800,
+    "stddev": 152.23,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "sun_and_moon",
+   "name": "Sun & Moon",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 18,
+    "min": 7,
+    "max": 2200,
+    "stddev": 350.86,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 2500,
+    "stddev": 574.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "supra",
+   "name": "Supra",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.16,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 12.5,
+    "min": 5,
+    "max": 2000,
+    "stddev": 546.62,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 20,
+    "max": 60,
+    "stddev": 14.7,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "sweeper",
+   "name": "Sweeper",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 18,
+    "min": 5,
+    "max": 500,
+    "stddev": 64.41,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 55,
+    "min": 15,
+    "max": 400,
+    "stddev": 107.43,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "syam",
+   "name": "Syam",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 40,
+    "min": 3,
+    "max": 1300,
+    "stddev": 81.6,
+    "pop": 11
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 3,
+    "max": 5000,
+    "stddev": 623.91,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "sybaris",
+   "name": "Sybaris",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.35,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 19,
+    "min": 5,
+    "max": 1534,
+    "stddev": 207.01,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 170,
+    "min": 5,
+    "max": 2400,
+    "stddev": 418.56,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "sydon",
+   "name": "Sydon",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 1000,
+    "stddev": 377.11,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "synapse",
+   "name": "Synapse",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 900,
+    "stddev": 90.47,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 77.5,
+    "min": 10,
+    "max": 850,
+    "stddev": 182.03,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "tak_and_lug",
+   "name": "Tak & Lug",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.21,
+   "statusChance": 0.31,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 6000,
+    "stddev": 1413.15,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "talons",
+   "name": "Talons",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.26,
+   "unrolled": null,
+   "rerolled": null
+  },
+  {
+   "slug": "tatsu",
+   "name": "Tatsu",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 4200,
+    "stddev": 669,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 75,
+    "min": 8,
+    "max": 1000,
+    "stddev": 250.59,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tazicor",
+   "name": "Tazicor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 45,
+    "min": 4,
+    "max": 2300,
+    "stddev": 123.32,
+    "pop": 14
+   },
+   "rerolled": {
+    "median": 190,
+    "min": 2,
+    "max": 2500,
+    "stddev": 555.32,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "tekko",
+   "name": "Tekko",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 137.5,
+    "min": 5,
+    "max": 920,
+    "stddev": 314.71,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 1000,
+    "stddev": 377.13,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenet_agendus",
+   "name": "Tenet Agendus",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 1000,
+    "stddev": 181.49,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 50,
+    "max": 1000,
+    "stddev": 350.5,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenet_diplos",
+   "name": "Tenet Diplos",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.36,
+   "statusChance": 0.14,
+   "unrolled": {
+    "median": 18,
+    "min": 5,
+    "max": 4600,
+    "stddev": 512.35,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 500,
+    "stddev": 123.75,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenet_envoy",
+   "name": "Tenet Envoy",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 35,
+    "min": 5,
+    "max": 1500,
+    "stddev": 87.96,
+    "pop": 15
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 5,
+    "max": 700,
+    "stddev": 176.71,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "tenet_exec",
+   "name": "Tenet Exec",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.38,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 30,
+    "min": 5,
+    "max": 3000,
+    "stddev": 216.76,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 10,
+    "max": 1500,
+    "stddev": 337.04,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "tenet_grigori",
+   "name": "Tenet Grigori",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.38,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 1000,
+    "stddev": 175.89,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 15,
+    "max": 150,
+    "stddev": 48.55,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenet_livia",
+   "name": "Tenet Livia",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.28,
+   "unrolled": {
+    "median": 20,
+    "min": 8,
+    "max": 100,
+    "stddev": 15.32,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 32.5,
+    "min": 10,
+    "max": 1000,
+    "stddev": 247.53,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenet_spirex",
+   "name": "Tenet Spirex",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 2600,
+    "stddev": 569.26,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 52,
+    "min": 30,
+    "max": 150,
+    "stddev": 46.83,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tenora",
+   "name": "Tenora",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 15,
+    "min": 3,
+    "max": 2100,
+    "stddev": 367.07,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 10,
+    "min": 5,
+    "max": 1500,
+    "stddev": 460.55,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tetra",
+   "name": "Tetra",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 22.5,
+    "min": 5,
+    "max": 3200,
+    "stddev": 889.51,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 5,
+    "max": 830,
+    "stddev": 265.15,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "thalys",
+   "name": "Thalys",
+   "weaponClass": "melee",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 90,
+    "min": 15,
+    "max": 2300,
+    "stddev": 125.45,
+    "pop": 18
+   },
+   "rerolled": {
+    "median": 300,
+    "min": 2,
+    "max": 4000,
+    "stddev": 391.41,
+    "pop": 11
+   }
+  },
+  {
+   "slug": "thornbak",
+   "name": "Thornbak",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.06,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 22.5,
+    "min": 10,
+    "max": 1025,
+    "stddev": 436.02,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1000,
+    "min": 40,
+    "max": 2500,
+    "stddev": 1012.32,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tiberon",
+   "name": "Tiberon",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.28,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 2300,
+    "stddev": 523.98,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 9,
+    "max": 750,
+    "stddev": 265.64,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tigris",
+   "name": "Tigris",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.15,
+   "statusChance": 0.168,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 1000,
+    "stddev": 74.16,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 10,
+    "max": 2500,
+    "stddev": 515.99,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tipedo",
+   "name": "Tipedo",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 20,
+    "min": 7,
+    "max": 1000,
+    "stddev": 187.12,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 8,
+    "max": 1000,
+    "stddev": 420.88,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tombfinger",
+   "name": "Tombfinger",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 24.5,
+    "min": 7,
+    "max": 4600,
+    "stddev": 419.75,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 5,
+    "max": 1199,
+    "stddev": 259.1,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "tonbo",
+   "name": "Tonbo",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 150,
+    "min": 20,
+    "max": 2000,
+    "stddev": 904.3,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "tonkkatt",
+   "name": "Tonkkatt",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 15.5,
+    "min": 10,
+    "max": 50,
+    "stddev": 11.53,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 70,
+    "min": 30,
+    "max": 1006,
+    "stddev": 450.96,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "tonkor",
+   "name": "Tonkor",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.17,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 4600,
+    "stddev": 346.32,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 5,
+    "max": 5000,
+    "stddev": 604.64,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "torid",
+   "name": "Torid",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.15,
+   "statusChance": 0.23,
+   "unrolled": {
+    "median": 315,
+    "min": 11,
+    "max": 1500,
+    "stddev": 73.18,
+    "pop": 31
+   },
+   "rerolled": {
+    "median": 400,
+    "min": 3,
+    "max": 8000,
+    "stddev": 408.44,
+    "pop": 59
+   }
+  },
+  {
+   "slug": "trumna",
+   "name": "Trumna",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 35,
+    "min": 9,
+    "max": 2300,
+    "stddev": 157.22,
+    "pop": 9
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 2,
+    "max": 3500,
+    "stddev": 400.52,
+    "pop": 6
+   }
+  },
+  {
+   "slug": "twin_basolk",
+   "name": "Twin Basolk",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.4,
+   "unrolled": {
+    "median": 9.5,
+    "min": 9,
+    "max": 10,
+    "stddev": 0.5,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "twin_grakatas",
+   "name": "Twin Grakatas",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.165,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 70,
+    "stddev": 15.1,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 55,
+    "min": 4,
+    "max": 400,
+    "stddev": 174.32,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "twin_gremlins",
+   "name": "Twin Gremlins",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.23,
+   "unrolled": {
+    "median": 40,
+    "min": 9,
+    "max": 1000,
+    "stddev": 331.46,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 10,
+    "min": 10,
+    "max": 10,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "twin_kohmak",
+   "name": "Twin Kohmak",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.11,
+   "statusChance": 0.138,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 30,
+    "stddev": 7.1,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 95,
+    "min": 5,
+    "max": 1218,
+    "stddev": 479.8,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "twin_krohkur",
+   "name": "Twin Krohkur",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 200,
+    "stddev": 71.2,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "twin_rogga",
+   "name": "Twin Rogga",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.066,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 50,
+    "stddev": 11.73,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 40,
+    "min": 10,
+    "max": 1000,
+    "stddev": 395.87,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "twin_vipers",
+   "name": "Twin Vipers",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.11,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 10,
+    "stddev": 2,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "tysis",
+   "name": "Tysis",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.13,
+   "statusChance": 0.5,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 4400,
+    "stddev": 1094.13,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 45,
+    "min": 5,
+    "max": 200,
+    "stddev": 62.62,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vadarya_prime",
+   "name": "Vadarya Prime",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 4600,
+    "stddev": 383.63,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 13,
+    "max": 2000,
+    "stddev": 471.55,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "vastilok",
+   "name": "Vastilok",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.31,
+   "unrolled": {
+    "median": 20,
+    "min": 10,
+    "max": 500,
+    "stddev": 82.25,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 30,
+    "min": 10,
+    "max": 1000,
+    "stddev": 288.96,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vasto",
+   "name": "Vasto",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 447,
+    "stddev": 57.43,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 10,
+    "max": 380,
+    "stddev": 137.72,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vectis",
+   "name": "Vectis",
+   "weaponClass": "rifle",
+   "incarnon": true,
+   "critChance": 0.3,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 4600,
+    "stddev": 466.73,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 175,
+    "min": 6,
+    "max": 4000,
+    "stddev": 827.79,
+    "pop": 4
+   }
+  },
+  {
+   "slug": "veldt",
+   "name": "Veldt",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.22,
+   "unrolled": {
+    "median": 25,
+    "min": 10,
+    "max": 500,
+    "stddev": 190.67,
+    "pop": 1
+   },
+   "rerolled": null
+  },
+  {
+   "slug": "velocitus",
+   "name": "Velocitus",
+   "weaponClass": "archgun",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 175,
+    "stddev": 40.42,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 325,
+    "min": 60,
+    "max": 800,
+    "stddev": 243.26,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "velox",
+   "name": "Velox",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.14,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 50,
+    "stddev": 11.4,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 150,
+    "min": 40,
+    "max": 250,
+    "stddev": 82.27,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "venato",
+   "name": "Venato",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.34,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 1000,
+    "stddev": 98.36,
+    "pop": 5
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 15,
+    "max": 2500,
+    "stddev": 534.97,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "venka",
+   "name": "Venka",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.32,
+   "statusChance": 0.24,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 50,
+    "stddev": 9.26,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 160,
+    "min": 10,
+    "max": 788,
+    "stddev": 193.71,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "verdilac",
+   "name": "Verdilac",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.21,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 28,
+    "stddev": 7.85,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 80,
+    "min": 15,
+    "max": 400,
+    "stddev": 168.28,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "verglas",
+   "name": "Verglas",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 380,
+    "min": 50,
+    "max": 950,
+    "stddev": 55.4,
+    "pop": 31
+   },
+   "rerolled": {
+    "median": 550,
+    "min": 5,
+    "max": 7000,
+    "stddev": 543.52,
+    "pop": 27
+   }
+  },
+  {
+   "slug": "vericres",
+   "name": "Vericres",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.22,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 252.5,
+    "min": 5,
+    "max": 500,
+    "stddev": 247.5,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 1500,
+    "min": 1500,
+    "max": 1500,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vermisplicer",
+   "name": "Vermisplicer",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 5000,
+    "stddev": 535.18,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 10,
+    "max": 1666,
+    "stddev": 436.24,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "vesper_77",
+   "name": "Vesper 77",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.24,
+   "statusChance": 0.26,
+   "unrolled": {
+    "median": 25,
+    "min": 5,
+    "max": 1100,
+    "stddev": 113.74,
+    "pop": 7
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 3,
+    "max": 1000,
+    "stddev": 260.62,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "vinquibus",
+   "name": "Vinquibus",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.4,
+   "statusChance": 0.2,
+   "unrolled": {
+    "median": 20,
+    "min": 3,
+    "max": 1500,
+    "stddev": 166.07,
+    "pop": 4
+   },
+   "rerolled": {
+    "median": 60,
+    "min": 12,
+    "max": 4000,
+    "stddev": 933.93,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vinquibus_melee",
+   "name": "Vinquibus (Melee)",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 25,
+    "min": 3,
+    "max": 355,
+    "stddev": 43.29,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 90,
+    "min": 40,
+    "max": 1500,
+    "stddev": 471.06,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "viper",
+   "name": "Viper",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.19,
+   "statusChance": 0.11,
+   "unrolled": {
+    "median": 50,
+    "min": 5,
+    "max": 1000,
+    "stddev": 436.53,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 500,
+    "min": 500,
+    "max": 500,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vitrica",
+   "name": "Vitrica",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.23,
+   "statusChance": 0.43,
+   "unrolled": {
+    "median": 50,
+    "min": 5,
+    "max": 1000,
+    "stddev": 70.58,
+    "pop": 16
+   },
+   "rerolled": {
+    "median": 172.5,
+    "min": 2,
+    "max": 4000,
+    "stddev": 499.41,
+    "pop": 7
+   }
+  },
+  {
+   "slug": "volnus",
+   "name": "Volnus",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 30,
+    "min": 4,
+    "max": 300,
+    "stddev": 39.36,
+    "pop": 6
+   },
+   "rerolled": {
+    "median": 62.5,
+    "min": 10,
+    "max": 3000,
+    "stddev": 695.39,
+    "pop": 2
+   }
+  },
+  {
+   "slug": "vondar",
+   "name": "Vondar",
+   "weaponClass": "shotgun",
+   "incarnon": false,
+   "critChance": 0.27,
+   "statusChance": 0.11,
+   "unrolled": {
+    "median": 80,
+    "min": 5,
+    "max": 450,
+    "stddev": 53.95,
+    "pop": 37
+   },
+   "rerolled": {
+    "median": 200,
+    "min": 9,
+    "max": 6500,
+    "stddev": 660.41,
+    "pop": 9
+   }
+  },
+  {
+   "slug": "vulcax",
+   "name": "Vulcax",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 14.5,
+    "min": 8,
+    "max": 2200,
+    "stddev": 476.17,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 250,
+    "min": 250,
+    "max": 250,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vulkar",
+   "name": "Vulkar",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.25,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 10,
+    "stddev": 2.45,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 590,
+    "min": 10,
+    "max": 1000,
+    "stddev": 382.58,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "vulklok",
+   "name": "Vulklok",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": null,
+   "statusChance": null,
+   "unrolled": {
+    "median": 15,
+    "min": 10,
+    "max": 11500,
+    "stddev": 2630.77,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 42,
+    "min": 42,
+    "max": 42,
+    "stddev": 0,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "war",
+   "name": "War",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.32,
+   "unrolled": {
+    "median": 31.5,
+    "min": 10,
+    "max": 4135,
+    "stddev": 360.18,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 87.5,
+    "min": 2,
+    "max": 8200,
+    "stddev": 1012.64,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "wolf_sledge",
+   "name": "Wolf Sledge",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.17,
+   "statusChance": 0.33,
+   "unrolled": {
+    "median": 15,
+    "min": 9,
+    "max": 80,
+    "stddev": 14.15,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 22.5,
+    "min": 8,
+    "max": 300,
+    "stddev": 73.66,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "wrath",
+   "name": "Wrath",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.3,
+   "statusChance": 0.15,
+   "unrolled": {
+    "median": 20,
+    "min": 5,
+    "max": 300,
+    "stddev": 63.58,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 110,
+    "min": 40,
+    "max": 1000,
+    "stddev": 339.04,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "xoris",
+   "name": "Xoris",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.2,
+   "statusChance": 0.18,
+   "unrolled": {
+    "median": 30,
+    "min": 2,
+    "max": 2000,
+    "stddev": 142.97,
+    "pop": 8
+   },
+   "rerolled": {
+    "median": 105,
+    "min": 4,
+    "max": 3000,
+    "stddev": 490.95,
+    "pop": 3
+   }
+  },
+  {
+   "slug": "zakti",
+   "name": "Zakti",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.08,
+   "statusChance": 0.42,
+   "unrolled": {
+    "median": 15,
+    "min": 5,
+    "max": 75,
+    "stddev": 16.45,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 20,
+    "max": 75,
+    "stddev": 18,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "zarr",
+   "name": "Zarr",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.25,
+   "statusChance": 0.31,
+   "unrolled": {
+    "median": 40,
+    "min": 10,
+    "max": 2300,
+    "stddev": 129.27,
+    "pop": 13
+   },
+   "rerolled": {
+    "median": 170,
+    "min": 20,
+    "max": 4000,
+    "stddev": 364.65,
+    "pop": 9
+   }
+  },
+  {
+   "slug": "zenistar",
+   "name": "Zenistar",
+   "weaponClass": "melee",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 20,
+    "min": 9,
+    "max": 1500,
+    "stddev": 215.6,
+    "pop": 2
+   },
+   "rerolled": {
+    "median": 99,
+    "min": 15,
+    "max": 2043,
+    "stddev": 460.09,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "zenith",
+   "name": "Zenith",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.1,
+   "statusChance": 0.34,
+   "unrolled": {
+    "median": 15,
+    "min": 2,
+    "max": 1000,
+    "stddev": 147.14,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 300,
+    "min": 20,
+    "max": 4000,
+    "stddev": 794.11,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "zhuge",
+   "name": "Zhuge",
+   "weaponClass": "rifle",
+   "incarnon": false,
+   "critChance": 0.26,
+   "statusChance": 0.35,
+   "unrolled": {
+    "median": 20,
+    "min": 4,
+    "max": 2046,
+    "stddev": 452.33,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 100,
+    "min": 35,
+    "max": 150,
+    "stddev": 40.83,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "zylok",
+   "name": "Zylok",
+   "weaponClass": "pistol",
+   "incarnon": true,
+   "critChance": 0.12,
+   "statusChance": 0.36,
+   "unrolled": {
+    "median": 19,
+    "min": 6,
+    "max": 1000,
+    "stddev": 120.27,
+    "pop": 3
+   },
+   "rerolled": {
+    "median": 50,
+    "min": 14,
+    "max": 1500,
+    "stddev": 505.02,
+    "pop": 1
+   }
+  },
+  {
+   "slug": "zymos",
+   "name": "Zymos",
+   "weaponClass": "pistol",
+   "incarnon": false,
+   "critChance": 0.05,
+   "statusChance": 0.3,
+   "unrolled": {
+    "median": 10,
+    "min": 5,
+    "max": 1000,
+    "stddev": 331.48,
+    "pop": 1
+   },
+   "rerolled": {
+    "median": 525,
+    "min": 50,
+    "max": 1000,
+    "stddev": 475,
+    "pop": 1
+   }
+  }
+ ]
+}

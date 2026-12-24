@@ -1,0 +1,80 @@
+import { writeFile } from 'node:fs/promises';
+import type { PriceStats, RivenSnapshot, RivenWeapon } from '../src/features/rivens/types/index.ts';
+import { get, parseWeekly, resolveClass, WEAPONS_URL, WEEKLY_URL, WFCD_MISC_URL, WFCD_WEAPON_URLS, type WeeklyRow } from './sources.ts';
+
+interface MarketWeapon { slug: string; group: string; rivenType: string; i18n: { en: { name: string } } }
+interface WfcdItem { name: string; tags?: string[]; criticalChance?: number; procChance?: number }
+
+const OUT = new URL('../src/features/rivens/data/snapshot.json', import.meta.url);
+const VARIANTS = /^(mk1-|kuva |tenet |coda |prisma |mara |dex |rakta |sancti |secura |synoid |telos |vaykor |carmine )|( prime| vandal| wraith)$/g;
+const family = (name: string) => name.toLowerCase().replace(VARIANTS, '');
+
+const [weeklyRes, market, misc, ...wfcd] = await Promise.all([
+  get(WEEKLY_URL),
+  get(WEAPONS_URL).then((r) => r.json() as Promise<{ data: MarketWeapon[] }>),
+  get(WFCD_MISC_URL).then((r) => r.json() as Promise<WfcdItem[]>),
+  ...WFCD_WEAPON_URLS.map((u) => get(u).then((r) => r.json() as Promise<WfcdItem[]>)),
+]);
+const weekly = parseWeekly(await weeklyRes.text());
+
+const prices = new Map<string, WeeklyRow[]>();
+for (const row of weekly) {
+  if (!row.compatibility) continue;
+  const key = row.compatibility.toLowerCase();
+  prices.set(key, [...(prices.get(key) ?? []), row]);
+}
+
+const stats = new Map<string, WfcdItem[]>();
+for (const item of wfcd.flat()) {
+  // O nome exato também entra: "Dex Dakra" e afins têm Riven próprio.
+  for (const key of new Set([family(item.name), item.name.toLowerCase()])) stats.set(key, [...(stats.get(key) ?? []), item]);
+}
+
+const genesis = new Set(misc.filter((i) => i.name.endsWith(' Incarnon Genesis')).map((i) => i.name.replace(' Incarnon Genesis', '').toLowerCase()));
+
+const hasNativeIncarnon = (i: WfcdItem) => i.tags?.includes('Incarnon') ?? false;
+
+const toPrice = (row: WeeklyRow | undefined): PriceStats | null =>
+  row ? { median: row.median, min: row.min, max: row.max, stddev: row.stddev, pop: row.pop } : null;
+const highest = (values: (number | undefined)[]) => {
+  const known = values.filter((v) => v !== undefined);
+  return known.length ? Number(Math.max(...known).toFixed(3)) : null;
+};
+
+const weapons = market.data
+  .map((w): RivenWeapon => {
+    const name = w.i18n.en.name;
+    const key = name.toLowerCase();
+    const rows = prices.get(key) ?? [];
+    const items = stats.get(key) ?? [];
+    return {
+      slug: w.slug,
+      name,
+      weaponClass: resolveClass(rows[0]?.itemType, w.group, w.rivenType),
+      incarnon: genesis.has(key) || items.some(hasNativeIncarnon),
+      critChance: highest(items.map((i) => i.criticalChance)),
+      statusChance: highest(items.map((i) => i.procChance)),
+      unrolled: toPrice(rows.find((r) => !r.rerolled)),
+      rerolled: toPrice(rows.find((r) => r.rerolled)),
+    };
+  })
+  .sort((a, b) => a.slug.localeCompare(b.slug));
+
+const known = new Set(weapons.map((w) => w.name.toLowerCase()));
+const orphanPrices = [...prices.keys()].filter((k) => !known.has(k));
+const orphanGenesis = [...genesis].filter((k) => !known.has(k));
+if (weapons.length < 300 || prices.size < 200) throw new Error(`Snapshot suspeito: ${weapons.length} armas, ${prices.size} com preço`);
+
+const modified = weeklyRes.headers.get('last-modified');
+const snapshot: RivenSnapshot = {
+  generatedAt: new Date().toISOString(),
+  pricesAt: modified ? new Date(modified).toISOString() : null,
+  platform: 'pc',
+  weapons,
+};
+await writeFile(OUT, `${JSON.stringify(snapshot, null, 1)}\n`);
+
+console.log(`${weapons.length} armas, ${weapons.filter((w) => w.unrolled).length} com preço sem reroll, ${weapons.filter((w) => w.incarnon).length} Incarnon`);
+console.log('Sem atributos da arma:', weapons.filter((w) => w.critChance === null).map((w) => w.name).join(', ') || 'nenhuma');
+if (orphanPrices.length) console.warn('Preço sem arma:', orphanPrices.join(', '));
+if (orphanGenesis.length) console.warn('Genesis sem arma:', orphanGenesis.join(', '));
