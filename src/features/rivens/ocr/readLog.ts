@@ -2,13 +2,13 @@ import type { DraftEntry } from '../utils/draft.ts';
 import type { ParsedRiven } from '../utils/parseText.ts';
 
 /** Chave de envio do projeto no PostHog. É pública: só grava, não lê. Vazia, nada é enviado e o aviso não aparece. */
-const PROJECT_KEY = '';
-const CAPTURE_URL = 'https://eu.i.posthog.com/i/v0/e/';
+const PROJECT_KEY = 'phc_CcK3zBE7VY6sDCuQLJcodfSq8Wzb4ddbYD9dVvPDXjKV';
+const CAPTURE_URL = 'https://us.i.posthog.com/i/v0/e/';
 
 const STORAGE_KEY = 'wfc:readLog';
 const MAX_TEXT = 500;
 
-export const LOG_AVAILABLE = import.meta.env.PROD && PROJECT_KEY !== '';
+export const LOG_AVAILABLE = import.meta.env.PROD && PROJECT_KEY.length > 0;
 
 let enabled = initialChoice();
 
@@ -40,7 +40,8 @@ function send(event: string, readId: string, properties: Properties) {
     api_key: PROJECT_KEY,
     event,
     distinct_id: readId,
-    properties: { ...properties, read_id: readId, $process_person_profile: false, $geoip_disable: true },
+    // Sem $ip no evento, o PostHog usa o IP de quem enviou.
+    properties: { ...properties, read_id: readId, $ip: '0.0.0.0', $process_person_profile: false, $geoip_disable: true },
   };
   // keepalive: a correção costuma sair quando a pessoa fecha a página. Falha no registro não atrapalha o uso.
   fetch(CAPTURE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
