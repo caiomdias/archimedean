@@ -17,6 +17,13 @@ describe('snapshot', () => {
     expect(find('acceltra')?.incarnon).toBe(false);
   });
 
+  it('usa o crítico da forma Incarnon quando é o maior', () => {
+    const crit = (slug: string) => weapons.find((w) => w.slug === slug)!.critChance;
+    expect(crit('strun')).toBeGreaterThan(0.4);
+    // A forma Incarnon da Soma tem crítico menor que o da arma normal.
+    expect(crit('soma')).toBeGreaterThanOrEqual(0.3);
+  });
+
   it('usa a classe oficial para arch-gun e kitgun', () => {
     expect(find('imperator')?.weaponClass).toBe('archgun');
     expect(find('tombfinger')?.weaponClass).toBe('pistol');

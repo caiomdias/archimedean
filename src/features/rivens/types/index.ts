@@ -14,7 +14,7 @@ export interface RivenWeapon {
   name: string;
   weaponClass: WeaponClass;
   incarnon: boolean;
-  /** Maior valor entre as variantes (Prime, Kuva...). Null quando a fonte não traz. */
+  /** Maior valor entre as variantes (Prime, Kuva...) e a forma Incarnon. Null quando a fonte não traz. */
   critChance: number | null;
   statusChance: number | null;
   unrolled: PriceStats | null;

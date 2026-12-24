@@ -17,8 +17,24 @@ describe('triage', () => {
     expect(triage(weapon(price(median))).verdict).toBe(verdict);
   });
 
-  it('Incarnon é sempre guardar, mesmo barata', () => {
+  it('Incarnon sem roll informado é guardar, mesmo barata', () => {
     expect(triage(weapon(price(5), true))).toEqual({ verdict: 'keep', reasons: ['incarnon'] });
+  });
+
+  it.each([
+    [5, 'S', 'keep'],
+    [5, 'A', 'keep'],
+    [5, 'B', 'reroll'],
+    [5, 'C', 'reroll'],
+    [30, 'C', 'reroll'],
+    [80, 'C', 'keep'],
+  ] as const)('Incarnon com mediana %s e roll %s vira %s', (median, tier, verdict) => {
+    expect(triage(weapon(price(median), true), tier).verdict).toBe(verdict);
+  });
+
+  it('Incarnon nunca vai para a transmutação, e preço alto duvidoso não segura roll fraco', () => {
+    expect(triage(weapon(null, true), 'C').verdict).toBe('reroll');
+    expect(triage(weapon(price(4600, { stddev: 0, pop: 1 }), true), 'C').verdict).toBe('reroll');
   });
 
   it('nunca manda transmutar sem preço', () => {

@@ -26,10 +26,15 @@ export function isThinData(price: PriceStats): boolean {
 
 /** Sem `tier`, avalia só a arma (Riven ainda sem os atributos digitados). */
 export function triage(weapon: RivenWeapon, tier?: Tier): Triage {
-  if (weapon.incarnon) return { verdict: 'keep', reasons: ['incarnon'] };
-
   const price = weapon.unrolled;
   const roll: Reason[] = tier === undefined ? [] : isGoodRoll(tier) ? ['good-roll'] : ['weak-roll'];
+  if (weapon.incarnon) {
+    // A arma justifica o Kuva: roll fraco pede reroll, nunca transmutação. Se já vende caro como está, guardar.
+    const sellsAsIs = price !== null && price.median >= PRICE_CUTS.keep && !isThinData(price);
+    if (tier === undefined || isGoodRoll(tier)) return { verdict: 'keep', reasons: ['incarnon', ...roll] };
+    return sellsAsIs ? { verdict: 'keep', reasons: ['high-price', ...roll] } : { verdict: 'reroll', reasons: ['incarnon', ...roll] };
+  }
+
   // Transmutar é irreversível: sem preço, nunca recomendar.
   if (!price) return { verdict: 'check-market', reasons: ['no-data', ...roll] };
 

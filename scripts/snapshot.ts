@@ -3,7 +3,8 @@ import type { PriceStats, RivenSnapshot, RivenWeapon } from '../src/features/riv
 import { get, parseWeekly, resolveClass, WEAPONS_URL, WEEKLY_URL, WFCD_MISC_URL, WFCD_WEAPON_URLS, type WeeklyRow } from './sources.ts';
 
 interface MarketWeapon { slug: string; group: string; rivenType: string; i18n: { en: { name: string } } }
-interface WfcdItem { name: string; tags?: string[]; criticalChance?: number; procChance?: number }
+interface WfcdAttack { name?: string; crit_chance?: number; status_chance?: number }
+interface WfcdItem { name: string; tags?: string[]; criticalChance?: number; procChance?: number; attacks?: WfcdAttack[] }
 
 const OUT = new URL('../src/features/rivens/data/snapshot.json', import.meta.url);
 const VARIANTS = /^(mk1-|kuva |tenet |coda |prisma |mara |dex |rakta |sancti |secura |synoid |telos |vaykor |carmine )|( prime| vandal| wraith)$/g;
@@ -34,6 +35,10 @@ const genesis = new Set(misc.filter((i) => i.name.endsWith(' Incarnon Genesis'))
 
 const hasNativeIncarnon = (i: WfcdItem) => i.tags?.includes('Incarnon') ?? false;
 
+/** A forma Incarnon tem crítico e status próprios. Nos ataques, a fonte usa 0 a 100; no item, 0 a 1. */
+const incarnonChances = (i: WfcdItem, stat: 'crit_chance' | 'status_chance') =>
+  (i.attacks ?? []).filter((a) => a.name?.includes('Incarnon Form')).map((a) => (a[stat] === undefined ? undefined : a[stat] / 100));
+
 const toPrice = (row: WeeklyRow | undefined): PriceStats | null =>
   row ? { median: row.median, min: row.min, max: row.max, stddev: row.stddev, pop: row.pop } : null;
 const highest = (values: (number | undefined)[]) => {
@@ -52,8 +57,8 @@ const weapons = market.data
       name,
       weaponClass: resolveClass(rows[0]?.itemType, w.group, w.rivenType),
       incarnon: genesis.has(key) || items.some(hasNativeIncarnon),
-      critChance: highest(items.map((i) => i.criticalChance)),
-      statusChance: highest(items.map((i) => i.procChance)),
+      critChance: highest(items.flatMap((i) => [i.criticalChance, ...incarnonChances(i, 'crit_chance')])),
+      statusChance: highest(items.flatMap((i) => [i.procChance, ...incarnonChances(i, 'status_chance')])),
       unrolled: toPrice(rows.find((r) => !r.rerolled)),
       rerolled: toPrice(rows.find((r) => r.rerolled)),
     };

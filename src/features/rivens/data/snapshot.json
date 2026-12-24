@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:54:33.422Z",
+ "generatedAt": "2026-12-24T13:30:50.429Z",
  "pricesAt": "2026-12-21T01:00:03.000Z",
  "platform": "pc",
  "weapons": [
@@ -546,7 +546,7 @@
    "name": "Angstrum",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.18,
+   "critChance": 0.26,
    "statusChance": 0.26,
    "unrolled": {
     "median": 20,
@@ -820,8 +820,8 @@
    "name": "Atomos",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.15,
-   "statusChance": 0.21,
+   "critChance": 0.18,
+   "statusChance": 0.41,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -968,8 +968,8 @@
    "name": "Ballistica",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.2,
-   "statusChance": 0.15,
+   "critChance": 0.3,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 30,
     "min": 8,
@@ -1100,8 +1100,8 @@
    "name": "Boar",
    "weaponClass": "shotgun",
    "incarnon": true,
-   "critChance": 0.15,
-   "statusChance": 0.113,
+   "critChance": 0.2,
+   "statusChance": 0.24,
    "unrolled": {
     "median": 100,
     "min": 10,
@@ -1160,7 +1160,7 @@
    "name": "Boltor",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.3,
+   "critChance": 0.36,
    "statusChance": 0.34,
    "unrolled": {
     "median": 20,
@@ -1204,8 +1204,8 @@
    "name": "Braton",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.16,
-   "statusChance": 0.26,
+   "critChance": 0.38,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 20,
     "min": 2,
@@ -1264,8 +1264,8 @@
    "name": "Bronco",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.06,
-   "statusChance": 0.129,
+   "critChance": 0.24,
+   "statusChance": 0.257,
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -1330,7 +1330,7 @@
    "name": "Burston",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.18,
+   "critChance": 0.3,
    "statusChance": 0.3,
    "unrolled": {
     "median": 300.5,
@@ -1610,7 +1610,7 @@
    "name": "Cestra",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.06,
+   "critChance": 0.5,
    "statusChance": 0.2,
    "unrolled": {
     "median": 12,
@@ -2126,7 +2126,7 @@
    "name": "Dera",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.08,
+   "critChance": 0.3,
    "statusChance": 0.3,
    "unrolled": {
     "median": 15,
@@ -2148,8 +2148,8 @@
    "name": "Despair",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.16,
-   "statusChance": 0.16,
+   "critChance": 0.3,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -2351,7 +2351,7 @@
    "weaponClass": "rifle",
    "incarnon": true,
    "critChance": 0.5,
-   "statusChance": 0.2,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 15.5,
     "min": 9,
@@ -2602,8 +2602,8 @@
    "name": "Dual Toxocyst",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.05,
-   "statusChance": 0.37,
+   "critChance": 0.11,
+   "statusChance": 0.43,
    "unrolled": {
     "median": 130,
     "min": 5,
@@ -3003,7 +3003,7 @@
    "weaponClass": "shotgun",
    "incarnon": true,
    "critChance": 0.2,
-   "statusChance": 0.055,
+   "statusChance": 0.2,
    "unrolled": {
     "median": 40,
     "min": 2,
@@ -3156,7 +3156,7 @@
    "name": "Furis",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.14,
+   "critChance": 0.26,
    "statusChance": 0.28,
    "unrolled": {
     "median": 50,
@@ -3387,7 +3387,7 @@
    "weaponClass": "rifle",
    "incarnon": true,
    "critChance": 0.3,
-   "statusChance": 0.21,
+   "statusChance": 0.27,
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -4498,8 +4498,8 @@
    "name": "Kunai",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.08,
-   "statusChance": 0.08,
+   "critChance": 0.18,
+   "statusChance": 0.16,
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -4762,7 +4762,7 @@
    "name": "Lato",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.3,
+   "critChance": 0.36,
    "statusChance": 0.2,
    "unrolled": {
     "median": 19,
@@ -4784,8 +4784,8 @@
    "name": "Latron",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.26,
-   "statusChance": 0.26,
+   "critChance": 0.48,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 40,
     "min": 2,
@@ -4872,8 +4872,8 @@
    "name": "Lex",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.25,
-   "statusChance": 0.25,
+   "critChance": 0.35,
+   "statusChance": 0.44,
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -5096,8 +5096,8 @@
    "name": "Miter",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.05,
-   "statusChance": 0.5,
+   "critChance": 0.2,
+   "statusChance": 0.56,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5508,8 +5508,8 @@
    "name": "Onos",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.26,
-   "statusChance": 0.22,
+   "critChance": 0.38,
+   "statusChance": 0.26,
    "unrolled": {
     "median": 20,
     "min": 2,
@@ -5728,7 +5728,7 @@
    "name": "Paris",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.45,
+   "critChance": 0.5,
    "statusChance": 0.2,
    "unrolled": {
     "median": 25,
@@ -6890,7 +6890,7 @@
    "name": "Sicarus",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.25,
+   "critChance": 0.3,
    "statusChance": 0.2,
    "unrolled": {
     "median": 22,
@@ -7368,8 +7368,8 @@
    "name": "Strun",
    "weaponClass": "shotgun",
    "incarnon": true,
-   "critChance": 0.24,
-   "statusChance": 0.12,
+   "critChance": 0.56,
+   "statusChance": 0.46,
    "unrolled": {
     "median": 40,
     "min": 10,
@@ -7406,8 +7406,8 @@
    "name": "Stug",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.05,
-   "statusChance": 0,
+   "critChance": 0.15,
+   "statusChance": 0.2,
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -7517,7 +7517,7 @@
    "weaponClass": "rifle",
    "incarnon": true,
    "critChance": 0.35,
-   "statusChance": 0.25,
+   "statusChance": 0.3,
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -8058,8 +8058,8 @@
    "name": "Torid",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.15,
-   "statusChance": 0.23,
+   "critChance": 0.29,
+   "statusChance": 0.39,
    "unrolled": {
     "median": 315,
     "min": 11,
@@ -8304,7 +8304,7 @@
    "name": "Vasto",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.22,
+   "critChance": 0.3,
    "statusChance": 0.22,
    "unrolled": {
     "median": 20,
@@ -8326,7 +8326,7 @@
    "name": "Vectis",
    "weaponClass": "rifle",
    "incarnon": true,
-   "critChance": 0.3,
+   "critChance": 0.35,
    "statusChance": 0.3,
    "unrolled": {
     "median": 20,
@@ -8958,8 +8958,8 @@
    "name": "Zylok",
    "weaponClass": "pistol",
    "incarnon": true,
-   "critChance": 0.12,
-   "statusChance": 0.36,
+   "critChance": 0.26,
+   "statusChance": 0.4,
    "unrolled": {
     "median": 19,
     "min": 6,
