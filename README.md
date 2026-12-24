@@ -6,15 +6,34 @@ Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Fu
 
 Para usar: https://caiomdias.github.io/archimedean/
 
-## Fluxo
+## Arquitetura
 
-![Fluxo do app: o texto colado passa pelo leitor e preenche o formulário, a busca de arma vai direto ao formulário, e a nota do roll se junta aos dados da arma para gerar a decisão](docs/fluxo.svg)
+![Arquitetura do app: o print vira texto no leitor de print, o texto passa pelo leitor de texto e preenche a carta, a busca de arma vai direto à carta, e a nota do roll se junta aos dados da arma para gerar a decisão. Fora do aparelho ficam só o robô de preços e o registro das leituras de print](docs/fluxo.svg)
 
-- Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
-- O print é lido no próprio aparelho pelo [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0). A imagem não é enviada. O leitor tem cerca de 14 MB e só é baixado no primeiro print.
-- Para corrigir erros de leitura, o app envia ao [PostHog](https://posthog.com) o texto lido do card, a arma, os valores, a avaliação mostrada (preço, nota e decisão) e o que foi corrigido na carta. Sem a imagem e sem identificar a pessoa. Se o print não tiver um Riven, vai só o resultado, sem texto. Dá para desligar na tela inicial.
-- Leitura melhor: um card por print, em inglês e recortado. Prints muito grandes podem perder o sinal ou parte do número.
-- A decisão aparece só com a arma e se ajusta quando a nota sai.
+- **Sem servidor próprio.** Leitura, cálculo e decisão rodam no navegador. Os preços vêm do snapshot salvo no app.
+- **Dois serviços de fora.** Um robô do GitHub atualiza preços e armas toda segunda, e o PostHog guarda o registro das leituras de print.
+- **A decisão aparece só com a arma** e se ajusta quando a nota sai.
+
+## Leitura de print
+
+- O [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0) lê o print no próprio aparelho. A imagem não é enviada.
+- O leitor tem cerca de 14 MB e só é baixado no primeiro print. Os modelos ficam no repositório, sem depender de outro servidor.
+- Melhor resultado: um card por print, em inglês e recortado. Em print muito grande, o leitor pode perder o sinal ou parte do número.
+- Confira sempre os valores: "Ver o print" mostra a imagem junto da carta.
+
+## O que é enviado
+
+Só a leitura de print gera registro. Serve para achar e corrigir erros do leitor.
+
+| Evento | Quando | O que leva |
+|---|---|---|
+| `print_read` | A cada print | Resultado e tempo. Se achou um Riven: texto lido, arma, valores, dúvidas, preço, nota e decisão |
+| `print_corrected` | Ao sair da carta ou da página, se algo lido foi corrigido | Valor lido e corrigido, a avaliação nova e se a decisão mudou |
+
+- **Nunca vai:** a imagem, nem o texto de um print sem Riven.
+- **Sem identificar a pessoa:** o id é de cada leitura, e o evento leva um IP neutro no lugar do real.
+- **Para desligar:** "Desligar envio", na tela inicial ou em "Ver o print". Quem ativou "não rastrear" no navegador já começa desligado.
+- **Em desenvolvimento, nada é enviado.** Se publicar um fork, troque ou esvazie `PROJECT_KEY` em [`readLog.ts`](src/features/rivens/ocr/readLog.ts); vazia, o registro e o aviso somem.
 
 ## Como o roll vira nota
 
@@ -57,7 +76,10 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 - `src/app/modules.ts`: módulos do menu. Para criar um, veja o comentário no arquivo.
 - `src/i18n/messages.ts`: textos em PT-BR e EN.
 - `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido.
-- `src/features/rivens/ocr/`: leitura de print. `cleanOcr.ts` limpa as linhas lidas e entrega o texto ao `parseText.ts`. `readLog.ts` tem o registro das leituras.
+- `src/features/rivens/ocr/`: leitura de print.
+  - `readImage.ts` prepara a imagem e chama o `ocr.worker.ts`, que roda o PaddleOCR.js fora da tela principal.
+  - `cleanOcr.ts` limpa as linhas lidas e entrega o texto ao `parseText.ts`.
+  - `readLog.ts` monta e envia o registro das leituras.
 - `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal escolhido ou deduzido, rank, atributo faltando).
 - `src/features/rivens/data/attributes.ts`: valores base por classe.
 - `src/features/rivens/utils/roll.ts`: fórmula, ranges e qualidade.
