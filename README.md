@@ -1,8 +1,15 @@
 # Warframe Companion
 
-App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, esperar um roll excelente ou transmutar.
+App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
-Fluxo: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Também dá para colar o texto do Riven em qualquer ponto da tela, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`. Leitura de print ainda não existe.
+Uso: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Também dá para colar o texto do Riven em qualquer ponto da tela, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`. Leitura de print ainda não existe.
+
+## Fluxo
+
+![Fluxo do app: o texto colado passa pelo leitor e preenche o formulário, a busca de arma vai direto ao formulário, e a nota do roll se junta aos dados da arma para gerar a decisão](docs/fluxo.svg)
+
+- Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
+- A decisão aparece só com a arma e se ajusta quando a nota sai.
 
 ## Comandos
 

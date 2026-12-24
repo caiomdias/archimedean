@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="570" viewBox="0 0 680 570" role="img">
+  <title>Fluxo do Warframe Companion</title>
+  <desc>O texto colado passa pelo leitor e preenche o formulário; a busca de arma vai direto ao formulário. Dele saem o cálculo do roll e a consulta dos dados da arma, que se juntam na decisão. A leitura de print, tracejada, ainda não existe.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; text-anchor: middle; }
+    .t { font-size: 14px; font-weight: 600; } .s { font-size: 12px; } .l { font-size: 12px; text-anchor: start; fill: #444; }
+    .fundo { fill: #fff; } .seta { stroke: #727272; stroke-width: 1.5; }
+    .tela rect { fill: #f4f4f4; stroke: #878787; } .tela text { fill: #2c2c2c; }
+    .calculo rect { fill: #eeedfe; stroke: #534ab7; } .calculo text { fill: #3c3489; }
+    .dados rect { fill: #e1f5ee; stroke: #0f6e56; } .dados text { fill: #085041; }
+    @media (prefers-color-scheme: dark) {
+      .fundo { fill: #1b1726; } .l { fill: #d1d1d1; } .seta { stroke: #b3b3b3; }
+      .tela rect { fill: #2c2c2c; stroke: #b3b3b3; } .tela text { fill: #efefef; }
+      .calculo rect { fill: #3c3489; stroke: #afa9ec; } .calculo text { fill: #eeedfe; }
+      .dados rect { fill: #085041; stroke: #5dcaa5; } .dados text { fill: #e1f5ee; }
+    }
+  </style>
+  <defs><marker id="ponta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#8a8a8a" stroke-width="1.5"/></marker></defs>
+  <rect class="fundo" width="680" height="570" rx="12"/>
+  <g class="tela"><rect x="40" y="40" width="180" height="56" rx="8" stroke-dasharray="5 4"/><text class="t" x="130" y="63">Print do jogo</text><text class="s" x="130" y="82">Futuro, via OCR</text></g>
+  <g class="tela"><rect x="250" y="40" width="180" height="56" rx="8"/><text class="t" x="340" y="63">Colar texto</text><text class="s" x="340" y="82">Bot, chat ou carta</text></g>
+  <g class="tela"><rect x="460" y="40" width="180" height="56" rx="8"/><text class="t" x="550" y="63">Buscar arma</text><text class="s" x="550" y="82">Preenche à mão</text></g>
+  <line class="seta" x1="130" y1="96" x2="130" y2="136" marker-end="url(#ponta)" stroke-dasharray="5 4"/>
+  <line class="seta" x1="340" y1="96" x2="340" y2="136" marker-end="url(#ponta)"/>
+  <line class="seta" x1="550" y1="96" x2="550" y2="236" marker-end="url(#ponta)"/>
+  <g class="calculo"><rect x="40" y="140" width="390" height="56" rx="8"/><text class="t" x="235" y="163">Leitor de texto</text><text class="s" x="235" y="182">Acha arma, atributos e valores</text></g>
+  <line class="seta" x1="235" y1="196" x2="235" y2="236" marker-end="url(#ponta)"/>
+  <g class="tela"><rect x="40" y="240" width="600" height="56" rx="8"/><text class="t" x="340" y="263">Formulário do Riven</text><text class="s" x="340" y="282">Você confere e corrige</text></g>
+  <line class="seta" x1="130" y1="296" x2="130" y2="336" marker-end="url(#ponta)"/>
+  <line class="seta" x1="550" y1="296" x2="550" y2="336" marker-end="url(#ponta)"/>
+  <g class="calculo"><rect x="40" y="340" width="180" height="56" rx="8"/><text class="t" x="130" y="363">Faixa do roll</text><text class="s" x="130" y="382">Rank, tipo e %</text></g>
+  <line class="seta" x1="220" y1="368" x2="246" y2="368" marker-end="url(#ponta)"/>
+  <g class="calculo"><rect x="250" y="340" width="180" height="56" rx="8"/><text class="t" x="340" y="363">Nota S, A, B ou C</text><text class="s" x="340" y="382">Peso por atributo</text></g>
+  <g class="dados"><rect x="460" y="340" width="180" height="56" rx="8"/><text class="t" x="550" y="363">Dados da arma</text><text class="s" x="550" y="382">Preço e Incarnon</text></g>
+  <line class="seta" x1="340" y1="396" x2="340" y2="436" marker-end="url(#ponta)"/>
+  <line class="seta" x1="550" y1="396" x2="550" y2="436" marker-end="url(#ponta)"/>
+  <g class="calculo"><rect x="250" y="440" width="390" height="56" rx="8"/><text class="t" x="445" y="463">Decisão no topo da carta</text><text class="s" x="445" y="482">Guardar, rerolar, conferir ou transmutar</text></g>
+  <g class="tela"><rect x="40" y="526" width="12" height="12" rx="2"/></g><text class="l" x="60" y="536">Tela</text>
+  <g class="calculo"><rect x="120" y="526" width="12" height="12" rx="2"/></g><text class="l" x="140" y="536">Cálculo</text>
+  <g class="dados"><rect x="220" y="526" width="12" height="12" rx="2"/></g><text class="l" x="240" y="536">Dados salvos no app</text>
+</svg>
