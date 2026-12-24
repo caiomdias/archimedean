@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" role="img">
   <title>Arquitetura do Archimedean</title>
-  <desc>O print passa pelo leitor de print, que o transforma em texto. Esse texto, ou o texto colado, passa pelo leitor de texto e preenche a carta; a busca de arma vai direto à carta. Dela saem o cálculo do roll e a consulta dos dados da arma, que se juntam na decisão. Tudo isso roda no aparelho. Fora dele ficam só o robô que atualiza preços e armas toda segunda, e o registro das leituras de print no PostHog, que a pessoa pode desligar.</desc>
+  <desc>O print passa pelo leitor de print, que o transforma em texto. Esse texto, ou o texto colado, passa pelo leitor de texto e preenche a carta; a busca pelo nome vai direto à carta. Dela saem o cálculo do roll e a consulta dos dados do Riven, que se juntam na decisão. Tudo isso roda no aparelho. Fora dele ficam só o robô que atualiza preços e armas toda segunda, e o registro das leituras de print no PostHog, que a pessoa pode desligar.</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; text-anchor: middle; }
     .t { font-size: 14px; font-weight: 600; } .s { font-size: 12px; } .l { font-size: 12px; text-anchor: start; fill: #444; }
@@ -21,13 +21,13 @@
   <rect class="fundo" width="900" height="660" rx="12"/>
   <g class="tela"><rect x="40" y="40" width="180" height="56" rx="8"/><text class="t" x="130" y="63">Print do jogo</text><text class="s" x="130" y="82">Colar ou escolher</text></g>
   <g class="tela"><rect x="250" y="40" width="180" height="56" rx="8"/><text class="t" x="340" y="63">Colar texto</text><text class="s" x="340" y="82">Bot, chat ou carta</text></g>
-  <g class="tela"><rect x="460" y="40" width="180" height="56" rx="8"/><text class="t" x="550" y="63">Buscar arma</text><text class="s" x="550" y="82">Preenche à mão</text></g>
+  <g class="tela"><rect x="460" y="40" width="180" height="56" rx="8"/><text class="t" x="550" y="63">Buscar pelo nome</text><text class="s" x="550" y="82">Preenche à mão</text></g>
   <line class="seta" x1="130" y1="96" x2="130" y2="136" marker-end="url(#ponta)"/>
   <line class="seta" x1="340" y1="96" x2="340" y2="236" marker-end="url(#ponta)"/>
   <line class="seta" x1="550" y1="96" x2="550" y2="336" marker-end="url(#ponta)"/>
   <g class="calculo"><rect x="40" y="140" width="180" height="56" rx="8"/><text class="t" x="130" y="163">Leitor de print</text><text class="s" x="130" y="182">PaddleOCR.js</text></g>
   <line class="seta" x1="130" y1="196" x2="130" y2="236" marker-end="url(#ponta)"/>
-  <g class="calculo"><rect x="40" y="240" width="390" height="56" rx="8"/><text class="t" x="235" y="263">Leitor de texto</text><text class="s" x="235" y="282">Acha arma, atributos e valores</text></g>
+  <g class="calculo"><rect x="40" y="240" width="390" height="56" rx="8"/><text class="t" x="235" y="263">Leitor de texto</text><text class="s" x="235" y="282">Acha nome, atributos e valores</text></g>
   <line class="seta" x1="235" y1="296" x2="235" y2="336" marker-end="url(#ponta)"/>
   <g class="tela"><rect x="40" y="340" width="600" height="56" rx="8"/><text class="t" x="340" y="363">Carta do Riven</text><text class="s" x="340" y="382">Você confere e corrige</text></g>
   <line class="seta" x1="130" y1="396" x2="130" y2="436" marker-end="url(#ponta)"/>
@@ -35,7 +35,7 @@
   <g class="calculo"><rect x="40" y="440" width="180" height="56" rx="8"/><text class="t" x="130" y="463">Faixa do roll</text><text class="s" x="130" y="482">Rank, tipo e %</text></g>
   <line class="seta" x1="220" y1="468" x2="246" y2="468" marker-end="url(#ponta)"/>
   <g class="calculo"><rect x="250" y="440" width="180" height="56" rx="8"/><text class="t" x="340" y="463">Nota S, A, B ou C</text><text class="s" x="340" y="482">Peso por atributo</text></g>
-  <g class="dados"><rect x="460" y="440" width="180" height="56" rx="8"/><text class="t" x="550" y="463">Dados da arma</text><text class="s" x="550" y="482">Preço e Incarnon</text></g>
+  <g class="dados"><rect x="460" y="440" width="180" height="56" rx="8"/><text class="t" x="550" y="463">Dados do Riven</text><text class="s" x="550" y="482">Preço e Incarnon</text></g>
   <line class="seta" x1="340" y1="496" x2="340" y2="536" marker-end="url(#ponta)"/>
   <line class="seta" x1="550" y1="496" x2="550" y2="536" marker-end="url(#ponta)"/>
   <g class="calculo"><rect x="250" y="540" width="390" height="56" rx="8"/><text class="t" x="445" y="563">Decisão no topo da carta</text><text class="s" x="445" y="582">Guardar, rerolar, conferir ou transmutar</text></g>

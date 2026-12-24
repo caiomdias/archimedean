@@ -2,17 +2,17 @@
 
 Ferramentas de fã para Warframe. O nome vem dos Archimedeans, os cientistas dos Orokin. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
-Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
+Uso: digite o nome do Riven, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Vale para qualquer Riven: primária, secundária, corpo a corpo, archgun, Zaw, Kitgun e arma de companheiro. O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
 
 Para usar: https://caiomdias.github.io/archimedean/
 
 ## Arquitetura
 
-![Arquitetura do app: o print vira texto no leitor de print, o texto passa pelo leitor de texto e preenche a carta, a busca de arma vai direto à carta, e a nota do roll se junta aos dados da arma para gerar a decisão. Fora do aparelho ficam só o robô de preços e o registro das leituras de print](docs/fluxo.svg)
+![Arquitetura do app: o print vira texto no leitor de print, o texto passa pelo leitor de texto e preenche a carta, a busca pelo nome vai direto à carta, e a nota do roll se junta aos dados do Riven para gerar a decisão. Fora do aparelho ficam só o robô de preços e o registro das leituras de print](docs/fluxo.svg)
 
 - **Sem servidor próprio.** Leitura, cálculo e decisão rodam no navegador. Os preços vêm do snapshot salvo no app.
 - **Dois serviços de fora.** Um robô do GitHub atualiza preços e armas toda segunda, e o PostHog guarda o registro das leituras de print.
-- **A decisão aparece só com a arma** e se ajusta quando a nota sai.
+- **A decisão aparece só com o nome** e se ajusta quando a nota sai.
 
 ## Leitura de print
 
@@ -27,7 +27,7 @@ Só a leitura de print gera registro. Serve para achar e corrigir erros do leito
 
 | Evento | Quando | O que leva |
 |---|---|---|
-| `print_read` | A cada print | Resultado e tempo. Se achou um Riven: texto lido, arma, valores, dúvidas, preço, nota e decisão |
+| `print_read` | A cada print | Resultado e tempo. Se achou um Riven: texto lido, nome, valores, dúvidas, preço, nota e decisão |
 | `print_corrected` | Ao sair da carta ou da página, se algo lido foi corrigido | Valor lido e corrigido, a avaliação nova e se a decisão mudou |
 
 - **Nunca vai:** a imagem, nem o texto de um print sem Riven.
@@ -45,7 +45,7 @@ Só a leitura de print gera registro. Serve para achar e corrigir erros do leito
 - **Peso maior:** Tiro Múltiplo, Alcance em corpo a corpo, e crítico quando a arma tem crítico base alto. **Peso menor:** zoom, recuo e afins.
 - **Negativo:** o inofensivo não desconta; os outros descontam pouco ou muito, conforme o que se perde.
 
-**Limites.** Fora crítico e status, o peso é igual para todas as armas da classe. A nota separa bem roll bom de ruim, mas 75 não garante preço maior que 68. O preço mostrado é da arma, não do seu Riven.
+**Limites.** Fora crítico e status, o peso é igual para todas as armas da classe. A nota separa bem roll bom de ruim, mas 75 não garante preço maior que 68. O preço mostrado é a mediana dos Rivens com o mesmo nome, não do seu.
 
 Acha que um peso está errado? Os números ficam em [`score.ts`](src/features/rivens/utils/score.ts). Veja como contribuir abaixo.
 
@@ -53,7 +53,7 @@ Acha que um peso está errado? Os números ficam em [`score.ts`](src/features/ri
 
 1. Para dúvida ou ideia, abra uma [issue](https://github.com/caiomdias/archimedean/issues).
 2. Para mudar o código, faça um fork, rode `npm test` e `npm run build`, e abra um pull request.
-3. Ao mudar um peso, conte qual arma ou Riven motivou a mudança.
+3. Ao mudar um peso, conte qual Riven motivou a mudança.
 
 Só o mantenedor faz merge na `main`.
 
