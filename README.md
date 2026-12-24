@@ -17,7 +17,8 @@ Para usar: https://caiomdias.github.io/archimedean/
 
 ![Exemplo com uma Kuva Bramma: o valor é comparado com a faixa possível, cada atributo soma ou desconta pontos conforme o peso, e o total de 74 dá letra A](docs/nota.svg)
 
-- **A porcentagem é regra do jogo.** Faixa = `base × 1,2 × multiplicador × (0,9 a 1,1)`, no rank 8. O multiplicador depende de quantos positivos e negativos o Riven tem. Entre 97% e 100% dos valores de anúncios reais, conforme a classe, caem na faixa calculada (dezembro de 2026).
+- **A porcentagem é regra do jogo.** Faixa = `base × 1,2 × multiplicador × (0,9 a 1,1)`, no rank 8; nos outros, vale a fração `(rank + 1) / 9`. O multiplicador depende de quantos positivos e negativos o Riven tem. Entre 97% e 100% dos valores de anúncios reais, conforme a classe, caem na faixa calculada (dezembro de 2026).
+- **Dano físico raro é aviso, não erro.** Arma com menos de 25% de um dano físico normalmente não recebe esse atributo ([wiki](https://wiki.warframe.com/w/Riven_Mods)). O app olha cada ataque e variante; Zaw e Kitgun ficam de fora.
 - **A nota é opinião deste projeto.** 100 é um Riven perfeito: três positivos de peso máximo, no melhor valor, com um negativo que não atrapalha.
 - **Peso maior:** Tiro Múltiplo, Alcance em corpo a corpo, e crítico quando a arma tem crítico base alto. **Peso menor:** zoom, recuo e afins.
 - **Negativo:** o inofensivo não desconta; os outros descontam pouco ou muito, conforme o que se perde.

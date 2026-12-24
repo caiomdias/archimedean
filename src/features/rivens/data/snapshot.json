@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:10:06.358Z",
+ "generatedAt": "2026-12-24T16:13:57.145Z",
  "pricesAt": "2026-12-21T01:00:03.000Z",
  "platform": "pc",
  "weapons": [
@@ -10,6 +10,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.8,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 70,
     "min": 10,
@@ -32,6 +37,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 3,
@@ -54,6 +64,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 2,
@@ -76,6 +91,11 @@
    "incarnon": false,
    "critChance": 0.37,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 0.5,
+    "puncture": 0.2,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -92,6 +112,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.6,
+    "puncture": 0.383,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -114,6 +139,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.6,
+    "puncture": 0.6,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -136,6 +166,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.7,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -158,6 +193,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 400,
     "min": 10,
@@ -180,6 +220,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 299,
     "min": 20,
@@ -202,6 +243,11 @@
    "incarnon": false,
    "critChance": 0.36,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.9,
+    "slash": 0.04
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -224,6 +270,11 @@
    "incarnon": false,
    "critChance": 0.06,
    "statusChance": 0.129,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.1,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 12.5,
     "min": 10,
@@ -246,6 +297,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.15,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 10,
     "min": 2,
@@ -268,6 +324,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.06,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.25,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 1250,
     "min": 500,
@@ -284,6 +345,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.8,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -306,6 +372,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.275,
+    "slash": 0.275
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -328,6 +399,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.4,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -350,6 +426,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.5,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 3,
@@ -372,6 +453,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.6,
+    "puncture": 0.1,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 10,
     "min": 3,
@@ -394,6 +480,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 50,
     "min": 20,
@@ -416,6 +507,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.7,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -438,6 +534,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.75,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 15,
     "min": 9,
@@ -460,6 +561,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 50,
     "min": 10,
@@ -482,6 +588,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 14.5,
     "min": 5,
@@ -504,6 +615,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 0.7,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 2045,
     "min": 2045,
@@ -526,6 +642,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 19.5,
     "min": 5,
@@ -548,6 +669,11 @@
    "incarnon": true,
    "critChance": 0.26,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -570,6 +696,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.8,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 14.5,
     "min": 9,
@@ -586,6 +717,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 55.5,
     "min": 7,
@@ -602,6 +738,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.349,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -624,6 +765,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -646,6 +792,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.6,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 9,
     "min": 9,
@@ -668,6 +819,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 0.65,
+    "puncture": 0,
+    "slash": 0.35
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -690,6 +846,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0,
+    "slash": 1
+   },
    "unrolled": {
     "median": 21.5,
     "min": 5,
@@ -712,6 +873,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 0.43,
+    "puncture": 0.11,
+    "slash": 0.46
+   },
    "unrolled": {
     "median": 10,
     "min": 7,
@@ -734,6 +900,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -756,6 +923,11 @@
    "incarnon": false,
    "critChance": 0.09,
    "statusChance": 0.37,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.68
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -778,6 +950,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.37,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.35,
+    "slash": 0.65
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -800,6 +977,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.314,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -822,6 +1004,11 @@
    "incarnon": true,
    "critChance": 0.18,
    "statusChance": 0.41,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -844,6 +1031,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 0.05,
+    "slash": 1
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -860,6 +1052,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 0.75,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 29.5,
     "min": 8,
@@ -882,6 +1079,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 30,
     "min": 5,
@@ -904,6 +1106,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.25,
+    "slash": 0.65
+   },
    "unrolled": {
     "median": 10,
     "min": 4,
@@ -926,6 +1133,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.2,
+    "slash": 1
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -948,6 +1160,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 60,
     "min": 5,
@@ -970,6 +1183,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.9,
+    "slash": 1
+   },
    "unrolled": {
     "median": 30,
     "min": 8,
@@ -992,6 +1210,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -1014,6 +1237,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 160,
     "min": 20,
@@ -1036,6 +1260,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.364,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -1058,6 +1287,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.36,
+    "puncture": 0.42,
+    "slash": 0.22
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -1080,6 +1314,11 @@
    "incarnon": true,
    "critChance": 0.24,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 85,
     "min": 2,
@@ -1102,6 +1341,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0.65,
+    "puncture": 0.15,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 100,
     "min": 10,
@@ -1124,6 +1368,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.85,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 14,
     "min": 9,
@@ -1146,6 +1395,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.022,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.9,
+    "slash": 0
+   },
    "unrolled": {
     "median": 365,
     "min": 20,
@@ -1162,6 +1416,11 @@
    "incarnon": true,
    "critChance": 0.36,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.9,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -1184,6 +1443,11 @@
    "incarnon": false,
    "critChance": 0.29,
    "statusChance": 0.111,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.25,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -1206,6 +1470,11 @@
    "incarnon": true,
    "critChance": 0.38,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.35,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 20,
     "min": 2,
@@ -1228,6 +1497,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 750,
     "min": 10,
@@ -1244,6 +1518,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -1266,6 +1545,11 @@
    "incarnon": true,
    "critChance": 0.24,
    "statusChance": 0.257,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.1,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -1288,6 +1572,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.101,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.317,
+    "slash": 0.463
+   },
    "unrolled": {
     "median": 26.5,
     "min": 5,
@@ -1310,6 +1599,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 45,
     "min": 4,
@@ -1332,6 +1622,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.333,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 300.5,
     "min": 3,
@@ -1354,6 +1649,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 0.5,
+    "puncture": 1,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 10,
     "min": 2,
@@ -1376,6 +1676,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 4,
     "min": 4,
@@ -1398,6 +1703,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -1414,6 +1724,11 @@
    "incarnon": false,
    "critChance": 0.06,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.34,
+    "slash": 0.44
+   },
    "unrolled": {
     "median": 5,
     "min": 5,
@@ -1436,6 +1751,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 5,
     "min": 5,
@@ -1458,6 +1778,11 @@
    "incarnon": false,
    "critChance": 0.11,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -1480,6 +1805,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -1502,6 +1828,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.41,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.273,
+    "slash": 0.265
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -1524,6 +1855,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.02,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 1
+   },
    "unrolled": {
     "median": 30,
     "min": 2,
@@ -1546,6 +1882,11 @@
    "incarnon": true,
    "critChance": 0.1,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.9,
+    "slash": 0.567
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -1568,6 +1909,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.164,
+    "puncture": 0.199,
+    "slash": 0.284
+   },
    "unrolled": {
     "median": 10,
     "min": 9,
@@ -1590,6 +1936,11 @@
    "incarnon": false,
    "critChance": 0.36,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.9,
+    "puncture": 0.05,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 15,
     "min": 8,
@@ -1612,6 +1963,11 @@
    "incarnon": true,
    "critChance": 0.5,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.8,
+    "slash": 0
+   },
    "unrolled": {
     "median": 12,
     "min": 9,
@@ -1634,6 +1990,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.8,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -1656,6 +2017,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 7,
@@ -1678,6 +2044,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 35,
     "min": 2,
@@ -1700,6 +2071,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.333,
+    "slash": 0.334
+   },
    "unrolled": {
     "median": 80,
     "min": 2,
@@ -1722,6 +2098,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.45,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -1744,6 +2125,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.09,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.42,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -1766,6 +2152,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 9,
@@ -1788,6 +2179,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.48,
+    "puncture": 0.34,
+    "slash": 0.18
+   },
    "unrolled": {
     "median": 50,
     "min": 5,
@@ -1810,6 +2206,11 @@
    "incarnon": false,
    "critChance": 0.44,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.455,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 19,
     "min": 10,
@@ -1832,6 +2233,11 @@
    "incarnon": false,
    "critChance": 0.06,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.55
+   },
    "unrolled": {
     "median": 7.5,
     "min": 5,
@@ -1848,6 +2254,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -1870,6 +2277,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.42,
+    "slash": 0.54
+   },
    "unrolled": {
     "median": 20,
     "min": 8,
@@ -1892,6 +2304,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -1914,6 +2327,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.348,
+    "slash": 0.217
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -1936,6 +2354,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.33,
+    "puncture": 0.33,
+    "slash": 0.34
+   },
    "unrolled": {
     "median": 503,
     "min": 2,
@@ -1952,6 +2375,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.25,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 100,
     "min": 10,
@@ -1974,6 +2402,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.4,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 15.5,
     "min": 5,
@@ -1996,6 +2429,11 @@
    "incarnon": false,
    "critChance": 0.36,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 30,
     "min": 9,
@@ -2018,6 +2456,11 @@
    "incarnon": false,
    "critChance": 0.12,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.377,
+    "slash": 0.252
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -2040,6 +2483,11 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.339,
+    "slash": 0.226
+   },
    "unrolled": {
     "median": 12,
     "min": 4,
@@ -2062,6 +2510,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.462,
+    "slash": 0.231
+   },
    "unrolled": {
     "median": 13,
     "min": 5,
@@ -2084,6 +2537,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 35,
     "min": 14,
@@ -2106,6 +2560,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 12.5,
     "min": 5,
@@ -2128,6 +2583,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.75,
+    "slash": 0.243
+   },
    "unrolled": {
     "median": 15,
     "min": 7,
@@ -2150,6 +2610,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 0.8,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -2172,6 +2637,11 @@
    "incarnon": true,
    "critChance": 0.32,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.85,
+    "slash": 0.18
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -2194,6 +2664,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -2216,6 +2687,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.137,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2238,6 +2714,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 6,
     "min": 6,
@@ -2254,6 +2735,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.75
+   },
    "unrolled": null,
    "rerolled": null
   },
@@ -2264,6 +2750,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 69,
     "min": 10,
@@ -2286,6 +2773,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 1
+   },
    "unrolled": {
     "median": 15,
     "min": 8,
@@ -2308,6 +2800,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.85
+   },
    "unrolled": {
     "median": 25,
     "min": 6,
@@ -2330,6 +2827,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.09,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.2,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 10,
     "min": 2,
@@ -2352,6 +2854,11 @@
    "incarnon": true,
    "critChance": 0.5,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.1,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 15.5,
     "min": 9,
@@ -2374,6 +2881,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.8,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -2396,6 +2908,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2418,6 +2935,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.35,
+    "slash": 0.65
+   },
    "unrolled": {
     "median": 45,
     "min": 10,
@@ -2440,6 +2962,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.275,
+    "slash": 0.275
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -2462,6 +2989,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 20,
@@ -2484,6 +3016,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 125,
     "min": 10,
@@ -2506,6 +3043,11 @@
    "incarnon": true,
    "critChance": 0.25,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.09,
+    "slash": 0.369
+   },
    "unrolled": {
     "median": 80,
     "min": 15,
@@ -2528,6 +3070,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.85
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -2550,6 +3097,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0.58
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2572,6 +3124,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0.6
+   },
    "unrolled": null,
    "rerolled": null
   },
@@ -2582,6 +3139,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 57.5,
     "min": 15,
@@ -2604,6 +3166,11 @@
    "incarnon": true,
    "critChance": 0.11,
    "statusChance": 0.43,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.8,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 130,
     "min": 5,
@@ -2626,6 +3193,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.2,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -2648,6 +3220,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.05,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -2670,6 +3247,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.4,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -2692,6 +3274,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.508,
+    "slash": 0.377
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2714,6 +3301,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.17,
+   "physical": {
+    "impact": 0.267,
+    "puncture": 0.733,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2736,6 +3328,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 27.5,
     "min": 10,
@@ -2752,6 +3349,11 @@
    "incarnon": false,
    "critChance": 0.03,
    "statusChance": 0.41,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 4,
@@ -2768,6 +3370,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.7,
+    "slash": 0.25
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -2790,6 +3397,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.286,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2812,6 +3424,11 @@
    "incarnon": false,
    "critChance": 0.04,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.3,
+    "slash": 0.45
+   },
    "unrolled": {
     "median": 50,
     "min": 4,
@@ -2834,6 +3451,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 775,
     "min": 50,
@@ -2850,6 +3472,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 200,
     "min": 200,
@@ -2872,6 +3499,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 200,
     "min": 200,
@@ -2894,6 +3526,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.02,
+   "physical": {
+    "impact": 0.9,
+    "puncture": 0.2,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 15,
     "min": 3,
@@ -2916,6 +3553,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 12,
     "min": 5,
@@ -2938,6 +3580,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 0.037,
+    "puncture": 0.222,
+    "slash": 0.481
+   },
    "unrolled": {
     "median": 30,
     "min": 4,
@@ -2960,6 +3607,11 @@
    "incarnon": false,
    "critChance": 0.12,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0.157,
+    "puncture": 0.16,
+    "slash": 0.455
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -2982,6 +3634,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.7,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 11,
     "min": 8,
@@ -3004,6 +3661,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.36,
+    "slash": 0.44
+   },
    "unrolled": {
     "median": 40,
     "min": 2,
@@ -3026,6 +3688,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.7,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3048,6 +3715,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.1,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -3070,6 +3742,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.22,
+    "slash": 0.78
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3092,6 +3769,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -3114,6 +3796,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.242,
+    "slash": 0
+   },
    "unrolled": {
     "median": 30,
     "min": 5,
@@ -3136,6 +3823,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 20,
     "min": 3,
@@ -3158,6 +3850,11 @@
    "incarnon": true,
    "critChance": 0.26,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.7,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 50,
     "min": 5,
@@ -3180,6 +3877,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.4,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 170,
     "min": 10,
@@ -3202,6 +3904,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.814,
+    "slash": 0.056
+   },
    "unrolled": {
     "median": 10,
     "min": 3,
@@ -3224,6 +3931,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.025,
+    "slash": 0.95
+   },
    "unrolled": {
     "median": 20,
     "min": 6,
@@ -3246,6 +3958,11 @@
    "incarnon": false,
    "critChance": 0.12,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.057,
+    "puncture": 0.181,
+    "slash": 0.305
+   },
    "unrolled": null,
    "rerolled": {
     "median": 900,
@@ -3262,6 +3979,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 8,
@@ -3284,6 +4006,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -3300,6 +4027,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3322,6 +4050,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.23,
+    "slash": 0.58
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -3344,6 +4077,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -3366,6 +4104,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 60,
     "min": 2,
@@ -3388,6 +4131,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 0.85,
+    "puncture": 0.6,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -3410,6 +4158,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 8,
@@ -3432,6 +4185,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.336,
+    "slash": 0.267
+   },
    "unrolled": {
     "median": 12.5,
     "min": 5,
@@ -3454,6 +4212,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 20,
     "min": 8,
@@ -3476,6 +4239,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.8,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 55,
     "min": 10,
@@ -3498,6 +4266,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 7,
@@ -3520,6 +4293,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.37,
+   "physical": {
+    "impact": 0.5,
+    "puncture": 0.1,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -3542,6 +4320,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.05,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -3564,6 +4347,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.12,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 250,
     "min": 10,
@@ -3586,6 +4374,7 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.19,
+   "physical": null,
    "unrolled": {
     "median": 70,
     "min": 20,
@@ -3608,6 +4397,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.848,
+    "slash": 0.333
+   },
    "unrolled": {
     "median": 35,
     "min": 10,
@@ -3630,6 +4424,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.7,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 35,
     "min": 5,
@@ -3652,6 +4451,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.17,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.75,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 29,
     "min": 9,
@@ -3674,6 +4478,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 50,
     "min": 2,
@@ -3696,6 +4505,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.067,
+    "puncture": 0.365,
+    "slash": 0.269
+   },
    "unrolled": {
     "median": 160,
     "min": 130,
@@ -3712,6 +4526,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 562.5,
     "min": 5,
@@ -3728,6 +4547,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.133,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.65,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 11,
     "min": 3,
@@ -3750,6 +4574,11 @@
    "incarnon": false,
    "critChance": 0.38,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -3772,6 +4601,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 35,
     "min": 10,
@@ -3794,6 +4624,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 8,
@@ -3816,6 +4651,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.12,
+    "slash": 0.48
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3838,6 +4678,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.6,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -3860,6 +4705,11 @@
    "incarnon": false,
    "critChance": 0.06,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.85,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 20,
     "min": 3,
@@ -3882,6 +4732,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3904,6 +4759,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.8,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -3926,6 +4786,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.06,
+    "puncture": 0.86,
+    "slash": 0.08
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -3948,6 +4813,11 @@
    "incarnon": false,
    "critChance": 0.17,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -3970,6 +4840,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.12,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.35,
+    "slash": 0.25
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -3992,6 +4867,11 @@
    "incarnon": true,
    "critChance": 0.22,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.4,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -4014,6 +4894,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.15,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -4036,6 +4921,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 0.362,
+    "puncture": 0.06,
+    "slash": 0.206
+   },
    "unrolled": {
     "median": 17.5,
     "min": 3,
@@ -4058,6 +4948,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.5,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 145,
     "min": 5,
@@ -4080,6 +4975,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 260,
     "min": 20,
@@ -4096,6 +4996,11 @@
    "incarnon": false,
    "critChance": 0.12,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": null,
    "rerolled": null
   },
@@ -4106,6 +5011,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.31,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.3,
+    "slash": 0.42
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -4128,6 +5038,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.308,
+    "slash": 0.297
+   },
    "unrolled": {
     "median": 30,
     "min": 9,
@@ -4150,6 +5065,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.184,
+    "slash": 0.357
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -4172,6 +5092,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.23,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.1,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 14.5,
     "min": 4,
@@ -4194,6 +5119,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 18,
     "min": 5,
@@ -4216,6 +5146,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0.42,
+    "puncture": 0.46,
+    "slash": 0.12
+   },
    "unrolled": {
     "median": 11.5,
     "min": 5,
@@ -4238,6 +5173,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 17.5,
     "min": 4,
@@ -4260,6 +5200,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.2,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 24,
     "min": 5,
@@ -4282,6 +5227,11 @@
    "incarnon": false,
    "critChance": 0.11,
    "statusChance": 0.138,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.2,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 7.5,
     "min": 5,
@@ -4304,6 +5254,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.42,
+    "slash": 0.48
+   },
    "unrolled": {
     "median": 12,
     "min": 5,
@@ -4326,6 +5281,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 29,
     "min": 3,
@@ -4348,6 +5308,11 @@
    "incarnon": false,
    "critChance": 0.31,
    "statusChance": 0.09,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.03,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 400,
     "min": 400,
@@ -4364,6 +5329,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.4,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 15,
     "min": 3,
@@ -4386,6 +5356,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0.75,
+    "puncture": 0.125,
+    "slash": 0.125
+   },
    "unrolled": {
     "median": 10,
     "min": 8,
@@ -4408,6 +5383,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.158,
+    "puncture": 0.079,
+    "slash": 0.237
+   },
    "unrolled": {
     "median": 8,
     "min": 8,
@@ -4424,6 +5404,11 @@
    "incarnon": false,
    "critChance": 0.29,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.18,
+    "slash": 0.7
+   },
    "unrolled": null,
    "rerolled": {
     "median": 1000,
@@ -4440,6 +5425,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -4462,6 +5452,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -4484,6 +5475,11 @@
    "incarnon": false,
    "critChance": 0.17,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 7.5,
     "min": 4,
@@ -4500,6 +5496,11 @@
    "incarnon": true,
    "critChance": 0.18,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.75,
+    "slash": 0.45
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -4522,6 +5523,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 14,
     "min": 5,
@@ -4544,6 +5550,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 33,
     "min": 10,
@@ -4566,6 +5577,11 @@
    "incarnon": false,
    "critChance": 0.5,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.491,
+    "slash": 0.274
+   },
    "unrolled": {
     "median": 16,
     "min": 2,
@@ -4588,6 +5604,11 @@
    "incarnon": false,
    "critChance": 0.31,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.49,
+    "slash": 0.14
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -4610,6 +5631,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.31,
+   "physical": {
+    "impact": 0.43,
+    "puncture": 0.1,
+    "slash": 0.47
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -4632,6 +5658,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.45,
+   "physical": {
+    "impact": 0.056,
+    "puncture": 0.176,
+    "slash": 0.306
+   },
    "unrolled": {
     "median": 15,
     "min": 9,
@@ -4654,6 +5685,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 250,
     "min": 10,
@@ -4676,6 +5708,11 @@
    "incarnon": true,
    "critChance": 0.22,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 160,
     "min": 5,
@@ -4698,6 +5735,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -4720,6 +5762,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 110,
     "min": 9,
@@ -4742,6 +5789,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 35,
     "min": 5,
@@ -4764,6 +5812,11 @@
    "incarnon": true,
    "critChance": 0.36,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -4786,6 +5839,11 @@
    "incarnon": true,
    "critChance": 0.48,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.8,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 40,
     "min": 2,
@@ -4808,6 +5866,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.198,
+    "slash": 0.375
+   },
    "unrolled": {
     "median": 17.5,
     "min": 4,
@@ -4830,6 +5893,11 @@
    "incarnon": false,
    "critChance": 0.5,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 30,
     "min": 5,
@@ -4852,6 +5920,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.37,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.05,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 10,
     "min": 3,
@@ -4874,6 +5947,11 @@
    "incarnon": true,
    "critChance": 0.35,
    "statusChance": 0.44,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.8,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -4896,6 +5974,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -4912,6 +5995,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 440,
     "min": 10,
@@ -4934,6 +6022,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.275,
+    "slash": 0.275
+   },
    "unrolled": {
     "median": 435,
     "min": 10,
@@ -4956,6 +6049,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 0.278,
+    "puncture": 0.222,
+    "slash": 0.111
+   },
    "unrolled": {
     "median": 13,
     "min": 8,
@@ -4978,6 +6076,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0.6,
+    "puncture": 0.1,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -4994,6 +6097,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0.44
+   },
    "unrolled": {
     "median": 40,
     "min": 9,
@@ -5010,6 +6118,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.4,
+    "slash": 0
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -5032,6 +6145,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 20.5,
     "min": 10,
@@ -5054,6 +6168,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.25,
+    "slash": 0.45
+   },
    "unrolled": {
     "median": 35,
     "min": 10,
@@ -5076,6 +6195,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.191,
+    "puncture": 0.191,
+    "slash": 0.297
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -5098,6 +6222,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.56,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.1,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5120,6 +6249,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.222,
+    "slash": 0.278
+   },
    "unrolled": {
     "median": 17,
     "min": 9,
@@ -5142,6 +6276,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5164,6 +6299,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.49,
+   "physical": {
+    "impact": 0.9,
+    "puncture": 0.05,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5186,6 +6326,11 @@
    "incarnon": false,
    "critChance": 0.025,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.6,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 17,
     "min": 3,
@@ -5202,6 +6347,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.39,
+   "physical": {
+    "impact": 0.01,
+    "puncture": 0.09,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -5224,6 +6374,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 18,
     "min": 5,
@@ -5246,6 +6401,11 @@
    "incarnon": true,
    "critChance": 0.15,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 80,
     "min": 8,
@@ -5268,6 +6428,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.9,
+    "slash": 0.28
+   },
    "unrolled": {
     "median": 30,
     "min": 5,
@@ -5290,6 +6455,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.241,
+    "slash": 0.326
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -5312,6 +6482,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 24.5,
     "min": 8,
@@ -5334,6 +6509,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 0.474,
+    "puncture": 0.12,
+    "slash": 0.214
+   },
    "unrolled": {
     "median": 19,
     "min": 2,
@@ -5356,6 +6536,11 @@
    "incarnon": false,
    "critChance": 0.07,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 125,
     "min": 5,
@@ -5378,6 +6563,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.5,
+    "slash": 0.25
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -5400,6 +6590,11 @@
    "incarnon": true,
    "critChance": 0.25,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.7,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -5422,6 +6617,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.091,
+    "slash": 0
+   },
    "unrolled": {
     "median": 280,
     "min": 10,
@@ -5444,6 +6644,11 @@
    "incarnon": false,
    "critChance": 0.09,
    "statusChance": 0.47,
+   "physical": {
+    "impact": 0.7,
+    "puncture": 0.3,
+    "slash": 0.226
+   },
    "unrolled": {
     "median": 67,
     "min": 10,
@@ -5466,6 +6671,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.339,
+    "puncture": 0,
+    "slash": 0.176
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5488,6 +6698,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.45,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 280,
     "min": 20,
@@ -5510,6 +6725,11 @@
    "incarnon": true,
    "critChance": 0.38,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 2,
@@ -5532,6 +6752,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 117,
     "min": 9,
@@ -5554,6 +6775,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.85,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5576,6 +6802,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 15,
     "min": 9,
@@ -5598,6 +6829,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.05,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 40,
     "min": 7,
@@ -5620,6 +6856,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -5642,6 +6883,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 15,
     "min": 3,
@@ -5664,6 +6910,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.1,
+    "slash": 1
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -5686,6 +6937,11 @@
    "incarnon": false,
    "critChance": 0.31,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.08,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -5708,6 +6964,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 1152.5,
     "min": 5,
@@ -5730,6 +6991,11 @@
    "incarnon": true,
    "critChance": 0.5,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.207,
+    "puncture": 0.85,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -5752,6 +7018,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0.221,
+    "puncture": 0.21,
+    "slash": 0.271
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -5774,6 +7045,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.7,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -5796,6 +7072,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 14,
     "min": 5,
@@ -5818,6 +7099,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.12,
+    "puncture": 0.56,
+    "slash": 0.32
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -5840,6 +7126,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.65,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -5856,6 +7147,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.155,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 11,
     "min": 4,
@@ -5878,6 +7174,11 @@
    "incarnon": false,
    "critChance": 0.11,
    "statusChance": 0.222,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 50,
     "min": 3,
@@ -5900,6 +7201,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 48,
     "min": 5,
@@ -5922,6 +7228,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -5944,6 +7251,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -5966,6 +7274,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0.17,
+    "puncture": 0.06,
+    "slash": 0.44
+   },
    "unrolled": {
     "median": 500,
     "min": 35,
@@ -5982,6 +7295,11 @@
    "incarnon": false,
    "critChance": 0.44,
    "statusChance": 0.12,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.571,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 2,
@@ -6004,6 +7322,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.45,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -6026,6 +7349,11 @@
    "incarnon": true,
    "critChance": 0.2,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 50,
     "min": 7,
@@ -6048,6 +7376,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.5,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 45,
     "min": 4,
@@ -6070,6 +7403,11 @@
    "incarnon": false,
    "critChance": 0.07,
    "statusChance": 0.43,
+   "physical": {
+    "impact": 0.37,
+    "puncture": 0.11,
+    "slash": 0.544
+   },
    "unrolled": {
     "median": 18,
     "min": 5,
@@ -6092,6 +7430,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0.406,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -6108,6 +7451,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.666,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -6124,6 +7472,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 0.522,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 4,
     "min": 3,
@@ -6146,6 +7499,11 @@
    "incarnon": false,
    "critChance": 0.31,
    "statusChance": 0.19,
+   "physical": {
+    "impact": 0.45,
+    "puncture": 0.55,
+    "slash": 0
+   },
    "unrolled": {
     "median": 17.5,
     "min": 8,
@@ -6168,6 +7526,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.036,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.1,
+    "slash": 0.84
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6190,6 +7553,11 @@
    "incarnon": false,
    "critChance": 0.31,
    "statusChance": 0.45,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -6212,6 +7580,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.37,
+    "puncture": 0.29,
+    "slash": 0.34
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -6234,6 +7607,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.4,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6256,6 +7634,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.27,
+   "physical": {
+    "impact": 0.31,
+    "puncture": 0.069,
+    "slash": 0.241
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -6278,6 +7661,11 @@
    "incarnon": false,
    "critChance": 0.12,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 0.429,
+    "puncture": 0.379,
+    "slash": 0.207
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -6300,6 +7688,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 20,
     "min": 7,
@@ -6322,6 +7711,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 50,
     "min": 10,
@@ -6344,6 +7738,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 8,
     "min": 3,
@@ -6366,6 +7761,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.2,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 25,
     "min": 3,
@@ -6388,6 +7788,11 @@
    "incarnon": false,
    "critChance": 0.35,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 15,
     "min": 8,
@@ -6410,6 +7815,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.6,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6432,6 +7842,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6454,6 +7869,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 7,
@@ -6476,6 +7896,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.85
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6498,6 +7923,11 @@
    "incarnon": false,
    "critChance": 0.38,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.15,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -6520,6 +7950,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6542,6 +7977,11 @@
    "incarnon": true,
    "critChance": 0.26,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -6564,6 +8004,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.01,
+   "physical": {
+    "impact": 0.235,
+    "puncture": 0.317,
+    "slash": 0.448
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6586,6 +8031,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 31,
     "min": 9,
@@ -6608,6 +8058,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.04,
+    "slash": 0.66
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6630,6 +8085,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 14,
     "min": 9,
@@ -6646,6 +8106,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 10,
     "min": 4,
@@ -6668,6 +8133,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.29,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 45,
     "min": 10,
@@ -6684,6 +8154,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.7,
+    "puncture": 0.15,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 15.5,
     "min": 5,
@@ -6706,6 +8181,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.2,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15.5,
     "min": 5,
@@ -6728,6 +8208,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.52,
+    "slash": 0.333
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6750,6 +8235,7 @@
    "incarnon": false,
    "critChance": 0,
    "statusChance": 0,
+   "physical": null,
    "unrolled": {
     "median": 23,
     "min": 10,
@@ -6772,6 +8258,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.56,
+    "slash": 0.24
+   },
    "unrolled": {
     "median": 16.5,
     "min": 9,
@@ -6794,6 +8285,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0.41
+   },
    "unrolled": {
     "median": 11,
     "min": 10,
@@ -6816,6 +8312,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 10,
@@ -6832,6 +8333,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.23,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -6854,6 +8360,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 0.05,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 4600,
     "min": 4600,
@@ -6870,6 +8381,11 @@
    "incarnon": true,
    "critChance": 0.15,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.259,
+    "puncture": 0.074,
+    "slash": 0.185
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -6892,6 +8408,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.7,
+    "puncture": 0.3,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 22,
     "min": 5,
@@ -6914,6 +8435,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.16,
+    "slash": 0.62
+   },
    "unrolled": {
     "median": 10,
     "min": 8,
@@ -6936,6 +8462,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -6958,6 +8489,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 7,
@@ -6980,6 +8516,11 @@
    "incarnon": true,
    "critChance": 0.28,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -7002,6 +8543,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.07,
+    "slash": 0.78
+   },
    "unrolled": {
     "median": 15,
     "min": 4,
@@ -7024,6 +8570,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.28,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 200,
     "min": 5,
@@ -7046,6 +8597,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.16,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.9,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 625,
     "min": 4,
@@ -7068,6 +8624,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 0.75,
+    "puncture": 0.125,
+    "slash": 0.125
+   },
    "unrolled": {
     "median": 30,
     "min": 3,
@@ -7090,6 +8651,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.1,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.4,
+    "slash": 0.66
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -7112,6 +8678,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 9,
     "min": 5,
@@ -7134,6 +8705,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.42,
+    "slash": 0.58
+   },
    "unrolled": {
     "median": 10,
     "min": 10,
@@ -7156,6 +8732,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -7178,6 +8759,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.8,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 8,
     "min": 4,
@@ -7194,6 +8780,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -7216,6 +8803,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.55,
+   "physical": {
+    "impact": 0.27,
+    "puncture": 0.31,
+    "slash": 0.537
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -7238,6 +8830,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.32,
+    "slash": 0.54
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -7260,6 +8857,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 25,
     "min": 9,
@@ -7282,6 +8884,11 @@
    "incarnon": false,
    "critChance": 0.18,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.406,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -7304,6 +8911,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -7326,6 +8934,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.12,
+   "physical": {
+    "impact": 0.35,
+    "puncture": 0.6,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 10,
     "min": 4,
@@ -7348,6 +8961,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.34,
+    "slash": 0.38
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -7370,6 +8988,11 @@
    "incarnon": true,
    "critChance": 0.56,
    "statusChance": 0.46,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 40,
     "min": 10,
@@ -7392,6 +9015,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.13,
+   "physical": {
+    "impact": 0.43,
+    "puncture": 0.1,
+    "slash": 0.47
+   },
    "unrolled": {
     "median": 960,
     "min": 920,
@@ -7408,6 +9036,11 @@
    "incarnon": true,
    "critChance": 0.15,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -7430,6 +9063,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.24,
+    "slash": 0.56
+   },
    "unrolled": {
     "median": 18,
     "min": 7,
@@ -7452,6 +9090,11 @@
    "incarnon": false,
    "critChance": 0.16,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.75,
+    "slash": 0.15
+   },
    "unrolled": {
     "median": 12.5,
     "min": 5,
@@ -7474,6 +9117,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 18,
     "min": 5,
@@ -7496,6 +9140,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.4,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 40,
     "min": 3,
@@ -7518,6 +9167,11 @@
    "incarnon": true,
    "critChance": 0.35,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.33,
+    "puncture": 0.33,
+    "slash": 0.45
+   },
    "unrolled": {
     "median": 19,
     "min": 5,
@@ -7540,6 +9194,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 0.05,
+    "puncture": 0.95,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -7556,6 +9215,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -7578,6 +9242,11 @@
    "incarnon": false,
    "critChance": 0.21,
    "statusChance": 0.31,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -7594,6 +9263,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": null,
    "rerolled": null
   },
@@ -7604,6 +9278,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.252,
+    "slash": 0.33
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -7626,6 +9305,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 45,
     "min": 4,
@@ -7648,6 +9328,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.14,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 137.5,
     "min": 5,
@@ -7670,6 +9355,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 0.462,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -7692,6 +9382,11 @@
    "incarnon": false,
    "critChance": 0.36,
    "statusChance": 0.14,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.321,
+    "slash": 0.279
+   },
    "unrolled": {
     "median": 18,
     "min": 5,
@@ -7714,6 +9409,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 35,
     "min": 5,
@@ -7736,6 +9436,11 @@
    "incarnon": false,
    "critChance": 0.38,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0.46
+   },
    "unrolled": {
     "median": 30,
     "min": 5,
@@ -7758,6 +9463,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.38,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.36,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -7780,6 +9490,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.28,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.05,
+    "slash": 0.9
+   },
    "unrolled": {
     "median": 20,
     "min": 8,
@@ -7802,6 +9517,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.167,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -7824,6 +9544,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.6,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 15,
     "min": 3,
@@ -7846,6 +9571,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.8,
+    "slash": 0.22
+   },
    "unrolled": {
     "median": 22.5,
     "min": 5,
@@ -7868,6 +9598,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 90,
     "min": 15,
@@ -7890,6 +9625,11 @@
    "incarnon": false,
    "critChance": 0.06,
    "statusChance": 0.36,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.333,
+    "slash": 0.334
+   },
    "unrolled": {
     "median": 22.5,
     "min": 10,
@@ -7912,6 +9652,11 @@
    "incarnon": false,
    "critChance": 0.28,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0.3,
+    "puncture": 0.5,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -7934,6 +9679,11 @@
    "incarnon": false,
    "critChance": 0.15,
    "statusChance": 0.168,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -7956,6 +9706,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 7,
@@ -7978,6 +9733,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 24.5,
     "min": 7,
@@ -8000,6 +9756,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.15,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 150,
     "min": 20,
@@ -8016,6 +9777,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 15.5,
     "min": 10,
@@ -8038,6 +9804,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.17,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0.303
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -8060,6 +9831,11 @@
    "incarnon": true,
    "critChance": 0.29,
    "statusChance": 0.39,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 315,
     "min": 11,
@@ -8082,6 +9858,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 35,
     "min": 9,
@@ -8104,6 +9885,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.262,
+    "puncture": 0.071,
+    "slash": 0.262
+   },
    "unrolled": {
     "median": 9.5,
     "min": 9,
@@ -8120,6 +9906,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.165,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.333,
+    "slash": 0.267
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -8142,6 +9933,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.23,
+   "physical": {
+    "impact": 0.333,
+    "puncture": 0.47,
+    "slash": 0.42
+   },
    "unrolled": {
     "median": 40,
     "min": 9,
@@ -8164,6 +9960,11 @@
    "incarnon": false,
    "critChance": 0.11,
    "statusChance": 0.138,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.2,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8186,6 +9987,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.18,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8202,6 +10008,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.066,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.5,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8224,6 +10035,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.11,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.1,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8240,6 +10056,11 @@
    "incarnon": false,
    "critChance": 0.13,
    "statusChance": 0.5,
+   "physical": {
+    "impact": 0.237,
+    "puncture": 0.469,
+    "slash": 0.347
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -8262,6 +10083,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -8284,6 +10110,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.31,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.15,
+    "slash": 0.84
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -8306,6 +10137,11 @@
    "incarnon": true,
    "critChance": 0.3,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.7
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -8328,6 +10164,11 @@
    "incarnon": true,
    "critChance": 0.35,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.45,
+    "slash": 0.25
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -8350,6 +10191,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.22,
+   "physical": {
+    "impact": 0.26,
+    "puncture": 0.26,
+    "slash": 0.48
+   },
    "unrolled": {
     "median": 25,
     "min": 10,
@@ -8366,6 +10212,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.25,
+    "puncture": 0.25,
+    "slash": 0.25
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -8388,6 +10239,11 @@
    "incarnon": false,
    "critChance": 0.14,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 0.24,
+    "puncture": 0.34,
+    "slash": 0.48
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -8410,6 +10266,11 @@
    "incarnon": false,
    "critChance": 0.34,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.5,
+    "slash": 0.35
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -8432,6 +10293,11 @@
    "incarnon": false,
    "critChance": 0.32,
    "statusChance": 0.24,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.25,
+    "slash": 0.75
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -8454,6 +10320,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.21,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.4,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8476,6 +10347,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 380,
     "min": 50,
@@ -8498,6 +10370,11 @@
    "incarnon": false,
    "critChance": 0.22,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.16,
+    "slash": 0.72
+   },
    "unrolled": {
     "median": 252.5,
     "min": 5,
@@ -8520,6 +10397,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -8542,6 +10420,11 @@
    "incarnon": false,
    "critChance": 0.24,
    "statusChance": 0.26,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.6,
+    "slash": 0
+   },
    "unrolled": {
     "median": 25,
     "min": 5,
@@ -8564,6 +10447,11 @@
    "incarnon": false,
    "critChance": 0.4,
    "statusChance": 0.2,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.7,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 20,
     "min": 3,
@@ -8586,6 +10474,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 25,
     "min": 3,
@@ -8608,6 +10497,11 @@
    "incarnon": false,
    "critChance": 0.19,
    "statusChance": 0.11,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.1,
+    "slash": 0.3
+   },
    "unrolled": {
     "median": 50,
     "min": 5,
@@ -8630,6 +10524,11 @@
    "incarnon": false,
    "critChance": 0.23,
    "statusChance": 0.43,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.3,
+    "slash": 0.4
+   },
    "unrolled": {
     "median": 50,
     "min": 5,
@@ -8652,6 +10551,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0.22,
+    "puncture": 0.32,
+    "slash": 1
+   },
    "unrolled": {
     "median": 30,
     "min": 4,
@@ -8674,6 +10578,11 @@
    "incarnon": false,
    "critChance": 0.27,
    "statusChance": 0.11,
+   "physical": {
+    "impact": 0.8,
+    "puncture": 0.2,
+    "slash": 0
+   },
    "unrolled": {
     "median": 80,
     "min": 5,
@@ -8696,6 +10605,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 14.5,
     "min": 8,
@@ -8718,6 +10628,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.25,
+   "physical": {
+    "impact": 0.9,
+    "puncture": 0.15,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -8740,6 +10655,7 @@
    "incarnon": false,
    "critChance": null,
    "statusChance": null,
+   "physical": null,
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -8762,6 +10678,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.32,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.24,
+    "slash": 0.28
+   },
    "unrolled": {
     "median": 31.5,
     "min": 10,
@@ -8784,6 +10705,11 @@
    "incarnon": false,
    "critChance": 0.17,
    "statusChance": 0.33,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.03,
+    "slash": 0.46
+   },
    "unrolled": {
     "median": 15,
     "min": 9,
@@ -8806,6 +10732,11 @@
    "incarnon": false,
    "critChance": 0.3,
    "statusChance": 0.15,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.2,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -8828,6 +10759,11 @@
    "incarnon": false,
    "critChance": 0.2,
    "statusChance": 0.18,
+   "physical": {
+    "impact": 0.2,
+    "puncture": 0.34,
+    "slash": 0.46
+   },
    "unrolled": {
     "median": 30,
     "min": 2,
@@ -8850,6 +10786,11 @@
    "incarnon": false,
    "critChance": 0.08,
    "statusChance": 0.42,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.6,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 5,
@@ -8872,6 +10813,11 @@
    "incarnon": false,
    "critChance": 0.25,
    "statusChance": 0.31,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.5,
+    "slash": 0.2
+   },
    "unrolled": {
     "median": 40,
     "min": 10,
@@ -8894,6 +10840,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 1,
+    "puncture": 0.1,
+    "slash": 0.8
+   },
    "unrolled": {
     "median": 20,
     "min": 9,
@@ -8916,6 +10867,11 @@
    "incarnon": false,
    "critChance": 0.1,
    "statusChance": 0.34,
+   "physical": {
+    "impact": 0.15,
+    "puncture": 0.8,
+    "slash": 0.65
+   },
    "unrolled": {
     "median": 15,
     "min": 2,
@@ -8938,6 +10894,11 @@
    "incarnon": false,
    "critChance": 0.26,
    "statusChance": 0.35,
+   "physical": {
+    "impact": 0.28,
+    "puncture": 0.75,
+    "slash": 0.62
+   },
    "unrolled": {
     "median": 20,
     "min": 4,
@@ -8960,6 +10921,11 @@
    "incarnon": true,
    "critChance": 0.26,
    "statusChance": 0.4,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.6,
+    "slash": 0.6
+   },
    "unrolled": {
     "median": 19,
     "min": 6,
@@ -8982,6 +10948,11 @@
    "incarnon": false,
    "critChance": 0.05,
    "statusChance": 0.3,
+   "physical": {
+    "impact": 0.4,
+    "puncture": 0.6,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 10,
     "min": 5,

@@ -25,6 +25,15 @@ export function searchByName<T extends { name: string }>(items: T[], query: stri
     .map((x) => x.item);
 }
 
+const PHYSICAL = { impact_damage: 'impact', puncture_damage: 'puncture', slash_damage: 'slash' } as const;
+const MIN_PHYSICAL_SHARE = 0.25;
+
+/** Arma com menos de 25% de um dano físico normalmente não recebe esse atributo. Há exceções, então só serve de aviso. */
+export function isUnlikely(slug: string, weapon: RivenWeapon): boolean {
+  const type = PHYSICAL[slug as keyof typeof PHYSICAL];
+  return type !== undefined && weapon.physical != null && weapon.physical[type] < MIN_PHYSICAL_SHARE;
+}
+
 /** Atributos que a classe aceita, com os mais valiosos para a arma primeiro. */
 export function attributesFor(weapon: RivenWeapon): string[] {
   return Object.keys(ATTRIBUTES)

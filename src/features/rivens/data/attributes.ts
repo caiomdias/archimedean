@@ -6,6 +6,8 @@ export type AttributeSign = 'both' | 'positive' | 'negative';
 export interface AttributeDef {
   unit: AttributeUnit;
   sign: AttributeSign;
+  /** Classe em que o sinal foge do geral. */
+  signIn?: Partial<Record<WeaponClass, AttributeSign>>;
   spliced: boolean;
   /** Valor base no rank 8. Classe ausente não pode ter o atributo. */
   base: Partial<Record<WeaponClass, number>>;
@@ -37,7 +39,7 @@ const FACTION = { unit: 'faction' } as const;
  */
 export const ATTRIBUTES: Record<string, AttributeDef> = {
   ammo_maximum: def([49.95, 90, 90, 99.9, null]),
-  'base_damage_/_melee_damage': def([164.9997, 164.7, 219.6, 99.9, 164.7]),
+  'base_damage_/_melee_damage': def([164.9997, 164.7, 219.6, 99.9, 164.7], { signIn: { melee: 'positive' } }),
   critical_chance: def([149.994, 90, 149.994, 99.9, 180]),
   critical_damage: def([119.997, 90, 90, 80.1, 90]),
   multishot: def([90, 119.7, 119.7, 60.3, null]),
@@ -90,3 +92,8 @@ export const ATTRIBUTES: Record<string, AttributeDef> = {
   weak_point_damage: def(gun(225), SPLICED),
   weak_point_critical_chance: def(gun(247.5), SPLICED),
 };
+
+export function signOf(slug: string, weaponClass: WeaponClass): AttributeSign {
+  const attr = ATTRIBUTES[slug]!;
+  return attr.signIn?.[weaponClass] ?? attr.sign;
+}

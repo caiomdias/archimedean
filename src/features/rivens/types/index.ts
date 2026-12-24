@@ -9,6 +9,12 @@ export interface PriceStats {
   pop: number;
 }
 
+export interface PhysicalShare {
+  impact: number;
+  puncture: number;
+  slash: number;
+}
+
 export interface RivenWeapon {
   slug: string;
   name: string;
@@ -17,6 +23,8 @@ export interface RivenWeapon {
   /** Maior valor entre as variantes (Prime, Kuva...) e a forma Incarnon. Null quando a fonte não traz. */
   critChance: number | null;
   statusChance: number | null;
+  /** Maior fatia (0 a 1) de cada dano físico entre os ataques e variantes. Null quando a fonte não traz. */
+  physical?: PhysicalShare | null;
   unrolled: PriceStats | null;
   rerolled: PriceStats | null;
 }

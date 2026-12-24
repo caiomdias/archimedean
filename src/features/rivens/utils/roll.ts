@@ -1,4 +1,4 @@
-import { ATTRIBUTES, type AttributeUnit } from '../data/attributes.ts';
+import { ATTRIBUTES, signOf, type AttributeUnit } from '../data/attributes.ts';
 import type { RivenAttribute, RivenRoll, WeaponClass } from '../types/index.ts';
 
 /** Desde o Hotfix 44.1.3 (2026-10-22) toda arma usa a mesma constante. */
@@ -48,7 +48,8 @@ function magnitudes(slug: string, weaponClass: WeaponClass, config: RollConfig, 
   if (!attr) throw new Error(`Atributo desconhecido: ${slug}`);
   const base = attr.base[weaponClass];
   if (base === undefined) throw new Error(`${slug} não existe em ${weaponClass}`);
-  if (attr.sign !== 'both' && (attr.sign === 'positive') !== positive) {
+  const sign = signOf(slug, weaponClass);
+  if (sign !== 'both' && (sign === 'positive') !== positive) {
     throw new Error(`${slug} não pode ser ${positive ? 'positivo' : 'negativo'}`);
   }
   if (!Number.isInteger(rank) || rank < 0 || rank > MAX_RANK) throw new Error(`Rank inválido: ${rank}`);

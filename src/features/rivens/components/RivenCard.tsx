@@ -5,6 +5,7 @@ import { attributeName } from '../data/attributeNames.ts';
 import { PRICES_AT } from '../data/weapons.ts';
 import type { PriceStats, RivenWeapon } from '../types/index.ts';
 import type { EvaluatedDraft } from '../utils/draft.ts';
+import { MAX_RANK } from '../utils/roll.ts';
 import { TIER_CUTS, type RollScore } from '../utils/score.ts';
 import { triage, type Verdict } from '../utils/triage.ts';
 import { TierCrest } from './TierCrest.tsx';
@@ -49,7 +50,7 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
   const suspect = result.tooManyPositives?.suspect;
   const { verdict, reasons } = triage(weapon, result.score?.tier);
   const { className, icon: Icon } = LOOK[verdict];
-  const { entries, config, score, rank, missing } = result;
+  const { entries, config, score, rank, otherRanks, missing } = result;
   const grade = (s: RollScore) => `${s.tier} (${s.score})`;
   const price = (p: PriceStats | null) => (p ? `${new Intl.NumberFormat(t.locale).format(p.median)}p` : t.price.none);
 
@@ -105,7 +106,7 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
 
           {entries.length > 0 && (
             <div className="mt-2 flex items-center justify-between gap-3 text-sm text-ink-soft">
-              <span>{config && t.card.reads(config.replace('+1', '+ 1'))}{config && rank === 0 && `. ${t.card.rank0}`}</span>
+              <span>{config && t.card.reads(config.replace('+1', '+ 1'))}{config && rank < MAX_RANK && `. ${t.card.rank(rank, otherRanks)}`}</span>
               <button type="button" onClick={onClear} className="min-h-11 shrink-0 rounded-md px-2 underline underline-offset-4 hover:text-ink">{t.card.clear}</button>
             </div>
           )}

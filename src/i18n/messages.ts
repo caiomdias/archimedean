@@ -54,7 +54,8 @@ const pt = {
       return `${positives + negatives === 1 ? 'Falta' : 'Faltam'} ${parts.join(' e ')}.`;
     },
     missingScore: (worst: string, best: string) => `Conforme o que for, a nota vai de ${worst} a ${best}.`,
-    reads: (c: string) => `Lendo como ${c}`, rank0: 'Valores de rank 0', value: 'Valor de', remove: 'Remover', clear: 'Limpar atributos', negative: 'Negativo', to: 'a',
+    reads: (c: string) => `Lendo como ${c}`, rank: (rank: number, others: number[]) => `Valores de rank ${rank}${others.length ? `. Também cabem no ${others.join(' e no ')}` : ''}`,
+    unlikely: 'Raro nesta arma, que tem menos de 25% desse dano. Confira o nome na carta.', value: 'Valor de', remove: 'Remover', clear: 'Limpar atributos', negative: 'Negativo', to: 'a',
     score: 'Nota do roll', pending: 'Preencha todos os valores para ver a nota.', fix: 'Corrija os valores marcados para ver a nota.', harmless: 'Negativo inofensivo',
   },
   issue: {
@@ -114,7 +115,8 @@ const en: Messages = {
       `${name} ${raw} does not fit this Riven; the other three do. The fourth stat is the negative: check its name and value on the card.${couldBe.length ? ` From the value, it could be ${couldBe.join(' or ')}.` : ''}`,
     missing: (positives, negatives) => `Missing: ${[positives && `${positives} positive`, negatives && `${negatives} negative`].filter(Boolean).join(' and ')}.`,
     missingScore: (worst, best) => `Depending on what it is, the score goes from ${worst} to ${best}.`,
-    reads: (c) => `Reading as ${c}`, rank0: 'Rank 0 values', value: 'Value of', remove: 'Remove', clear: 'Clear stats', negative: 'Negative', to: 'to',
+    reads: (c) => `Reading as ${c}`, rank: (rank, others) => `Rank ${rank} values${others.length ? `. They also fit rank ${others.join(' and ')}` : ''}`,
+    unlikely: 'Rare on this weapon, which has less than 25% of this damage. Check the name on the card.', value: 'Value of', remove: 'Remove', clear: 'Clear stats', negative: 'Negative', to: 'to',
     score: 'Roll score', pending: 'Fill in every value to see the score.', fix: 'Fix the marked values to see the score.', harmless: 'Harmless negative',
   },
   issue: {

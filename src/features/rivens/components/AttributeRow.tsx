@@ -15,7 +15,7 @@ interface Props {
 
 export function AttributeRow({ entry, weaponClass, onChange, onRemove, onDone }: Props) {
   const { t, lang } = useI18n();
-  const { slug, positive, range, quality, issue } = entry;
+  const { slug, positive, range, quality, issue, unlikely } = entry;
   const name = attributeName(slug, lang, weaponClass);
   const faction = ATTRIBUTES[slug]!.unit === 'faction';
   const number = new Intl.NumberFormat(t.locale, { minimumFractionDigits: faction ? 2 : 1, maximumFractionDigits: faction ? 2 : 1 });
@@ -56,6 +56,7 @@ export function AttributeRow({ entry, weaponClass, onChange, onRemove, onDone }:
           </div>
         )}
         {issue && <p role="status" className="text-hold">{t.issue[issue]}</p>}
+        {unlikely && <p role="status" className="text-hold">{t.card.unlikely}</p>}
       </div>
     </li>
   );

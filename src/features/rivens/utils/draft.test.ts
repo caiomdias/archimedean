@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RivenWeapon } from '../types/index.ts';
+import { attributeRange } from './roll.ts';
 import { canAdd, evaluateDraft, parseValue } from './draft.ts';
 
 const rifle: RivenWeapon = {
@@ -101,6 +102,47 @@ describe('quarto atributo digitado sem sinal', () => {
   it('sem os quatro valores, só avisa do limite de positivos', () => {
     expect(evaluateDraft(draft(...three, ['toxin_damage', '']), nukor).tooManyPositives).toEqual({ suspect: null });
     expect(evaluateDraft(draft(...three), nukor).tooManyPositives).toBeNull();
+  });
+});
+
+describe('regras da arma', () => {
+  it('Dano em corpo a corpo nunca é negativo', () => {
+    const rows = draft(['range', '2.2'], ['critical_chance', '200'], ['status_chance', '100'], ['base_damage_/_melee_damage', '-150']);
+    expect(evaluateDraft(rows, melee).entries[3]!.issue).toBe('cannot-be-negative');
+    const gun = evaluateDraft(draft(['multishot', '100'], ['critical_chance', '170'], ['base_damage_/_melee_damage', '-150']), rifle);
+    expect(gun.entries[2]).toMatchObject({ positive: false, issue: null });
+  });
+
+  it('avisa do dano físico que a arma quase não tem, sem bloquear', () => {
+    const boar: RivenWeapon = { ...rifle, slug: 'boar', weaponClass: 'shotgun', physical: { impact: 0.65, puncture: 0.249, slash: 0.25 } };
+    const rows = draft(['multishot', '135'], ['puncture_damage', '200'], ['slash_damage', '200'], ['impact_damage', '-160']);
+    const result = evaluateDraft(rows, boar);
+    expect(result.entries.map((e) => e.unlikely)).toEqual([false, true, false, false]);
+    expect(result.score).not.toBeNull();
+    expect(evaluateDraft(rows, { ...boar, physical: null }).entries.some((e) => e.unlikely)).toBe(false);
+  });
+});
+
+describe('ranks 1 a 7', () => {
+  /** Valores do centro da faixa em 3+1-. */
+  const at = (rank: number) => {
+    const middle = (slug: string, positive: boolean) => {
+      const { worst, best } = attributeRange(slug, 'rifle', '3+1-', positive, rank);
+      return ((worst + best) / 2).toFixed(1);
+    };
+    return draft(['critical_chance', middle('critical_chance', true)], ['toxin_damage', middle('toxin_damage', true)], ['multishot', middle('multishot', true)], ['zoom', middle('zoom', false)]);
+  };
+
+  it.each([1, 2, 3, 4, 5, 6, 7])('reconhece o rank %i', (rank) => {
+    const result = evaluateDraft(at(rank), rifle);
+    expect([result.rank, ...result.otherRanks]).toContain(rank);
+    expect(result.score).not.toBeNull();
+  });
+
+  it('não adivinha rank com valor faltando nem com valor que destoa', () => {
+    const rows = at(4);
+    expect(evaluateDraft([...rows.slice(0, 3), { slug: 'zoom', raw: '' }], rifle).rank).toBe(8);
+    expect(evaluateDraft([{ slug: 'critical_chance', raw: '169.9' }, ...rows.slice(1)], rifle).score).toBeNull();
   });
 });
 

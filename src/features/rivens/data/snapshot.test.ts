@@ -24,6 +24,14 @@ describe('snapshot', () => {
     expect(crit('soma')).toBeGreaterThanOrEqual(0.3);
   });
 
+  it('mede o dano físico por ataque e ignora arma montada em peças', () => {
+    expect(find('nukor')?.physical).toEqual({ impact: 0, puncture: 0, slash: 0 });
+    // A Dread só chega a 25% de Colisivo na forma Incarnon.
+    expect(find('dread')?.physical?.impact).toBe(0.25);
+    expect(find('plague_kripath')?.physical).toBeNull();
+    expect(find('tombfinger')?.physical).toBeNull();
+  });
+
   it('usa a classe oficial para arch-gun e kitgun', () => {
     expect(find('imperator')?.weaponClass).toBe('archgun');
     expect(find('tombfinger')?.weaponClass).toBe('pistol');
