@@ -34,13 +34,20 @@ jobs:
       - run: npm run snapshot
       # Dado novo só entra se os testes passarem.
       - run: npm test
-      - name: Commitar preços
+      # A main só aceita push do dono. Os preços vão para uma branch que contém apenas o snapshot.
+      - name: Gravar preços na branch precos
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/features/rivens/data/snapshot.json
-          git diff --cached --quiet || git commit -m 'chore: atualiza preços da semana'
-          git push
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/precos; then
+            git fetch --depth 1 origin refs/heads/precos
+            parent=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          blob=$(git hash-object -w src/features/rivens/data/snapshot.json)
+          tree=$(printf '100644 blob %s\tsnapshot.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m 'chore: atualiza preços da semana')
+          git push origin "$commit:refs/heads/precos"
 
   publicar:
     needs: precos
@@ -64,6 +71,14 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+      # Vale o snapshot mais novo: o da branch precos ou o que veio com o código.
+      - name: Usar os preços mais novos
+        run: |
+          if git ls-remote --exit-code origin refs/heads/precos; then
+            git fetch --depth 1 origin refs/heads/precos
+            git show FETCH_HEAD:snapshot.json > "$RUNNER_TEMP/snapshot.json"
+            node scripts/newest-snapshot.ts "$RUNNER_TEMP/snapshot.json"
+          fi
       - run: npm test
       - run: npm run build
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
