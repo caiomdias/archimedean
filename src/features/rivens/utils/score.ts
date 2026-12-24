@@ -84,10 +84,13 @@ const VARIANCE = (quality: number) => 0.9 + (0.2 * quality) / 100;
 /** Teto: três atributos de peso 1 em 3+1-, todos no máximo. */
 const PERFECT = 3 * MULTIPLIERS['3+1-'].positive * VARIANCE(100);
 
+/** Nota mínima de cada letra; abaixo de B é C. */
+export const TIER_CUTS = { S: 80, A: 60, B: 40 };
+
 export function toTier(score: number): Tier {
-  if (score >= 80) return 'S';
-  if (score >= 60) return 'A';
-  if (score >= 40) return 'B';
+  if (score >= TIER_CUTS.S) return 'S';
+  if (score >= TIER_CUTS.A) return 'A';
+  if (score >= TIER_CUTS.B) return 'B';
   return 'C';
 }
 

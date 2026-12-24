@@ -15,6 +15,10 @@
   --hold: #f2bd55;
   --burn: #ff8277;
   --on-verdict: #16111f;
+  --bronze-light: #e0a883; --bronze: #b97a52; --bronze-dark: #7d4c2f;
+  --silver-light: #f3f6fb; --silver: #b4bdcc; --silver-dark: #788296;
+  --gold-light: #fff0b8; --gold: #e8b93f; --gold-dark: #a87812;
+  --prism-light: #f6efff; --prism: #b794ff; --prism-dark: #6fd6f5;
 }
 
 [data-theme='light'] {
@@ -30,6 +34,10 @@
   --hold: #865600;
   --burn: #b3261e;
   --on-verdict: #ffffff;
+  --bronze-light: #c98a63; --bronze: #96562f; --bronze-dark: #6b3a1c;
+  --silver-light: #a9b2c2; --silver: #6f798c; --silver-dark: #4d5668;
+  --gold-light: #dfac2c; --gold: #a87400; --gold-dark: #765000;
+  --prism-light: #a67bff; --prism: #6540b8; --prism-dark: #1787ab;
 }
 
 @theme inline {
@@ -64,7 +72,45 @@
 
 /* Silhueta de carta de mod: topo recortado, como no jogo. */
 @utility mod-card {
-  clip-path: polygon(0 1.25rem, 1.25rem 0, calc(100% - 1.25rem) 0, 100% 1.25rem, 100% 100%, 0 100%);
+  /* Corte um pouco menor que o da moldura, para o metal ter a mesma espessura na diagonal. */
+  --cut: 18px;
+  clip-path: polygon(0 var(--cut), var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+}
+
+/* Moldura de metal pela nota, como a raridade dos mods: bronze, prata, ouro e, no topo, o roxo dos Rivens. */
+@utility mod-frame {
+  --metal-light: var(--line);
+  --metal: var(--line);
+  --metal-dark: var(--line);
+  position: relative;
+  padding: 3px;
+  filter: drop-shadow(0 0 var(--glow, 0) var(--metal));
+
+  /* A forma fica no pseudo-elemento: clip-path no próprio elemento cortaria o brilho. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--metal-light), var(--metal) 35%, var(--metal-dark) 65%, var(--metal-light));
+    clip-path: polygon(0 20px, 20px 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+  }
+  & > * {
+    position: relative;
+  }
+  &[data-tier='C'] { --metal-light: var(--bronze-light); --metal: var(--bronze); --metal-dark: var(--bronze-dark); }
+  &[data-tier='B'] { --metal-light: var(--silver-light); --metal: var(--silver); --metal-dark: var(--silver-dark); }
+  &[data-tier='A'] { --metal-light: var(--gold-light); --metal: var(--gold); --metal-dark: var(--gold-dark); --glow: 4px; }
+  &[data-tier='S'] { --metal-light: var(--prism-light); --metal: var(--prism); --metal-dark: var(--prism-dark); --glow: 12px; }
+}
+
+@utility tier-crest {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: crest-in 260ms ease-out;
+  }
+}
+
+@keyframes crest-in {
+  from { transform: scale(0.7); opacity: 0; }
 }
 
 @utility condensed {
