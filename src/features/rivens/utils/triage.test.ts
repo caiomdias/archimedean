@@ -42,6 +42,11 @@ describe('triage', () => {
     expect(triage(weapon(null), 'C').verdict).toBe('check-market');
   });
 
+  it.each([{ pop: 1 }, { stddev: 0 }])('preço baixo com amostra mínima (%o) não basta para transmutar', (extra) => {
+    expect(triage(weapon(price(5, extra)))).toEqual({ verdict: 'check-market', reasons: ['low-price', 'thin-data'] });
+    expect(triage(weapon(price(5, extra)), 'C')).toEqual({ verdict: 'check-market', reasons: ['low-price', 'thin-data', 'weak-roll'] });
+  });
+
   it('preço alto com amostra mínima não basta para guardar', () => {
     expect(triage(weapon(price(4600, { stddev: 0, pop: 1 })))).toEqual({ verdict: 'check-market', reasons: ['high-price', 'thin-data'] });
   });

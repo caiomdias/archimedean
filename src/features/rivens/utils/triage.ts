@@ -18,7 +18,7 @@ export const PRICE_CUTS = { keep: 50, transmute: 20 };
 
 /**
  * A fonte não publica quantas trocas houve. Desvio zero (todas ao mesmo preço) ou
- * popularidade mínima indicam amostra pequena demais para sustentar um "guardar".
+ * popularidade mínima indicam amostra pequena demais para sustentar "guardar" ou "transmutar".
  */
 export function isThinData(price: PriceStats): boolean {
   return price.stddev === 0 || price.pop <= 1;
@@ -47,6 +47,8 @@ export function triage(weapon: RivenWeapon, tier?: Tier): Triage {
     if (tier === undefined) return { verdict: 'god-roll-only', reasons: ['mid-price'] };
     return isGoodRoll(tier) ? { verdict: 'keep', reasons: roll } : { verdict: 'reroll', reasons: roll };
   }
+  // Transmutar não tem volta: preço baixo vindo de poucas trocas não basta.
+  if (isThinData(price)) return { verdict: 'check-market', reasons: ['low-price', 'thin-data', ...roll] };
   // Arma barata com roll bom ainda pode achar comprador; o fraco vai para a transmutação.
   return tier !== undefined && isGoodRoll(tier)
     ? { verdict: 'check-market', reasons: ['low-price', ...roll] }
