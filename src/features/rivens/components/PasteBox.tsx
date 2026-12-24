@@ -17,21 +17,29 @@ export function PasteBox({ weapon, onRead }: Props) {
   const [text, setText] = useState('');
   const [result, setResult] = useState<ParsedRiven | null>(null);
 
-  function read(input: string): boolean {
+  const [imagePasted, setImagePasted] = useState(false);
+
+  function read(input: string) {
     const parsed = parseRivenText(input, WEAPONS, weapon);
     setResult(parsed);
-    if (!parsed.weapon || !parsed.draft.length) return false;
-    setText('');
-    onRead(parsed.weapon, parsed.draft);
-    return true;
+    setImagePasted(false);
+    if (parsed.weapon && parsed.draft.length) onRead(parsed.weapon, parsed.draft);
   }
 
   const onPaste = useEffectEvent((e: ClipboardEvent) => {
     const pasted = e.clipboardData?.getData('text/plain') ?? '';
+    if (!pasted && e.clipboardData?.files.length) {
+      e.preventDefault();
+      setResult(null);
+      setImagePasted(true);
+      return;
+    }
     // Número ou nome sozinho é colagem comum num campo.
     if (!/\d/.test(pasted) || !/\p{L}{2}/u.test(pasted)) return;
     e.preventDefault();
-    if (!read(pasted)) setText(pasted.replace(/\s+/g, ' ').trim());
+    // O texto fica no campo: sem isso, colar o mesmo Riven parece não fazer nada.
+    setText(pasted.replace(/\s+/g, ' ').trim());
+    read(pasted);
   });
   useEffect(() => {
     const listener = (e: ClipboardEvent) => onPaste(e);
@@ -53,6 +61,7 @@ export function PasteBox({ weapon, onRead }: Props) {
           aria-describedby="paste-result"
           value={text}
           onChange={(e) => setText(e.target.value)}
+          onFocus={(e) => e.target.select()}
           className="h-11 min-w-0 flex-1 rounded-md border border-line bg-veil px-3 text-ellipsis placeholder:text-ink-soft"
         />
         <button type="submit" disabled={!text.trim()} className="h-11 shrink-0 rounded-md bg-riven px-4 font-semibold text-on-verdict disabled:bg-veil-high disabled:text-ink-soft">
@@ -60,6 +69,7 @@ export function PasteBox({ weapon, onRead }: Props) {
         </button>
       </div>
       <div id="paste-result" role="status" className="text-ink-soft">
+        {imagePasted && <p className="mt-2 text-hold">{t.paste.image}</p>}
         {problem && <p className="mt-2 text-hold">{problem}</p>}
         {/* Trocar de arma pela busca apaga o aviso da leitura anterior. */}
         {result?.weapon && result.weapon === weapon && !problem && (
