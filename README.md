@@ -12,6 +12,7 @@ Para usar: https://caiomdias.github.io/archimedean/
 
 - Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
 - O print é lido no próprio aparelho pelo [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0). A imagem não é enviada. O leitor tem cerca de 14 MB e só é baixado no primeiro print.
+- Para corrigir erros de leitura, o app envia ao [PostHog](https://posthog.com) o texto lido do card, a arma, os valores e o que foi corrigido na carta. Sem a imagem e sem identificar a pessoa. Se o print não tiver um Riven, vai só o resultado, sem texto. Dá para desligar na tela inicial.
 - Leitura melhor: um card por print, em inglês e recortado. Prints muito grandes podem perder o sinal ou parte do número.
 - A decisão aparece só com a arma e se ajusta quando a nota sai.
 
@@ -56,7 +57,7 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 - `src/app/modules.ts`: módulos do menu. Para criar um, veja o comentário no arquivo.
 - `src/i18n/messages.ts`: textos em PT-BR e EN.
 - `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido.
-- `src/features/rivens/ocr/`: leitura de print. `cleanOcr.ts` limpa as linhas lidas e entrega o texto ao `parseText.ts`.
+- `src/features/rivens/ocr/`: leitura de print. `cleanOcr.ts` limpa as linhas lidas e entrega o texto ao `parseText.ts`. `readLog.ts` tem o registro das leituras.
 - `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal escolhido ou deduzido, rank, atributo faltando).
 - `src/features/rivens/data/attributes.ts`: valores base por classe.
 - `src/features/rivens/utils/roll.ts`: fórmula, ranges e qualidade.

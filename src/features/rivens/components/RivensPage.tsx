@@ -4,8 +4,10 @@ import { attributeName } from '../data/attributeNames.ts';
 import type { RivenWeapon } from '../types/index.ts';
 import { evaluateDraft, MAX_ATTRIBUTES, type DraftEntry } from '../utils/draft.ts';
 import type { ParsedRiven } from '../utils/parseText.ts';
+import { corrections, logCorrection } from '../ocr/readLog.ts';
 import { AttributeList } from './AttributeList.tsx';
 import { AttributeRow } from './AttributeRow.tsx';
+import { ReadLogNotice } from './ReadLogNotice.tsx';
 import { RivenCard } from './RivenCard.tsx';
 import { RivenInput } from './RivenInput.tsx';
 
@@ -18,8 +20,8 @@ export interface RivenSession {
   reading: ParsedRiven | null;
   /** Texto que fica no campo. */
   text: string;
-  /** Endereço do print de onde o Riven foi lido. */
-  print?: string;
+  /** Print de onde o Riven foi lido: endereço da imagem e id da leitura no registro. */
+  print?: { url: string; readId: string };
 }
 
 interface Props {
@@ -32,8 +34,8 @@ export function RivensPage({ session, onOpen }: Props) {
   if (session) {
     return (
       <>
-        {session.reading && <ReadingNotes reading={session.reading} print={session.print} />}
-        <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} />
+        {session.reading && <ReadingNotes reading={session.reading} print={session.print?.url} />}
+        <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} readId={session.print?.readId} />
       </>
     );
   }
@@ -43,6 +45,7 @@ export function RivensPage({ session, onOpen }: Props) {
       <p className="mt-3 mb-6 text-lg text-ink-soft">{t.empty.body}</p>
       <RivenInput session={null} onOpen={onOpen} large />
       <p className="mt-3 text-ink-soft">{t.empty.example}</p>
+      <ReadLogNotice />
     </div>
   );
 }
@@ -65,17 +68,39 @@ function ReadingNotes({ reading, print }: { reading: ParsedRiven; print?: string
         <details>
           <summary className="flex min-h-11 w-fit cursor-pointer items-center underline underline-offset-4 hover:text-ink">{t.reading.showPrint}</summary>
           <img src={print} alt={t.reading.printAlt} className="max-h-96 max-w-full rounded-md border border-line" />
+          <ReadLogNotice />
         </details>
       )}
     </div>
   );
 }
 
+/** Registra o que foi corrigido na carta quando a pessoa sai dela, para não mandar cada tecla. */
+function useCorrectionLog(readId: string | undefined, weapon: string, read: DraftEntry[], draft: DraftEntry[]) {
+  const latest = useRef(draft);
+  useEffect(() => { latest.current = draft; }, [draft]);
+  useEffect(() => {
+    if (!readId) return;
+    let sent = '';
+    const flush = () => {
+      const changes = corrections(read, latest.current);
+      const key = JSON.stringify(changes);
+      if (!changes.length || key === sent) return;
+      sent = key;
+      logCorrection(readId, weapon, changes);
+    };
+    const onHide = () => { if (document.visibilityState === 'hidden') flush(); };
+    document.addEventListener('visibilitychange', onHide);
+    return () => { document.removeEventListener('visibilitychange', onHide); flush(); };
+  }, [readId, weapon, read]);
+}
+
 /** No toque, focar um campo abre o teclado por cima da lista. */
 const isTouch = () => matchMedia('(pointer: coarse)').matches;
 
-function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft: DraftEntry[] }) {
+function Evaluator({ weapon, initialDraft, readId }: { weapon: RivenWeapon; initialDraft: DraftEntry[]; readId?: string }) {
   const [draft, setDraft] = useState(initialDraft);
+  useCorrectionLog(readId, weapon.slug, initialDraft, draft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);

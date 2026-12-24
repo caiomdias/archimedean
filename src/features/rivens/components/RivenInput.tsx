@@ -5,6 +5,7 @@ import { useI18n } from '../../../i18n/index.ts';
 import { WEAPONS } from '../data/weapons.ts';
 import { withWeaponName } from '../ocr/cleanOcr.ts';
 import { readImage } from '../ocr/readImage.ts';
+import { logRead } from '../ocr/readLog.ts';
 import { interpret, type Interpretation } from '../utils/interpret.ts';
 import type { RivenSession } from './RivensPage.tsx';
 
@@ -34,7 +35,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
   const turn = useRef(0);
   useEffect(() => () => { turn.current++; }, []);
 
-  const open = (found: Interpretation, source: string, print?: string) => {
+  const open = (found: Interpretation, source: string, print?: RivenSession['print']) => {
     turn.current++;
     setStep(null);
     // O texto lido fica no campo: sem isso, colar o mesmo Riven parece não fazer nada.
@@ -47,21 +48,31 @@ export function RivenInput({ session, onOpen, large }: Props) {
     const mine = ++turn.current;
     setNotice(null);
     setStep('loading');
+    const readId = crypto.randomUUID();
+    // O tempo do download fica de fora: conta só a leitura.
+    let startedAt = performance.now();
+    const elapsed = () => Math.round(performance.now() - startedAt);
     try {
-      const read = await readImage(file, (next) => { if (turn.current === mine) setStep(next); });
+      const read = await readImage(file, (next) => {
+        if (next === 'reading') startedAt = performance.now();
+        if (turn.current === mine) setStep(next);
+      });
       if (turn.current !== mine) return;
       const found = interpret(read, WEAPONS, weapon)[0];
       if (found?.reading?.draft.length) {
+        logRead(readId, elapsed(), { text: read, reading: found.reading });
         if (printUrl) URL.revokeObjectURL(printUrl);
         printUrl = URL.createObjectURL(file);
         // Arma suposta: o texto lido fica como veio, para a pessoa ver o que não bateu.
-        open(found, found.reading.weaponAssumed ? read.replace(/\s+/g, ' ') : withWeaponName(read, found.weapon.name), printUrl);
+        open(found, found.reading.weaponAssumed ? read.replace(/\s+/g, ' ') : withWeaponName(read, found.weapon.name), { url: printUrl, readId });
         return;
       }
+      logRead(readId, elapsed(), 'empty');
       setNotice(t.input.imageEmpty);
     } catch (e) {
       console.error('Leitura do print', e);
       if (turn.current !== mine) return;
+      logRead(readId, elapsed(), 'failed');
       setNotice(t.input.imageFailed);
     }
     setStep(null);
