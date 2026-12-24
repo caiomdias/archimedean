@@ -2,7 +2,7 @@
 
 App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, esperar um roll excelente ou transmutar.
 
-Fluxo: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Leitura de print ainda não existe.
+Fluxo: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Também dá para colar o texto do Riven em qualquer ponto da tela, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`. Leitura de print ainda não existe.
 
 ## Comandos
 
@@ -22,6 +22,7 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 
 - `src/app/modules.ts`: módulos do menu. Para criar um, veja o comentário no arquivo.
 - `src/i18n/messages.ts`: textos em PT-BR e EN.
+- `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido. O OCR futuro só precisa entregar uma string para ele.
 - `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal, rank, atributo faltando).
 - `src/features/rivens/data/attributes.ts`: valores base por classe.
 - `src/features/rivens/utils/roll.ts`: fórmula, ranges e qualidade.

@@ -1,9 +1,8 @@
 import { Languages, Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Combobox } from '../components/ui/Combobox.tsx';
-import { RivensPage } from '../features/rivens/components/RivensPage.tsx';
+import { RivensPage, type RivenSession } from '../features/rivens/components/RivensPage.tsx';
 import { WEAPONS } from '../features/rivens/data/weapons.ts';
-import type { RivenWeapon } from '../features/rivens/types/index.ts';
 import { searchByName } from '../features/rivens/utils/search.ts';
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
@@ -18,7 +17,7 @@ export function App() {
   const [theme, setTheme] = useStoredState<'dark' | 'light'>('theme', 'dark', ['dark', 'light']);
   const [collapsed, setCollapsed] = useStoredState<boolean>('sidebar', false, [true, false]);
   const [module, setModule] = useState<AppModule['id']>('rivens');
-  const [weapon, setWeapon] = useState<RivenWeapon | null>(null);
+  const [session, setSession] = useState<RivenSession | null>(null);
   const t = MESSAGES[lang];
 
   useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);
@@ -36,7 +35,7 @@ export function App() {
               search={(q) => searchByName(WEAPONS, q)}
               getKey={(w) => w.slug}
               getLabel={(w) => w.name}
-              onSelect={(w) => { setModule('rivens'); setWeapon(w); }}
+              onSelect={(w) => { setModule('rivens'); setSession({ id: Date.now(), weapon: w, draft: [] }); }}
               autoFocus
             />
             <button type="button" className={`${ICON_BUTTON} ml-auto`} aria-label={t.topbar.language} title={t.topbar.language} onClick={() => setLang(lang === 'pt' ? 'en' : 'pt')}>
@@ -54,7 +53,7 @@ export function App() {
             </button>
           </header>
           <main className="px-4 pt-2 pb-8 md:px-8">
-            {module === 'rivens' && <RivensPage key={weapon?.slug} weapon={weapon} />}
+            {module === 'rivens' && <RivensPage session={session} onOpen={setSession} />}
           </main>
         </div>
       </div>

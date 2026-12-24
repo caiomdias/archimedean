@@ -4,21 +4,39 @@ import type { RivenWeapon } from '../types/index.ts';
 import { evaluateDraft, type DraftEntry } from '../utils/draft.ts';
 import { AttributeList } from './AttributeList.tsx';
 import { AttributeRow } from './AttributeRow.tsx';
+import { PasteBox } from './PasteBox.tsx';
 import { RivenCard } from './RivenCard.tsx';
 
-export function RivensPage({ weapon }: { weapon: RivenWeapon | null }) {
+/** Um Riven aberto. `id` novo recomeça o formulário, mesmo com a arma igual. */
+export interface RivenSession {
+  id: number;
+  weapon: RivenWeapon;
+  draft: DraftEntry[];
+}
+
+interface Props {
+  session: RivenSession | null;
+  onOpen: (session: RivenSession) => void;
+}
+
+export function RivensPage({ session, onOpen }: Props) {
   const { t } = useI18n();
-  if (weapon) return <Evaluator weapon={weapon} />;
   return (
-    <div className="max-w-xl pt-10 md:pt-20">
-      <h1 className="text-4xl leading-tight font-semibold text-balance">{t.empty.title}</h1>
-      <p className="mt-3 text-lg text-ink-soft">{t.empty.body}</p>
-    </div>
+    <>
+      {!session && (
+        <div className="max-w-xl pt-10 pb-8 md:pt-20">
+          <h1 className="text-4xl leading-tight font-semibold text-balance">{t.empty.title}</h1>
+          <p className="mt-3 text-lg text-ink-soft">{t.empty.body}</p>
+        </div>
+      )}
+      <PasteBox weapon={session?.weapon ?? null} onRead={(weapon, draft) => onOpen({ id: Date.now(), weapon, draft })} />
+      {session && <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} />}
+    </>
   );
 }
 
-function Evaluator({ weapon }: { weapon: RivenWeapon }) {
-  const [draft, setDraft] = useState<DraftEntry[]>([]);
+function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft: DraftEntry[] }) {
+  const [draft, setDraft] = useState(initialDraft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
   const result = evaluateDraft(draft, weapon);
