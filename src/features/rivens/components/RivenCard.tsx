@@ -4,6 +4,7 @@ import { useI18n } from '../../../i18n/index.ts';
 import { PRICES_AT } from '../data/weapons.ts';
 import type { PriceStats, RivenWeapon } from '../types/index.ts';
 import type { EvaluatedDraft } from '../utils/draft.ts';
+import type { RollScore } from '../utils/score.ts';
 import { triage, type Verdict } from '../utils/triage.ts';
 
 const LOOK: Record<Verdict, { className: string; icon: typeof Check }> = {
@@ -26,13 +27,13 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
   const { t } = useI18n();
   const { verdict, reasons } = triage(weapon, result.score?.tier);
   const { className, icon: Icon } = LOOK[verdict];
-  const { entries, config, score, rank } = result;
+  const { entries, config, score, rank, missing } = result;
+  const grade = (s: RollScore) => `${s.tier} (${s.score})`;
   const price = (p: PriceStats | null) => (p ? `${new Intl.NumberFormat(t.locale).format(p.median)}p` : t.price.none);
 
   const guidance = !entries.length ? t.card.pick
     : result.tooManyNegatives ? t.card.twoNegatives
     : !config ? t.card.one
-    : result.incomplete ? t.card.incomplete
     : entries.some((e) => e.issue) ? t.card.fix
     : t.card.pending;
 
@@ -66,6 +67,11 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
                 {score.harmlessNegative && <p className="text-ink-soft">{t.card.harmless}</p>}
               </div>
             </>
+          ) : missing && !entries.some((e) => e.issue) ? (
+            <div>
+              <p className="text-lg font-semibold">{t.card.missing(missing.positives, missing.negatives)}</p>
+              {missing.scores && <p className="text-ink-soft">{t.card.missingScore(grade(missing.scores.worst), grade(missing.scores.best))}</p>}
+            </div>
           ) : (
             <p className="text-ink-soft">{guidance}</p>
           )}

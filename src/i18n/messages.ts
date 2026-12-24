@@ -34,7 +34,11 @@ const pt = {
   attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
   card: {
     pick: 'Escolha os atributos do Riven na lista.', one: 'Um Riven tem pelo menos 2 atributos positivos.', twoNegatives: 'Um Riven tem no máximo 1 atributo negativo. Confira os sinais.',
-    incomplete: 'Estes valores são de um Riven com mais atributos. Adicione o que falta.',
+    missing: (positives: number, negatives: number) => {
+      const parts = [positives && `${positives} ${positives === 1 ? 'positivo' : 'positivos'}`, negatives && `${negatives} negativo`].filter(Boolean);
+      return `${positives + negatives === 1 ? 'Falta' : 'Faltam'} ${parts.join(' e ')}.`;
+    },
+    missingScore: (worst: string, best: string) => `Conforme o que for, a nota vai de ${worst} a ${best}.`,
     reads: (c: string) => `Lendo como ${c}`, rank0: 'Valores de rank 0', value: 'Valor de', remove: 'Remover', clear: 'Limpar atributos', negative: 'Negativo', to: 'a',
     score: 'Nota do roll', pending: 'Preencha todos os valores para ver a nota.', fix: 'Corrija os valores marcados para ver a nota.', harmless: 'Negativo inofensivo',
   },
@@ -78,7 +82,8 @@ const en: Messages = {
   attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
   card: {
     pick: 'Pick the Riven stats from the list.', one: 'A Riven has at least 2 positive stats.', twoNegatives: 'A Riven has at most 1 negative stat. Check the signs.',
-    incomplete: 'These values belong to a Riven with more stats. Add the missing one.',
+    missing: (positives, negatives) => `Missing: ${[positives && `${positives} positive`, negatives && `${negatives} negative`].filter(Boolean).join(' and ')}.`,
+    missingScore: (worst, best) => `Depending on what it is, the score goes from ${worst} to ${best}.`,
     reads: (c) => `Reading as ${c}`, rank0: 'Rank 0 values', value: 'Value of', remove: 'Remove', clear: 'Clear stats', negative: 'Negative', to: 'to',
     score: 'Roll score', pending: 'Fill in every value to see the score.', fix: 'Fix the marked values to see the score.', harmless: 'Harmless negative',
   },

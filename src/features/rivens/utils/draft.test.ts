@@ -50,9 +50,9 @@ describe('evaluateDraft', () => {
 
   it('percebe pelos valores que ainda falta um atributo', () => {
     const r = evaluateDraft(torid.slice(0, 3), rifle);
-    expect(r).toMatchObject({ config: '3+1-', incomplete: true, score: null });
+    expect(r).toMatchObject({ config: '3+1-', missing: {}, score: null });
     expect(r.entries.every((e) => e.issue === null)).toBe(true);
-    expect(evaluateDraft(torid, rifle).incomplete).toBe(false);
+    expect(evaluateDraft(torid, rifle).missing).toBeNull();
   });
 
   it('lê os sinais especiais', () => {

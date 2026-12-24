@@ -97,8 +97,17 @@ describe('parseRivenText', () => {
     expect(parse('Akarius 105 StatusD').guesses).toBe(1);
   });
 
+  it('lê a carta com atributo oculto, dreno, maestria e rerolls', () => {
+    expect(parse('18\nAkarius ???\n+144.7% Multishot\n◆ +104.5% Viral\n◆ ???\n-94.3% Status Duration\nMR 14 87')).toEqual({
+      weapon: 'akarius', draft: ['multishot 144.7', 'viral 104.5', 'status_duration -94.3'], guesses: 0, unread: [],
+    });
+  });
+
   it('o exemplo do bot denuncia o atributo que falta', () => {
     const r = parseRivenText('a/grade Akarius 144.7Multi 104.5ViralDamage -94.3StatusD', WEAPONS);
-    expect(evaluateDraft(r.draft, r.weapon!)).toMatchObject({ config: '3+1-', incomplete: true });
+    const { config, rank, missing, score } = evaluateDraft(r.draft, r.weapon!);
+    expect({ config, rank, score }).toEqual({ config: '3+1-', rank: 8, score: null });
+    expect(missing).toMatchObject({ positives: 1, negatives: 0 });
+    expect(missing!.scores!.worst.score).toBeLessThan(missing!.scores!.best.score);
   });
 });

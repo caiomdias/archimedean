@@ -2,6 +2,7 @@ import { ATTRIBUTES } from '../data/attributes.ts';
 import type { RivenAttribute, RivenWeapon } from '../types/index.ts';
 import { attributeRange, checkAttribute, MAX_RANK, MULTIPLIERS, rollConfig, type AttributeRange, type RollConfig } from './roll.ts';
 import { scoreRoll, type RollScore } from './score.ts';
+import { attributesFor } from './search.ts';
 
 export const MAX_ATTRIBUTES = 4;
 const MAX_POSITIVES = 3;
@@ -22,11 +23,18 @@ export interface EvaluatedEntry extends DraftEntry {
   issue: EntryIssue | null;
 }
 
+export interface Missing {
+  positives: number;
+  negatives: number;
+  /** Pior e melhor nota possíveis. Só com um atributo faltando e o resto válido. */
+  scores: { worst: RollScore; best: RollScore } | null;
+}
+
 export interface EvaluatedDraft {
   entries: EvaluatedEntry[];
   config: RollConfig | null;
-  /** Os valores só cabem num Riven com mais atributos do que os já escolhidos. */
-  incomplete: boolean;
+  /** Os valores só cabem num Riven com mais atributos do que os já escolhidos: ainda não digitados ou ocultos (???). */
+  missing: Missing | null;
   rank: number;
   /** Só existe com tudo preenchido e dentro do range: erro de digitação não gera nota. */
   score: RollScore | null;
@@ -80,6 +88,21 @@ const GROWS_TO: Record<RollConfig, RollConfig[]> = {
   '3+1-': [],
 };
 
+const POSITIVES: Record<RollConfig, number> = { '2+': 2, '2+1-': 2, '3+': 3, '3+1-': 3 };
+
+/** Testa cada atributo que ainda cabe no Riven, no pior e no melhor valor. */
+function possibleScores(known: RivenAttribute[], positive: boolean, config: RollConfig, rank: number, weapon: RivenWeapon): Missing['scores'] {
+  const draft = known.map((a) => ({ slug: a.slug, raw: '' }));
+  const scores = attributesFor(weapon)
+    .filter((slug) => canAdd(draft, slug) && ATTRIBUTES[slug]!.sign !== (positive ? 'negative' : 'positive'))
+    .flatMap((slug) => {
+      const { worst, best } = attributeRange(slug, weapon.weaponClass, config, positive, rank);
+      return [worst, best].map((value) => scoreRoll({ attributes: [...known, { slug, value, positive }], rank }, weapon));
+    })
+    .sort((a, b) => a.score - b.score);
+  return scores.length ? { worst: scores[0]!, best: scores.at(-1)! } : null;
+}
+
 export function evaluateDraft(draft: DraftEntry[], weapon: RivenWeapon): EvaluatedDraft {
   const read = readEntries(draft);
   const negatives = read.filter((e) => !e.positive).length;
@@ -108,9 +131,16 @@ export function evaluateDraft(draft: DraftEntry[], weapon: RivenWeapon): Evaluat
     return { ...e, range, quality: check.inRange ? check.quality : null, issue: check.inRange ? null : 'out-of-range' };
   });
 
-  const complete = config !== null && !incomplete && entries.every((e) => e.value !== null && e.issue === null);
-  const attributes: RivenAttribute[] = complete ? entries.map((e) => ({ slug: e.slug, value: e.value!, positive: e.positive })) : [];
-  return { entries, config, incomplete, rank, score: complete ? scoreRoll({ attributes, rank }, weapon) : null, tooManyNegatives: negatives > 1 };
+  const valid = config !== null && entries.every((e) => e.value !== null && e.issue === null);
+  const complete = valid && !incomplete;
+  const attributes: RivenAttribute[] = valid ? entries.map((e) => ({ slug: e.slug, value: e.value!, positive: e.positive })) : [];
+  let missing: Missing | null = null;
+  if (config && incomplete) {
+    const gap = { positives: POSITIVES[config] - positives, negatives: (config.endsWith('1-') ? 1 : 0) - negatives };
+    const single = gap.positives + gap.negatives === 1;
+    missing = { ...gap, scores: valid && single ? possibleScores(attributes, gap.positives === 1, config, rank, weapon) : null };
+  }
+  return { entries, config, missing, rank, score: complete ? scoreRoll({ attributes, rank }, weapon) : null, tooManyNegatives: negatives > 1 };
 }
 
 /** Um Riven aceita 4 atributos e só um de splicing. */

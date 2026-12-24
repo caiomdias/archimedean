@@ -65,7 +65,7 @@ function editDistance(a: string, b: string): number {
 const isTypo = (a: string, b: string) => a.length >= 5 && editDistance(a, b) <= Math.floor(b.length / 5);
 
 /** Acha a arma no texto e devolve também o que sobra depois dela. */
-function findWeapon(header: string, weapons: RivenWeapon[]): { weapon: RivenWeapon | null; rest: string } {
+function findWeapon(header: string, weapons: RivenWeapon[], exactOnly = false): { weapon: RivenWeapon | null; rest: string } {
   const words = [...header.matchAll(/[\p{L}\p{N}&]+/gu)].map((m) => ({ text: compact(m[0]), end: m.index + m[0].length }));
   const byName = new Map(weapons.map((w) => [compact(w.name), w]));
   let typo: { weapon: RivenWeapon; rest: string } | null = null;
@@ -76,7 +76,7 @@ function findWeapon(header: string, weapons: RivenWeapon[]): { weapon: RivenWeap
       const rest = header.slice(words[i + size - 1]!.end);
       const exact = byName.get(name);
       if (exact) return { weapon: exact, rest };
-      const near: [string, RivenWeapon] | undefined = typo ? undefined : [...byName].find(([key]) => isTypo(name, key));
+      const near: [string, RivenWeapon] | undefined = typo || exactOnly ? undefined : [...byName].find(([key]) => isTypo(name, key));
       if (near) typo = { weapon: near[1], rest };
     }
   }
@@ -158,10 +158,19 @@ function readLabel(text: string, value: number, weapon: RivenWeapon): { slug: st
 }
 
 export function parseRivenText(input: string, weapons: RivenWeapon[], current: RivenWeapon | null = null): ParsedRiven {
-  const text = clean(input);
-  const numbers = findNumbers(text);
+  let text = clean(input);
+  let numbers = findNumbers(text);
   const header = numbers.length ? text.slice(0, numbers[0]!.start) : text;
-  const found = findWeapon(header, weapons);
+  let found = findWeapon(header, weapons);
+  if (!found.weapon) {
+    // Na carta, o dreno do mod ("18") aparece antes do nome da arma.
+    const later = findWeapon(text, weapons, true);
+    if (later.weapon) {
+      text = later.rest;
+      numbers = findNumbers(text);
+      found = { weapon: later.weapon, rest: numbers.length ? text.slice(0, numbers[0]!.start) : text };
+    }
+  }
   const weapon = found.weapon ?? current;
   const empty: ParsedRiven = { weapon, weaponAssumed: !found.weapon && weapon !== null, draft: [], guesses: [], unread: [] };
   if (!weapon) return empty;
