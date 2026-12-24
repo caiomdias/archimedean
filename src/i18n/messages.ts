@@ -41,7 +41,7 @@ const pt = {
   transmuteCost: 'Junte 4 Rivens e 1 Riven Transmuter para gerar um velado.',
   price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana de trocas da arma no PC, não deste Riven. Semana publicada em ${d}.` },
   readLog: {
-    on: 'Para melhorar a leitura de prints, o app envia o texto lido do card e as correções que você fizer. A imagem não sai do seu aparelho.',
+    on: 'Para melhorar a leitura de prints, o app envia o texto lido do card, a avaliação mostrada e as correções que você fizer. A imagem não sai do seu aparelho.',
     off: 'O envio das leituras de print está desligado.', turnOff: 'Desligar envio', turnOn: 'Ligar envio',
   },
   footer: {
@@ -116,7 +116,7 @@ const en: Messages = {
   transmuteCost: 'Combine 4 Rivens and 1 Riven Transmuter for a veiled one.',
   price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades for the weapon, not this Riven. Week published ${d}.` },
   readLog: {
-    on: 'To improve screenshot reading, the app sends the text read from the card and any corrections you make. The image never leaves your device.',
+    on: 'To improve screenshot reading, the app sends the text read from the card, the rating shown and any corrections you make. The image never leaves your device.',
     off: 'Sending of screenshot readings is off.', turnOff: 'Turn off sending', turnOn: 'Turn on sending',
   },
   footer: {

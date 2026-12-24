@@ -76,7 +76,7 @@ function ReadingNotes({ reading, print }: { reading: ParsedRiven; print?: string
 }
 
 /** Registra o que foi corrigido na carta quando a pessoa sai dela, para não mandar cada tecla. */
-function useCorrectionLog(readId: string | undefined, weapon: string, read: DraftEntry[], draft: DraftEntry[]) {
+function useCorrectionLog(readId: string | undefined, weapon: RivenWeapon, read: DraftEntry[], draft: DraftEntry[]) {
   const latest = useRef(draft);
   useEffect(() => { latest.current = draft; }, [draft]);
   useEffect(() => {
@@ -87,7 +87,7 @@ function useCorrectionLog(readId: string | undefined, weapon: string, read: Draf
       const key = JSON.stringify(changes);
       if (!changes.length || key === sent) return;
       sent = key;
-      logCorrection(readId, weapon, changes);
+      logCorrection(readId, weapon, read, latest.current);
     };
     const onHide = () => { if (document.visibilityState === 'hidden') flush(); };
     document.addEventListener('visibilitychange', onHide);
@@ -100,7 +100,7 @@ const isTouch = () => matchMedia('(pointer: coarse)').matches;
 
 function Evaluator({ weapon, initialDraft, readId }: { weapon: RivenWeapon; initialDraft: DraftEntry[]; readId?: string }) {
   const [draft, setDraft] = useState(initialDraft);
-  useCorrectionLog(readId, weapon.slug, initialDraft, draft);
+  useCorrectionLog(readId, weapon, initialDraft, draft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);

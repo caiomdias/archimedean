@@ -12,7 +12,7 @@ Para usar: https://caiomdias.github.io/archimedean/
 
 - Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
 - O print é lido no próprio aparelho pelo [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0). A imagem não é enviada. O leitor tem cerca de 14 MB e só é baixado no primeiro print.
-- Para corrigir erros de leitura, o app envia ao [PostHog](https://posthog.com) o texto lido do card, a arma, os valores e o que foi corrigido na carta. Sem a imagem e sem identificar a pessoa. Se o print não tiver um Riven, vai só o resultado, sem texto. Dá para desligar na tela inicial.
+- Para corrigir erros de leitura, o app envia ao [PostHog](https://posthog.com) o texto lido do card, a arma, os valores, a avaliação mostrada (preço, nota e decisão) e o que foi corrigido na carta. Sem a imagem e sem identificar a pessoa. Se o print não tiver um Riven, vai só o resultado, sem texto. Dá para desligar na tela inicial.
 - Leitura melhor: um card por print, em inglês e recortado. Prints muito grandes podem perder o sinal ou parte do número.
 - A decisão aparece só com a arma e se ajusta quando a nota sai.
 

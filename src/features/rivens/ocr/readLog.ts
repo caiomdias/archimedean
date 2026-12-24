@@ -1,5 +1,8 @@
-import type { DraftEntry } from '../utils/draft.ts';
+import { PRICES_AT } from '../data/weapons.ts';
+import type { RivenWeapon } from '../types/index.ts';
+import { evaluateDraft, type DraftEntry } from '../utils/draft.ts';
 import type { ParsedRiven } from '../utils/parseText.ts';
+import { triage } from '../utils/triage.ts';
 
 /** Chave de envio do projeto no PostHog. É pública: só grava, não lê. Vazia, nada é enviado e o aviso não aparece. */
 const PROJECT_KEY = 'phc_CcK3zBE7VY6sDCuQLJcodfSq8Wzb4ddbYD9dVvPDXjKV';
@@ -49,12 +52,28 @@ function send(event: string, readId: string, properties: Properties) {
 
 const values = (draft: DraftEntry[]) => Object.fromEntries(draft.map((e) => [e.slug, e.raw]));
 
+/** O que a carta mostra para esses valores. Preço é a mediana da arma na semana, não deste Riven. */
+export function evaluation(weapon: RivenWeapon, draft: DraftEntry[]) {
+  const { score, rank } = evaluateDraft(draft, weapon);
+  return {
+    weapon: weapon.slug,
+    weapon_name: weapon.name,
+    price_unrolled: weapon.unrolled?.median ?? null,
+    price_rolled: weapon.rerolled?.median ?? null,
+    price_week: PRICES_AT?.slice(0, 10) ?? null,
+    rank,
+    score: score?.score ?? null,
+    tier: score?.tier ?? null,
+    verdict: triage(weapon, score?.tier).verdict,
+  };
+}
+
 /** Só o que veio de um Riven leva texto. Sem Riven, a imagem pode ser qualquer coisa. */
 export function readProperties(text: string, reading: ParsedRiven): Properties {
   return {
     result: 'ok',
     text: text.slice(0, MAX_TEXT),
-    weapon: reading.weapon?.slug,
+    ...(reading.weapon && evaluation(reading.weapon, reading.draft)),
     weapon_assumed: reading.weaponAssumed,
     stats: values(reading.draft),
     guesses: reading.guesses,
@@ -77,6 +96,13 @@ export function corrections(read: DraftEntry[], now: DraftEntry[]): { slug: stri
     .map((slug) => ({ slug, read: before.get(slug) ?? null, corrected: after.get(slug) ?? null }));
 }
 
-export function logCorrection(readId: string, weapon: string, changes: ReturnType<typeof corrections>) {
-  send('print_corrected', readId, { weapon, changes });
+/** A avaliação é a de depois. `verdict_changed` separa o erro de leitura que mudaria a decisão. */
+export function correctionProperties(weapon: RivenWeapon, read: DraftEntry[], now: DraftEntry[]): Properties {
+  const before = evaluation(weapon, read);
+  const after = evaluation(weapon, now);
+  return { ...after, changes: corrections(read, now), read_score: before.score, read_verdict: before.verdict, verdict_changed: before.verdict !== after.verdict };
+}
+
+export function logCorrection(readId: string, weapon: RivenWeapon, read: DraftEntry[], now: DraftEntry[]) {
+  send('print_corrected', readId, correctionProperties(weapon, read, now));
 }
