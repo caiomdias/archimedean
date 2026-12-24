@@ -16,7 +16,7 @@ export const ATTRIBUTE_NAMES: Record<string, { pt: string; en: string; aliases?:
   status_duration: { pt: 'Duração de Status', en: 'Status Duration', aliases: 'sd' },
   reload_speed: { pt: 'Velocidade de Recarga', en: 'Reload Speed', aliases: 'rs' },
   magazine_capacity: { pt: 'Capacidade do Carregador', en: 'Magazine Capacity', aliases: 'mag pente' },
-  ammo_maximum: { pt: 'Munição Máxima', en: 'Ammo Maximum' },
+  ammo_maximum: { pt: 'Munição Máxima', en: 'Ammo Maximum', aliases: 'ammo' },
   punch_through: { pt: 'Penetração', en: 'Punch Through', aliases: 'pt' },
   projectile_speed: { pt: 'Velocidade do Projétil', en: 'Projectile Speed', aliases: 'pfs flight' },
   recoil: { pt: 'Recuo da Arma', en: 'Weapon Recoil' },

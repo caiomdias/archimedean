@@ -1,4 +1,4 @@
-import { Check, Flame, Hourglass } from 'lucide-react';
+import { Check, Dices, Flame, Hourglass, Store } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
 import { PRICES_AT } from '../data/weapons.ts';
@@ -9,6 +9,8 @@ import { triage, type Verdict } from '../utils/triage.ts';
 const LOOK: Record<Verdict, { className: string; icon: typeof Check }> = {
   keep: { className: 'bg-keep', icon: Check },
   'god-roll-only': { className: 'bg-hold', icon: Hourglass },
+  'check-market': { className: 'bg-hold', icon: Store },
+  reroll: { className: 'bg-hold', icon: Dices },
   transmute: { className: 'bg-burn', icon: Flame },
 };
 

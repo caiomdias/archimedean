@@ -22,16 +22,30 @@ describe('triage', () => {
   });
 
   it('nunca manda transmutar sem preço', () => {
-    expect(triage(weapon(null)).verdict).toBe('god-roll-only');
+    expect(triage(weapon(null)).verdict).toBe('check-market');
+    expect(triage(weapon(null), 'C').verdict).toBe('check-market');
   });
 
   it('preço alto com amostra mínima não basta para guardar', () => {
-    expect(triage(weapon(price(4600, { stddev: 0, pop: 1 })))).toEqual({ verdict: 'god-roll-only', reasons: ['high-price', 'thin-data'] });
+    expect(triage(weapon(price(4600, { stddev: 0, pop: 1 })))).toEqual({ verdict: 'check-market', reasons: ['high-price', 'thin-data'] });
   });
 
-  it('roll S sobe um nível; roll A não', () => {
-    expect(triage(weapon(price(5)), 'S').verdict).toBe('god-roll-only');
-    expect(triage(weapon(price(30)), 'S').verdict).toBe('keep');
-    expect(triage(weapon(price(5)), 'A').verdict).toBe('transmute');
+  it.each([
+    [30, 'S', 'keep'],
+    [30, 'A', 'keep'],
+    [30, 'B', 'reroll'],
+    [30, 'C', 'reroll'],
+    [5, 'S', 'check-market'],
+    [5, 'A', 'check-market'],
+    [5, 'B', 'transmute'],
+    [80, 'C', 'keep'],
+  ] as const)('mediana %s com roll %s vira %s', (median, tier, verdict) => {
+    expect(triage(weapon(price(median)), tier).verdict).toBe(verdict);
+  });
+
+  it('com o roll conhecido, nunca responde "só com roll excelente"', () => {
+    for (const w of [weapon(null), weapon(price(5)), weapon(price(30)), weapon(price(90, { pop: 1 })), weapon(price(90))]) {
+      for (const tier of ['S', 'A', 'B', 'C'] as const) expect(triage(w, tier).verdict).not.toBe('god-roll-only');
+    }
   });
 });

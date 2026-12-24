@@ -50,6 +50,23 @@ describe('parseRivenText', () => {
     }
   });
 
+  it.each([
+    ['torid', 'CritChance critical_chance, CritDmg critical_damage, CritDamage critical_damage, Dmg base_damage_/_melee_damage, Multi multishot, FireRate fire_rate_/_attack_speed, Reload reload_speed, ReloadSpd reload_speed, Mag magazine_capacity, MagCap magazine_capacity, Ammo ammo_maximum, AmmoMax ammo_maximum, Punch punch_through, ProjSpd projectile_speed, Recoil recoil, Zoom zoom, StatusC status_chance, StatusChance status_chance, StatusDur status_duration, Slash slash_damage, Punc puncture_damage, Impact impact_damage, Elec electric_damage, ToxinDmg toxin_damage, HeatDmg heat_damage, Corpus damage_vs_corpus, DmgVsGrineer damage_vs_grineer, DmgToInfested damage_vs_infested, WeakpointDmg weak_point_damage, WeakPointCritChance weak_point_critical_chance'],
+    ['magistar', 'AttackSpeed fire_rate_/_attack_speed, AtkSpd fire_rate_/_attack_speed, MeleeDmg base_damage_/_melee_damage, Range range, InitCombo channeling_damage, InitialCombo channeling_damage, ComboDur combo_duration, HeavyEff channeling_efficiency, HeavyAttackEff channeling_efficiency, SlideCrit critical_chance_on_slide_attack, Finisher finisher_damage, SlamDmg slam_attack_damage'],
+  ])('entende as abreviações comuns de %s', (slug, list) => {
+    const wrong = list.split(', ').map((pair) => pair.split(' ') as [string, string]).filter(([label, attr]) => {
+      const { worst } = attributeRange(attr, WEAPONS.find((w) => w.slug === slug)!.weaponClass, '3+1-', true);
+      return parseRivenText(`${slug} ${worst.toFixed(2)}${label}`, WEAPONS).draft[0]?.slug !== attr;
+    });
+    expect(wrong).toEqual([]);
+  });
+
+  it('lê a Kuva Bramma do bot por inteiro', () => {
+    expect(parse('a/grade Kuva Bramma 158.2CritChance 97.5ViralDamage 142.8CritDmg -44.2Reload')).toEqual({
+      weapon: 'kuva_bramma', draft: ['critical_chance 158.2', 'viral 97.5', 'critical_damage 142.8', 'reload_speed -44.2'], guesses: 0, unread: [],
+    });
+  });
+
   it('acha arma de nome composto e variante', () => {
     expect(parse('Dual Toxocyst 120 Multishot').weapon).toBe('dual_toxocyst');
     expect(parse('Kuva Karak 100 Multishot').weapon).toBe('karak');

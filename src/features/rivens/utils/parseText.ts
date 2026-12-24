@@ -83,15 +83,18 @@ function findWeapon(header: string, weapons: RivenWeapon[]): { weapon: RivenWeap
   return typo ?? { weapon: null, rest: header };
 }
 
-/** "statusd" casa com ["status", "duration"]: um começo de cada palavra, na ordem. */
-function abbreviates(label: string, words: string[]): boolean {
+/**
+ * "statusd" casa com ["status", "duration"]: um começo de cada palavra, na ordem.
+ * Com `skip`, pode pular palavras: "heavyeff" casa com ["heavy", "attack", "efficiency"].
+ */
+function abbreviates(label: string, words: string[], skip = false): boolean {
   if (!label) return true;
   const [word, ...others] = words;
   if (!word) return false;
   for (let n = Math.min(label.length, word.length); n > 0; n--) {
-    if (label.slice(0, n) === word.slice(0, n) && abbreviates(label.slice(n), others)) return true;
+    if (label.slice(0, n) === word.slice(0, n) && abbreviates(label.slice(n), others, skip)) return true;
   }
-  return false;
+  return skip && abbreviates(label, others, skip);
 }
 
 /** Quanto menor, mais seguro. Null quando não tem relação. */
@@ -102,8 +105,9 @@ function matchLevel(label: string, slug: string, weapon: RivenWeapon): number | 
   // "ViralDamage", "Dano Tóxico": elemento com a palavra dano junto.
   const withoutDamage = label.replace(/^(danode|dano)|(damage|dmg)$/g, '');
   if (withoutDamage && withoutDamage !== label && names.some((n) => compact(n) === withoutDamage)) return 0;
-  if (names.some((n) => abbreviates(label, normalize(n).split(/[^a-z0-9]+/).filter(Boolean)))) return 1;
-  if (label.length >= 4 && names.some((n) => compact(n).includes(label))) return 2;
+  const words = names.map((n) => normalize(n).split(/[^a-z0-9]+/).filter(Boolean));
+  if (words.some((w) => abbreviates(label, w))) return 1;
+  if (label.length >= 4 && (names.some((n) => compact(n).includes(label)) || words.some((w) => abbreviates(label, w, true)))) return 2;
   // Sobra de OCR grudada no fim do nome.
   if (names.some((n) => compact(n).length >= 4 && label.startsWith(compact(n)))) return 3;
   if (names.some((n) => isTypo(label, compact(n)))) return 4;
@@ -124,8 +128,18 @@ function fitsSomeRoll(slug: string, value: number, weapon: RivenWeapon): boolean
   );
 }
 
+/** Abreviações que não são o começo da palavra, então a busca por prefixo não pega. */
+const SHORTHANDS: [RegExp, string][] = [
+  [/dmg/g, 'damage'],
+  [/spd/g, 'speed'],
+  [/atk/g, 'attack'],
+  [/vs/g, 'to'],
+  [/weakpt|wkpt/g, 'weakpoint'],
+  [/^slidecrit(chance)?$/, 'slide'],
+];
+
 function readLabel(text: string, value: number, weapon: RivenWeapon): { slug: string; ambiguous: boolean } | null {
-  const label = compact(text);
+  const label = SHORTHANDS.reduce((l, [from, to]) => l.replace(from, to), compact(text));
   if (!label) return null;
   const matches = attributesFor(weapon)
     .map((slug) => ({ slug, level: matchLevel(label, slug, weapon) }))
