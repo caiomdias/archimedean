@@ -5,6 +5,7 @@ import { RivensPage, type RivenSession } from '../features/rivens/components/Riv
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
 import type { AppModule } from './modules.ts';
+import { Footer } from './Footer.tsx';
 import { HAS_BOTTOM_BAR, Sidebar } from './Sidebar.tsx';
 import { useStoredState } from './useStoredState.ts';
 
@@ -25,7 +26,7 @@ export function App() {
     <LangContext value={lang}>
       <div className="min-h-dvh md:flex">
         <Sidebar active={module} onSelect={setModule} collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
-        <div className={`min-w-0 flex-1 md:pb-0 ${HAS_BOTTOM_BAR ? 'pb-20' : ''}`}>
+        <div className={`flex min-h-dvh min-w-0 flex-1 flex-col md:pb-0 ${HAS_BOTTOM_BAR ? 'pb-20' : ''}`}>
           <header className="sticky top-0 z-10 flex items-center gap-2 bg-void px-4 py-3 md:px-8">
             {/* Na tela inicial, o campo fica no centro. */}
             {session && <RivenInput session={session} onOpen={(s) => { setModule('rivens'); setSession(s); }} />}
@@ -46,6 +47,7 @@ export function App() {
           <main className="px-4 pt-2 pb-8 md:px-8">
             {module === 'rivens' && <RivensPage session={session} onOpen={setSession} />}
           </main>
+          <Footer />
         </div>
       </div>
     </LangContext>

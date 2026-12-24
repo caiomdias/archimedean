@@ -34,7 +34,13 @@ const pt = {
     'weak-roll': 'O roll atual é fraco para esta arma.',
   } satisfies Record<Reason, string>,
   transmuteCost: 'Junte 4 Rivens e 1 Riven Transmuter para gerar um velado.',
-  price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana de trocas no PC, semana publicada em ${d}` },
+  price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana de trocas da arma no PC, não deste Riven. Semana publicada em ${d}.` },
+  footer: {
+    prices: 'Preços:', pricesLink: 'estatística semanal da Digital Extremes (PC)',
+    meaning: 'São a mediana das trocas de cada arma, uma referência, não uma oferta. A nota do roll é cálculo deste app.',
+    weapons: 'Dados das armas:', and: 'e',
+    fan: 'Projeto de fã, sem vínculo com a Digital Extremes.',
+  },
   attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
   card: {
     pick: 'Escolha os atributos do Riven na lista.', one: 'Um Riven tem pelo menos 2 atributos positivos.', twoNegatives: 'Um Riven tem no máximo 1 atributo negativo. Confira os sinais.',
@@ -86,7 +92,13 @@ const en: Messages = {
     'weak-roll': 'The current roll is weak for this weapon.',
   },
   transmuteCost: 'Combine 4 Rivens and 1 Riven Transmuter for a veiled one.',
-  price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades, week published ${d}` },
+  price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades for the weapon, not this Riven. Week published ${d}.` },
+  footer: {
+    prices: 'Prices:', pricesLink: 'Digital Extremes weekly stats (PC)',
+    meaning: 'They are the median of trades for each weapon, a reference, not an offer. The roll score is this app\'s own calculation.',
+    weapons: 'Weapon data:', and: 'and',
+    fan: 'Fan project, not affiliated with Digital Extremes.',
+  },
   attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
   card: {
     pick: 'Pick the Riven stats from the list.', one: 'A Riven has at least 2 positive stats.', twoNegatives: 'A Riven has at most 1 negative stat. Check the signs.',
