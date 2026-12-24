@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { RivenWeapon } from '../types/index.ts';
 import { attributeRange } from './roll.ts';
-import { canAdd, evaluateDraft, isSignLocked, parseValue, shownSign, typeValue, withoutSign } from './draft.ts';
+import { canAdd, evaluateDraft, isSignLocked, parseValue, shownSign, toggleSign, typeValue, withoutSign } from './draft.ts';
 
 const rifle: RivenWeapon = {
   slug: 'torid', name: 'Torid', weaponClass: 'rifle', incarnon: true, critChance: 0.15, statusChance: 0.23, unrolled: null, rerolled: null,
@@ -154,6 +154,7 @@ describe('sinal', () => {
     const entry = one('zoom', '-48.2');
     expect([shownSign(entry), withoutSign(entry)]).toEqual(['-', '48.2']);
     expect(typeValue(entry, '', 'rifle')).toBe('');
+    expect(toggleSign(entry)).toBe('+48.2');
     expect(typeValue(entry, '50', 'rifle')).toBe('-50');
     expect(typeValue(entry, '+50', 'rifle')).toBe('+50');
     expect(typeValue(entry, '48.2+', 'rifle')).toBe('+48.2');

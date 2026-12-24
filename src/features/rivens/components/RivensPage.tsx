@@ -61,18 +61,39 @@ function ReadingNotes({ reading }: { reading: ParsedRiven }) {
   );
 }
 
+/** No toque, focar um campo abre o teclado por cima da lista. */
+const isTouch = () => matchMedia('(pointer: coarse)').matches;
+
 function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft: DraftEntry[] }) {
   const [draft, setDraft] = useState(initialDraft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
+  const [searching, setSearching] = useState(false);
+  const [editing, setEditing] = useState(false);
+  /** Riven colado já abre inteiro; montado à mão, só quando termina. */
+  const [expanded, setExpanded] = useState(initialDraft.length > 0);
   const result = evaluateDraft(draft, weapon);
+  const finished = draft.length === MAX_ATTRIBUTES && result.score !== null && !editing;
+  const compact = searching || (draft.length > 0 && !expanded && !finished);
 
   // Teclado: arma, atributo, valor, próximo atributo, sem tocar no mouse.
-  useEffect(() => { filterRef.current?.focus({ preventScroll: true }); }, []);
+  useEffect(() => { if (!isTouch()) filterRef.current?.focus({ preventScroll: true }); }, []);
+  // Uma coluna só: a carta compacta e a busca precisam caber acima do teclado.
+  useEffect(() => {
+    const card = cardRef.current;
+    if (searching && card && getComputedStyle(card).position !== 'sticky') card.scrollIntoView({ block: 'start' });
+  }, [searching]);
   useEffect(() => {
     if (focusSlug) document.getElementById(`value-${focusSlug}`)?.focus();
   }, [focusSlug]);
+
+  const add = (slug: string) => {
+    setDraft((d) => [...d, { slug, raw: '' }]);
+    setFocusSlug(slug);
+    setSearching(false);
+    setExpanded(false);
+  };
 
   const remove = (slug: string) => {
     setDraft((d) => d.filter((e) => e.slug !== slug));
@@ -84,7 +105,7 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
     const empty = result.entries.find((e) => e.slug !== slug && e.value === null);
     const pending = empty ?? (draft.length === MAX_ATTRIBUTES ? result.entries.find((e) => e.issue) : undefined);
     if (pending) document.getElementById(`value-${pending.slug}`)?.focus();
-    else if (draft.length < MAX_ATTRIBUTES) filterRef.current?.focus();
+    else if (draft.length < MAX_ATTRIBUTES && !isTouch()) filterRef.current?.focus();
     else {
       cardRef.current?.focus({ preventScroll: true });
       cardRef.current?.scrollIntoView({ block: 'start' });
@@ -94,14 +115,33 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
   // A largura que conta é a do conteúdo, que muda com o menu recolhido.
   return (
     <div className="@container">
-      <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] @4xl:gap-8 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]">
-        <div ref={cardRef} tabIndex={-1} className="scroll-mt-20 outline-none @2xl:sticky @2xl:top-20 @2xl:order-2">
-          <RivenCard weapon={weapon} result={result} onClear={() => { setDraft([]); setFocusSlug(null); filterRef.current?.focus(); }}>
+      <div
+        // Tocar num botão não tira o foco do valor: a carta abriria no meio do toque e o clique se perderia.
+        onMouseDown={(e) => { if (e.target instanceof Element && e.target.closest('button')) e.preventDefault(); }}
+        className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] @4xl:gap-8 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]"
+      >
+        <div
+          ref={cardRef}
+          tabIndex={-1}
+          onFocus={(e) => { if (e.target instanceof HTMLInputElement) { setEditing(true); setSearching(false); } }}
+          onBlur={() => setEditing(false)}
+          className="scroll-mt-20 outline-none @2xl:sticky @2xl:top-20 @2xl:order-2"
+        >
+          <RivenCard
+            weapon={weapon}
+            result={result}
+            compact={compact}
+            searching={searching}
+            onExpand={() => setExpanded(true)}
+            onStopSearch={() => setSearching(false)}
+            onClear={() => { setDraft([]); setFocusSlug(null); setExpanded(false); if (!isTouch()) filterRef.current?.focus(); }}
+          >
             {result.entries.map((entry) => (
               <AttributeRow
                 key={entry.slug}
                 entry={entry}
                 weaponClass={weapon.weaponClass}
+                compact={compact}
                 onChange={(raw) => setDraft((d) => d.map((e) => (e.slug === entry.slug ? { ...e, raw } : e)))}
                 onRemove={() => remove(entry.slug)}
                 onDone={() => advance(entry.slug)}
@@ -113,7 +153,9 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
           weapon={weapon}
           draft={draft}
           filterRef={filterRef}
-          onAdd={(slug) => { setDraft((d) => [...d, { slug, raw: '' }]); setFocusSlug(slug); }}
+          searching={searching}
+          onSearch={() => setSearching(true)}
+          onAdd={add}
           onRemove={remove}
         />
       </div>

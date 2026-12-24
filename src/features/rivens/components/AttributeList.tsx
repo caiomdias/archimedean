@@ -11,11 +11,13 @@ interface Props {
   weapon: RivenWeapon;
   draft: DraftEntry[];
   filterRef: RefObject<HTMLInputElement | null>;
+  searching: boolean;
+  onSearch: () => void;
   onAdd: (slug: string) => void;
   onRemove: (slug: string) => void;
 }
 
-export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Props) {
+export function AttributeList({ weapon, draft, filterRef, searching, onSearch, onAdd, onRemove }: Props) {
   const { t, lang } = useI18n();
   const [query, setQuery] = useState('');
   const matches = searchAttributes(attributesFor(weapon), query, weapon);
@@ -53,7 +55,7 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
 
   return (
     <section aria-labelledby="attributes-title">
-      <h2 id="attributes-title" className="mb-3 text-xl font-semibold">{t.attributes.title}</h2>
+      <h2 id="attributes-title" className={`mb-3 text-xl font-semibold ${searching ? '@max-2xl:hidden' : ''}`}>{t.attributes.title}</h2>
       <div className="relative mb-3">
         <Search size={18} aria-hidden className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-ink-soft" />
         <input
@@ -64,6 +66,7 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
           aria-label={t.attributes.filter}
           placeholder={t.attributes.filter}
           value={query}
+          onFocus={onSearch}
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === 'Escape') setQuery('');

@@ -4,7 +4,7 @@ import { useI18n } from '../../../i18n/index.ts';
 import { attributeName } from '../data/attributeNames.ts';
 import { PRICES_AT } from '../data/weapons.ts';
 import type { PriceStats, RivenWeapon } from '../types/index.ts';
-import type { EvaluatedDraft } from '../utils/draft.ts';
+import { shownSign, withoutSign, type EvaluatedDraft } from '../utils/draft.ts';
 import { MAX_RANK } from '../utils/roll.ts';
 import { TIER_CUTS, type RollScore } from '../utils/score.ts';
 import { triage, type Verdict } from '../utils/triage.ts';
@@ -21,6 +21,11 @@ const LOOK: Record<Verdict, { className: string; icon: typeof Check }> = {
 interface Props {
   weapon: RivenWeapon;
   result: EvaluatedDraft;
+  /** Em tela estreita, a carta encolhe enquanto o Riven é montado. */
+  compact: boolean;
+  searching: boolean;
+  onExpand: () => void;
+  onStopSearch: () => void;
   onClear: () => void;
   children: ReactNode;
 }
@@ -44,7 +49,7 @@ function ScoreBar({ score }: { score: number }) {
 }
 
 /** O Riven montado como carta de mod, com a decisão no topo. */
-export function RivenCard({ weapon, result, onClear, children }: Props) {
+export function RivenCard({ weapon, result, compact, searching, onExpand, onStopSearch, onClear, children }: Props) {
   const { t, lang } = useI18n();
   const name = (slug: string) => attributeName(slug, lang, weapon.weaponClass);
   const suspect = result.tooManyPositives?.suspect;
@@ -53,6 +58,9 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
   const { entries, config, score, rank, otherRanks, missing } = result;
   const grade = (s: RollScore) => `${s.tier} (${s.score})`;
   const price = (p: PriceStats | null) => (p ? `${new Intl.NumberFormat(t.locale).format(p.median)}p` : t.price.none);
+
+  const inCompact = compact ? '@max-2xl:hidden' : '';
+  const inSearch = searching ? '@max-2xl:hidden' : '';
 
   const guidance = !entries.length ? t.card.pick
     : result.tooManyNegatives ? t.card.twoNegatives
@@ -65,29 +73,44 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
   return (
     <article data-tier={score?.tier} className="mod-frame">
       <div className="mod-card bg-veil">
-        <div aria-live="polite" className={`px-4 pt-6 pb-4 text-on-verdict sm:px-6 ${className}`}>
-          <p className="flex items-center gap-2.5 text-3xl leading-none font-bold">
-            <Icon size={28} strokeWidth={2.75} className="shrink-0" aria-hidden />
-            {t.verdict[verdict]}
+        <div aria-live="polite" className={`flex items-center gap-3 px-4 text-on-verdict sm:px-6 ${compact ? '@max-2xl:py-2.5 @2xl:pt-6 @2xl:pb-4' : 'pt-6 pb-4'} ${className}`}>
+          <div className="min-w-0 flex-1">
+          <p className={`flex items-center gap-2.5 leading-none font-bold ${compact ? '@max-2xl:text-lg @2xl:text-3xl' : 'text-3xl @max-2xl:text-2xl'}`}>
+            <Icon size={28} strokeWidth={2.75} className={`shrink-0 ${compact ? '@max-2xl:size-5' : ''}`} aria-hidden />
+            <span>{compact && <span className="@2xl:hidden">{weapon.name}: </span>}{t.verdict[verdict]}</span>
           </p>
-          <p className="mt-2 font-medium">{reasons.map((r) => t.reason[r]).join(' ')}</p>
-          {verdict === 'transmute' && <p className="font-medium">{t.transmuteCost}</p>}
+          <p className={`mt-2 font-medium ${inCompact}`}>{reasons.map((r) => t.reason[r]).join(' ')}</p>
+          {verdict === 'transmute' && <p className={`font-medium ${inCompact}`}>{t.transmuteCost}</p>}
+          </div>
+          {score && (
+            <p className="shrink-0 rounded-md bg-veil px-2.5 py-1 text-center leading-none font-bold text-ink @2xl:hidden" aria-label={`${t.card.score}: ${grade(score)}`}>
+              <span className={compact ? 'text-lg' : 'block text-2xl'}>{score.tier}</span>{' '}
+              <span className="text-sm font-semibold text-ink-soft">{score.score}</span>
+            </p>
+          )}
         </div>
 
-        <div className="px-4 py-5 sm:px-6">
+        <div className={`px-4 sm:px-6 ${compact ? '@max-2xl:py-2 @2xl:py-5' : 'py-5'}`}>
+          {searching && (
+            <button type="button" onClick={onStopSearch} className="min-h-11 w-full text-left leading-tight text-ink-soft @2xl:hidden">
+              {t.card.soFar(entries.length)}{entries.map((e) => ` ${name(e.slug)} ${shownSign(e)}${withoutSign(e)}`).join(',')}
+            </button>
+          )}
+          <div className={inCompact}>
           <h1 className="text-2xl font-semibold text-riven">{weapon.name}</h1>
           <dl className="mt-1 flex flex-wrap gap-x-6 text-ink-soft">
             <div className="flex gap-1.5"><dt>{t.price.unrolled}</dt><dd className="font-semibold text-ink">{price(weapon.unrolled)}</dd></div>
             <div className="flex gap-1.5"><dt>{t.price.rerolled}</dt><dd className="font-semibold text-ink">{price(weapon.rerolled)}</dd></div>
           </dl>
           {PRICES_AT && <p className="text-sm text-ink-soft">{t.price.source(new Date(PRICES_AT).toLocaleDateString(t.locale, { timeZone: 'UTC' }))}</p>}
+          </div>
 
-          {entries.length > 0 && <ul className="mt-4 divide-y divide-veil-high border-y border-veil-high">{children}</ul>}
+          {entries.length > 0 && <ul className={`divide-y divide-veil-high border-y border-veil-high ${compact ? '@max-2xl:border-t-0 @2xl:mt-4' : 'mt-4'} ${inSearch}`}>{children}</ul>}
 
-          <div className="mt-4 flex min-h-16 items-center gap-4">
+          <div className={`flex items-center gap-4 ${compact ? '@max-2xl:mt-2 @2xl:mt-4 @2xl:min-h-16' : 'mt-4 min-h-16'} ${inSearch}`}>
             {score ? (
               <>
-                <TierCrest key={score.tier} tier={score.tier} />
+                <div className="@max-2xl:hidden"><TierCrest key={score.tier} tier={score.tier} /></div>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold">{t.card.score}: {score.score}/100</p>
                   <ScoreBar score={score.score} />
@@ -105,8 +128,9 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
           </div>
 
           {entries.length > 0 && (
-            <div className="mt-2 flex items-center justify-between gap-3 text-sm text-ink-soft">
+            <div className={`flex flex-wrap items-center justify-between gap-x-3 text-sm text-ink-soft ${compact ? '@2xl:mt-2' : 'mt-2'} ${inSearch}`}>
               <span>{config && t.card.reads(config.replace('+1', '+ 1'))}{config && rank < MAX_RANK && `. ${t.card.rank(rank, otherRanks)}`}</span>
+              {compact && score && <button type="button" onClick={onExpand} className="min-h-11 shrink-0 rounded-md px-2 underline underline-offset-4 hover:text-ink @2xl:hidden">{t.card.expand}</button>}
               <button type="button" onClick={onClear} className="min-h-11 shrink-0 rounded-md px-2 underline underline-offset-4 hover:text-ink">{t.card.clear}</button>
             </div>
           )}

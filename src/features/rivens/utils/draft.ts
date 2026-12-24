@@ -48,6 +48,10 @@ export function withoutSign({ raw, issue }: Pick<EvaluatedEntry, 'raw' | 'issue'
   return issue === 'cannot-be-negative' ? raw : raw.replace(SIGN, '');
 }
 
+export function toggleSign(entry: Pick<EvaluatedEntry, 'slug' | 'raw' | 'positive'>): string {
+  return `${shownSign(entry) === '+' ? '-' : '+'}${entry.raw.replace(SIGN, '')}`;
+}
+
 /** Junta ao que foi digitado o sinal já escolhido. Digitar + ou - troca o sinal. */
 export function typeValue(entry: Pick<EvaluatedEntry, 'slug' | 'raw' | 'value' | 'positive'>, text: string, weaponClass: WeaponClass): string {
   // Apagar tudo apaga também o sinal.
