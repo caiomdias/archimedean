@@ -94,7 +94,7 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
   // A largura que conta é a do conteúdo, que muda com o menu recolhido.
   return (
     <div className="@container">
-      <div className="grid items-start gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] @4xl:gap-8 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] @4xl:gap-8 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]">
         <div ref={cardRef} tabIndex={-1} className="scroll-mt-20 outline-none @2xl:sticky @2xl:top-20 @2xl:order-2">
           <RivenCard weapon={weapon} result={result} onClear={() => { setDraft([]); setFocusSlug(null); filterRef.current?.focus(); }}>
             {result.entries.map((entry) => (

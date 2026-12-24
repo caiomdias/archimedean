@@ -23,6 +23,41 @@ export interface EvaluatedEntry extends DraftEntry {
   issue: EntryIssue | null;
   /** A arma tem pouco desse dano físico para receber o atributo. */
   unlikely: boolean;
+  /** Veio sem sinal, e só como negativo os valores cabem. */
+  inferredNegative: boolean;
+}
+
+/** O sinal como a carta mostra. No Recuo, o lado bom é o menos. */
+export function shownSign({ slug, positive }: Pick<EvaluatedEntry, 'slug' | 'positive'>): '+' | '-' {
+  return positive !== (slug === 'recoil') ? '+' : '-';
+}
+
+/** Dano contra facção aparece como x1.45 ou x0.55: o próprio número já diz o lado. */
+export function isSignLocked(slug: string, weaponClass: WeaponClass): boolean {
+  return signOf(slug, weaponClass) !== 'both' || ATTRIBUTES[slug]!.unit === 'faction';
+}
+
+const SIGN = /^\s*([+\-−–])\s*/;
+const explicitSign = (raw: string) => {
+  const sign = SIGN.exec(raw)?.[1];
+  return sign === undefined ? null : sign === '+' ? '+' : '-';
+};
+
+/** O valor sem o sinal, que aparece ao lado do campo. Sinal proibido continua visível, para a mensagem de erro fazer sentido. */
+export function withoutSign({ raw, issue }: Pick<EvaluatedEntry, 'raw' | 'issue'>): string {
+  return issue === 'cannot-be-negative' ? raw : raw.replace(SIGN, '');
+}
+
+/** Junta ao que foi digitado o sinal já escolhido. Digitar + ou - troca o sinal. */
+export function typeValue(entry: Pick<EvaluatedEntry, 'slug' | 'raw' | 'value' | 'positive'>, text: string, weaponClass: WeaponClass): string {
+  // Apagar tudo apaga também o sinal.
+  if (!text || isSignLocked(entry.slug, weaponClass) || SIGN.test(text)) return text;
+  // O cursor costuma estar no fim do número: "94.3-" também troca o sinal.
+  const atEnd = /^(.*?)\s*([+\-−–])\s*$/.exec(text);
+  if (atEnd) return `${atEnd[2]}${atEnd[1]}`;
+  // Recuo vazio já mostra o menos: o número digitado precisa ficar com ele.
+  const sign = explicitSign(entry.raw) ?? (entry.slug === 'recoil' && entry.value === null ? shownSign(entry) : '');
+  return `${sign}${text}`;
 }
 
 export interface Missing {
@@ -78,32 +113,57 @@ function fits(entries: { slug: string; value: number | null; positive: boolean }
   return entries.every((e) => e.value === null || checkAttribute({ slug: e.slug, value: e.value, positive: e.positive }, weaponClass, config, rank).inRange);
 }
 
+/** Existe algum formato e rank em que todos os valores cabem? */
+function plausible(entries: Reading[], weaponClass: WeaponClass): boolean {
+  const config = rollConfig(entries);
+  return [config, ...GROWS_TO[config]].some((c) => RANKS.some((r) => fits(entries, weaponClass, c, r)))
+    || MIDDLE_RANKS.some((r) => fits(entries, weaponClass, config, r));
+}
+
+interface Reading extends DraftEntry {
+  value: number | null;
+  positive: boolean;
+  issue: EntryIssue | null;
+  inferredNegative: boolean;
+}
+
 function canBeUnsignedNegative(slug: string, weaponClass: WeaponClass): boolean {
   return signOf(slug, weaponClass) === 'both' && ATTRIBUTES[slug]!.unit !== 'faction' && slug !== 'recoil';
 }
 
-function readEntries(draft: DraftEntry[], weaponClass: WeaponClass) {
-  const entries = draft.map(({ slug, raw }) => {
+function readEntries(draft: DraftEntry[], weaponClass: WeaponClass): Reading[] {
+  const entries = draft.map(({ slug, raw }): Reading => {
+    const inferredNegative = false;
     const value = parseValue(raw);
     const attr = ATTRIBUTES[slug]!;
     const sign = signOf(slug, weaponClass);
     if (value === null) {
-      return { slug, raw, value, positive: sign !== 'negative', issue: raw.trim() ? ('invalid-number' as const) : null };
+      const chosen = isSignLocked(slug, weaponClass) ? null : explicitSign(raw);
+      const positive = chosen ? readSign(slug, chosen === '+' ? 1 : -1, weaponClass) : sign !== 'negative';
+      return { slug, raw, value, positive, inferredNegative, issue: raw.replace(SIGN, '').trim() ? 'invalid-number' : null };
     }
     const wrongSign = sign === 'positive' && (attr.unit === 'faction' ? value < 1 : value < 0);
     // Atributo que só existe negativo pode vir sem o sinal.
     const fixed = sign === 'negative' ? -Math.abs(value) : value;
-    return { slug, raw, value: fixed, positive: readSign(slug, value, weaponClass), issue: wrongSign ? ('cannot-be-negative' as const) : null };
+    return { slug, raw, value: fixed, positive: readSign(slug, value, weaponClass), inferredNegative, issue: wrongSign ? 'cannot-be-negative' : null };
   });
+
+  const flip = (index: number, inferredNegative = false) =>
+    entries.map((e, i) => (i === index ? { ...e, positive: false, value: e.value === null ? null : -e.value, inferredNegative } : e));
+  // Quem escolheu o + não quer que o app troque.
+  const options = entries.map((_, i) => i).reverse().filter((i) => canBeUnsignedNegative(entries[i]!.slug, weaponClass) && explicitSign(entries[i]!.raw) === null);
 
   // Riven tem no máximo 3 positivos: o quarto, digitado sem sinal, é o negativo.
   // Vale o que faz os quatro valores caberem; sem isso, o último, que é onde a carta mostra o negativo.
   if (entries.length === MAX_ATTRIBUTES && entries.every((e) => e.positive)) {
-    const flip = (index: number) => entries.map((e, i) => (i === index ? { ...e, positive: false, value: e.value === null ? null : -e.value } : e));
-    const options = [3, 2, 1, 0].filter((i) => canBeUnsignedNegative(entries[i]!.slug, weaponClass));
     const match = options.find((i) => entries[i]!.value !== null && [...RANKS, ...MIDDLE_RANKS].some((r) => fits(flip(i), weaponClass, FULL, r)));
     const chosen = match ?? options.find((i) => i === MAX_ATTRIBUTES - 1);
-    if (chosen !== undefined) return flip(chosen);
+    if (chosen !== undefined) return flip(chosen, chosen === match);
+  }
+  // Com três, pode ser 3+ ou 2+1-: só vira negativo se for a única leitura em que os valores cabem.
+  if (entries.length === 3 && entries.every((e) => e.positive && e.value !== null && !e.issue) && !plausible(entries, weaponClass)) {
+    const matches = options.filter((i) => plausible(flip(i), weaponClass));
+    if (matches.length === 1) return flip(matches[0]!, true);
   }
   return entries;
 }

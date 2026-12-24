@@ -65,7 +65,7 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
   return (
     <article data-tier={score?.tier} className="mod-frame">
       <div className="mod-card bg-veil">
-        <div aria-live="polite" className={`px-6 pt-6 pb-4 text-on-verdict ${className}`}>
+        <div aria-live="polite" className={`px-4 pt-6 pb-4 text-on-verdict sm:px-6 ${className}`}>
           <p className="flex items-center gap-2.5 text-3xl leading-none font-bold">
             <Icon size={28} strokeWidth={2.75} className="shrink-0" aria-hidden />
             {t.verdict[verdict]}
@@ -74,7 +74,7 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
           {verdict === 'transmute' && <p className="font-medium">{t.transmuteCost}</p>}
         </div>
 
-        <div className="px-6 py-5">
+        <div className="px-4 py-5 sm:px-6">
           <h1 className="text-2xl font-semibold text-riven">{weapon.name}</h1>
           <dl className="mt-1 flex flex-wrap gap-x-6 text-ink-soft">
             <div className="flex gap-1.5"><dt>{t.price.unrolled}</dt><dd className="font-semibold text-ink">{price(weapon.unrolled)}</dd></div>

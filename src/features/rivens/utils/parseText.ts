@@ -1,7 +1,7 @@
 import { ATTRIBUTE_NAMES, attributeName } from '../data/attributeNames.ts';
 import { ATTRIBUTES } from '../data/attributes.ts';
 import type { RivenWeapon } from '../types/index.ts';
-import { MAX_ATTRIBUTES, type DraftEntry } from './draft.ts';
+import { canAdd, type DraftEntry } from './draft.ts';
 import { checkAttribute, MAX_RANK, MULTIPLIERS, type RollConfig } from './roll.ts';
 import { attributesFor, normalize } from './search.ts';
 
@@ -138,7 +138,7 @@ const SHORTHANDS: [RegExp, string][] = [
   [/^slidecrit(chance)?$/, 'slide'],
 ];
 
-function readLabel(text: string, value: number, weapon: RivenWeapon): { slug: string; ambiguous: boolean } | null {
+function readLabel(text: string, value: number, weapon: RivenWeapon): { slugs: string[]; ambiguous: boolean } | null {
   const label = SHORTHANDS.reduce((l, [from, to]) => l.replace(from, to), compact(text));
   if (!label) return null;
   const matches = attributesFor(weapon)
@@ -154,7 +154,7 @@ function readLabel(text: string, value: number, weapon: RivenWeapon): { slug: st
   // O valor desempata: "StatusD -94.3" não pode ser Dano de Status, que nunca é negativo.
   const possible = slugs.filter((slug) => fitsSomeRoll(slug, value, weapon));
   const pool = possible.length ? possible : slugs;
-  return { slug: pool[0]!, ambiguous: pool.length > 1 || best === 4 };
+  return { slugs: pool, ambiguous: pool.length > 1 || best === 4 };
 }
 
 export function parseRivenText(input: string, weapons: RivenWeapon[], current: RivenWeapon | null = null): ParsedRiven {
@@ -178,18 +178,21 @@ export function parseRivenText(input: string, weapons: RivenWeapon[], current: R
   const between = (i: number) => text.slice(numbers[i]!.end, numbers[i + 1]?.start ?? text.length);
   const read = (labels: string[]) => {
     const result: ParsedRiven = { ...empty, draft: [], guesses: [], unread: [] };
-    numbers.forEach((n, i) => {
+    const items = numbers.flatMap((n, i) => {
       const label = labels[i]!.trim().replace(/^[\s:,;|/+-]+|[\s:,;|/+-]+$/g, '');
-      if (!label) return;
-      const match = readLabel(label, n.value, weapon);
-      const taken = match && result.draft.some((e) => e.slug === match.slug);
-      if (!match || taken || result.draft.length >= MAX_ATTRIBUTES) {
-        result.unread.push(`${n.raw} ${label}`);
-        return;
-      }
-      result.draft.push({ slug: match.slug, raw: n.raw });
-      if (match.ambiguous) result.guesses.push({ label, slug: match.slug });
+      return label ? [{ n, label, match: readLabel(label, n.value, weapon), slug: null as string | null }] : [];
     });
+    // Os rótulos certos entram antes: "StatusD" só pode ser Dano de Status se nenhum outro for de splicing.
+    const chosen: DraftEntry[] = [];
+    for (const item of [...items].sort((a, b) => (a.match?.slugs.length ?? 0) - (b.match?.slugs.length ?? 0))) {
+      item.slug = item.match?.slugs.find((slug) => canAdd(chosen, slug)) ?? null;
+      if (item.slug) chosen.push({ slug: item.slug, raw: item.n.raw });
+    }
+    for (const { n, label, match, slug } of items) {
+      if (!slug) { result.unread.push(`${n.raw} ${label}`); continue; }
+      result.draft.push({ slug, raw: n.raw });
+      if (match!.ambiguous) result.guesses.push({ label, slug });
+    }
     return result;
   };
 

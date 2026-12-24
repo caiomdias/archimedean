@@ -54,7 +54,7 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 - `src/app/modules.ts`: módulos do menu. Para criar um, veja o comentário no arquivo.
 - `src/i18n/messages.ts`: textos em PT-BR e EN.
 - `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido. O OCR futuro só precisa entregar uma string para ele.
-- `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal, rank, atributo faltando).
+- `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal escolhido ou deduzido, rank, atributo faltando).
 - `src/features/rivens/data/attributes.ts`: valores base por classe.
 - `src/features/rivens/utils/roll.ts`: fórmula, ranges e qualidade.
 - `src/features/rivens/utils/score.ts`: pesos e tiers. São heurística, ajuste à vontade.

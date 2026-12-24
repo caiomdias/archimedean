@@ -26,6 +26,17 @@ describe('parseRivenText', () => {
   });
 
   it.each([
+    'Akarius 144.7Multi 104.5ViralDamage 94.3StatusD',
+    'Akarius 94.3StatusD 104.5ViralDamage 144.7Multi',
+  ])('não lê dois atributos de splicing: %s', (text) => {
+    const { draft, guesses } = parse(text);
+    expect(draft).toContain('status_duration 94.3');
+    expect(guesses).toBe(1);
+    const r = parseRivenText(text, WEAPONS);
+    expect(() => evaluateDraft(r.draft, r.weapon!)).not.toThrow();
+  });
+
+  it.each([
     ['texto da carta', 'Torid Visi-critatox\n+169.9% Critical Chance\n+95.5% Toxin\n+192.6% Damage\n-48.2% Magazine Capacity\nMR 11'],
     ['carta em português', 'Torid Visi-critatox\n+169,9% Chance Crítica\n+95,5% Tóxico\n+192,6% Dano\n-48,2% Capacidade do Carregador'],
     ['nome antes do valor', 'torid cc 169.9 tox 95.5 dmg 192.6 mag -48.2'],

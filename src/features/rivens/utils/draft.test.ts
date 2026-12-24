@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { RivenWeapon } from '../types/index.ts';
 import { attributeRange } from './roll.ts';
-import { canAdd, evaluateDraft, parseValue } from './draft.ts';
+import { canAdd, evaluateDraft, isSignLocked, parseValue, shownSign, typeValue, withoutSign } from './draft.ts';
 
 const rifle: RivenWeapon = {
   slug: 'torid', name: 'Torid', weaponClass: 'rifle', incarnon: true, critChance: 0.15, statusChance: 0.23, unrolled: null, rerolled: null,
@@ -143,6 +143,54 @@ describe('ranks 1 a 7', () => {
     const rows = at(4);
     expect(evaluateDraft([...rows.slice(0, 3), { slug: 'zoom', raw: '' }], rifle).rank).toBe(8);
     expect(evaluateDraft([{ slug: 'critical_chance', raw: '169.9' }, ...rows.slice(1)], rifle).score).toBeNull();
+  });
+});
+
+describe('sinal', () => {
+  const akarius: RivenWeapon = { ...rifle, slug: 'akarius', weaponClass: 'pistol' };
+  const one = (slug: string, raw: string, weapon = rifle) => evaluateDraft(draft([slug, raw]), weapon).entries[0]!;
+
+  it('aparece ao lado e sai do campo', () => {
+    const entry = one('zoom', '-48.2');
+    expect([shownSign(entry), withoutSign(entry)]).toEqual(['-', '48.2']);
+    expect(typeValue(entry, '', 'rifle')).toBe('');
+    expect(typeValue(entry, '50', 'rifle')).toBe('-50');
+    expect(typeValue(entry, '+50', 'rifle')).toBe('+50');
+    expect(typeValue(entry, '48.2+', 'rifle')).toBe('+48.2');
+  });
+
+  it('pode ser escolhido antes do número', () => {
+    const entry = one('zoom', '-');
+    expect(entry).toMatchObject({ positive: false, value: null, issue: null });
+    expect(typeValue(entry, '4', 'rifle')).toBe('-4');
+  });
+
+  it('no Recuo, o lado bom mostra menos', () => {
+    const empty = one('recoil', '');
+    expect([empty.positive, shownSign(empty)]).toEqual([true, '-']);
+    expect(typeValue(empty, '9', 'rifle')).toBe('-9');
+    expect(one('recoil', '+90').positive).toBe(false);
+  });
+
+  it('não muda onde só existe um lado', () => {
+    expect(isSignLocked('toxin_damage', 'rifle')).toBe(true);
+    expect(isSignLocked('damage_vs_corpus', 'rifle')).toBe(true);
+    expect(isSignLocked('base_damage_/_melee_damage', 'melee')).toBe(true);
+    expect(isSignLocked('base_damage_/_melee_damage', 'rifle')).toBe(false);
+    expect(withoutSign(one('toxin_damage', '-51'))).toBe('-51');
+  });
+
+  it('respeita o + escolhido no quarto atributo', () => {
+    const rows: [string, string][] = [['multishot', '144.7'], ['viral', '104.5'], ['critical_chance', '170'], ['zoom', '+75']];
+    expect(evaluateDraft(draft(...rows), akarius).entries[3]!.positive).toBe(true);
+  });
+
+  it('com três sem sinal, acha o negativo se só assim couber', () => {
+    const r = evaluateDraft(draft(['multishot', '144.7'], ['viral', '104.5'], ['status_duration', '94.3']), akarius);
+    expect(r).toMatchObject({ config: '3+1-', missing: { positives: 1, negatives: 0 } });
+    expect(r.entries[2]).toMatchObject({ positive: false, value: -94.3, inferredNegative: true });
+    const three = evaluateDraft(draft(['multishot', '105'], ['viral', '80'], ['status_duration', '94.3']), akarius);
+    expect(three.entries.every((e) => e.positive)).toBe(true);
   });
 });
 
