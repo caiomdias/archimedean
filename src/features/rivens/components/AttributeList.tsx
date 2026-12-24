@@ -1,4 +1,4 @@
-import { Check, Search } from 'lucide-react';
+import { Check, ChevronRight, CornerDownLeft, Search } from 'lucide-react';
 import { useState, type RefObject } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
 import { ATTRIBUTES } from '../data/attributes.ts';
@@ -23,10 +23,13 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
   const spliced = matches.filter((slug) => ATTRIBUTES[slug]!.spliced);
   const full = draft.length >= MAX_ATTRIBUTES;
 
+  /** O que o Enter escolhe; fica destacado enquanto se filtra. */
+  const enterPick = query.trim() ? matches.find((slug) => canAdd(draft, slug)) : undefined;
+
   const add = (slug: string) => { setQuery(''); onAdd(slug); };
 
   const list = (slugs: string[]) => (
-    <ul className="grid grid-cols-2 gap-1.5 xl:grid-cols-3">
+    <ul className="grid grid-cols-2 gap-1.5 @6xl:grid-cols-3">
       {slugs.map((slug) => {
         const selected = draft.some((e) => e.slug === slug);
         return (
@@ -36,10 +39,11 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
               aria-pressed={selected}
               disabled={!selected && !canAdd(draft, slug)}
               onClick={() => (selected ? onRemove(slug) : add(slug))}
-              className="condensed flex min-h-11 w-full items-center justify-between gap-1 rounded-md bg-veil px-3 py-1.5 text-left leading-tight enabled:hover:bg-veil-high disabled:opacity-45 aria-pressed:bg-veil-high aria-pressed:font-semibold aria-pressed:text-riven"
+              className={`condensed flex min-h-11 w-full items-center justify-between gap-1 rounded-md bg-veil px-3 py-1.5 text-left leading-tight enabled:hover:bg-veil-high disabled:opacity-45 aria-pressed:bg-veil-high aria-pressed:font-semibold aria-pressed:text-riven ${slug === enterPick ? 'inset-ring-2 inset-ring-riven' : ''}`}
             >
               {attributeName(slug, lang, weapon.weaponClass)}
               {selected && <Check size={16} className="shrink-0" aria-hidden />}
+              {slug === enterPick && <CornerDownLeft size={16} className="shrink-0 text-ink-soft" aria-hidden />}
             </button>
           </li>
         );
@@ -65,8 +69,7 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
             if (e.key === 'Escape') setQuery('');
             if (e.key !== 'Enter' || !query.trim()) return;
             e.preventDefault();
-            const first = matches.find((slug) => canAdd(draft, slug));
-            if (first) add(first);
+            if (enterPick) add(enterPick);
           }}
           className="h-11 w-full rounded-md border border-line bg-void pr-3 pl-10 placeholder:text-ink-soft"
         />
@@ -75,8 +78,8 @@ export function AttributeList({ weapon, draft, filterRef, onAdd, onRemove }: Pro
       {!matches.length && <p className="text-ink-soft">{t.attributes.none}</p>}
       {list(normal)}
       {spliced.length > 0 && (
-        <details key={query.trim() ? 'filtering' : 'idle'} open={query.trim() !== '' || undefined} className="mt-4">
-          <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-ink-soft hover:text-ink">{t.attributes.spliced} ({spliced.length})</summary>
+        <details key={query.trim() ? 'filtering' : 'idle'} open={query.trim() !== '' || undefined} className="group mt-4">
+          <summary className="flex min-h-11 cursor-pointer items-center gap-1.5 font-semibold text-ink-soft hover:text-ink"><ChevronRight size={18} className="shrink-0 group-open:rotate-90" aria-hidden />{t.attributes.spliced} ({spliced.length})</summary>
           {list(spliced)}
         </details>
       )}

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
 import type { RivenWeapon } from '../types/index.ts';
-import { evaluateDraft, type DraftEntry } from '../utils/draft.ts';
+import { evaluateDraft, MAX_ATTRIBUTES, type DraftEntry } from '../utils/draft.ts';
 import { AttributeList } from './AttributeList.tsx';
 import { AttributeRow } from './AttributeRow.tsx';
 import { PasteBox } from './PasteBox.tsx';
@@ -39,6 +39,7 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
   const [draft, setDraft] = useState(initialDraft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
   const result = evaluateDraft(draft, weapon);
 
   // Teclado: arma, atributo, valor, próximo atributo, sem tocar no mouse.
@@ -52,33 +53,44 @@ function Evaluator({ weapon, initialDraft }: { weapon: RivenWeapon; initialDraft
     setFocusSlug(null);
   };
 
+  /** Enter num valor: vai ao próximo vazio, depois ao filtro. Com o Riven completo, volta à decisão. */
+  const advance = (slug: string) => {
+    const empty = result.entries.find((e) => e.slug !== slug && e.value === null);
+    const pending = empty ?? (draft.length === MAX_ATTRIBUTES ? result.entries.find((e) => e.issue) : undefined);
+    if (pending) document.getElementById(`value-${pending.slug}`)?.focus();
+    else if (draft.length < MAX_ATTRIBUTES) filterRef.current?.focus();
+    else {
+      cardRef.current?.focus({ preventScroll: true });
+      cardRef.current?.scrollIntoView({ block: 'start' });
+    }
+  };
+
+  // A largura que conta é a do conteúdo, que muda com o menu recolhido.
   return (
-    <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]">
-      <div className="lg:sticky lg:top-20 lg:order-2">
-        <RivenCard weapon={weapon} result={result} onClear={() => { setDraft([]); setFocusSlug(null); filterRef.current?.focus(); }}>
-          {result.entries.map((entry) => (
-            <AttributeRow
-              key={entry.slug}
-              entry={entry}
-              weaponClass={weapon.weaponClass}
-              onChange={(raw) => setDraft((d) => d.map((e) => (e.slug === entry.slug ? { ...e, raw } : e)))}
-              onRemove={() => remove(entry.slug)}
-              onDone={() => {
-                const next = result.entries.find((e) => e.slug !== entry.slug && e.value === null);
-                if (next) document.getElementById(`value-${next.slug}`)?.focus();
-                else filterRef.current?.focus();
-              }}
-            />
-          ))}
-        </RivenCard>
+    <div className="@container">
+      <div className="grid items-start gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] @4xl:gap-8 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,27rem)]">
+        <div ref={cardRef} tabIndex={-1} className="scroll-mt-20 outline-none @2xl:sticky @2xl:top-20 @2xl:order-2">
+          <RivenCard weapon={weapon} result={result} onClear={() => { setDraft([]); setFocusSlug(null); filterRef.current?.focus(); }}>
+            {result.entries.map((entry) => (
+              <AttributeRow
+                key={entry.slug}
+                entry={entry}
+                weaponClass={weapon.weaponClass}
+                onChange={(raw) => setDraft((d) => d.map((e) => (e.slug === entry.slug ? { ...e, raw } : e)))}
+                onRemove={() => remove(entry.slug)}
+                onDone={() => advance(entry.slug)}
+              />
+            ))}
+          </RivenCard>
+        </div>
+        <AttributeList
+          weapon={weapon}
+          draft={draft}
+          filterRef={filterRef}
+          onAdd={(slug) => { setDraft((d) => [...d, { slug, raw: '' }]); setFocusSlug(slug); }}
+          onRemove={remove}
+        />
       </div>
-      <AttributeList
-        weapon={weapon}
-        draft={draft}
-        filterRef={filterRef}
-        onAdd={(slug) => { setDraft((d) => [...d, { slug, raw: '' }]); setFocusSlug(slug); }}
-        onRemove={remove}
-      />
     </div>
   );
 }
