@@ -4,6 +4,8 @@ App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range
 
 Uso: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Também dá para colar o texto do Riven em qualquer ponto da tela, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`. Leitura de print ainda não existe.
 
+Para usar: https://caiomdias.github.io/warframe-companion/
+
 ## Fluxo
 
 ![Fluxo do app: o texto colado passa pelo leitor e preenche o formulário, a busca de arma vai direto ao formulário, e a nota do roll se junta aos dados da arma para gerar a decisão](docs/fluxo.svg)
@@ -36,10 +38,14 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 - `src/features/rivens/utils/score.ts`: pesos e tiers. São heurística, ajuste à vontade.
 - `src/features/rivens/utils/triage.ts`: cortes de preço da decisão.
 
+## Publicação
+
+`.github/workflows/publicar.yml` publica no GitHub Pages a cada push na `main`. Toda segunda ele também atualiza o snapshot, roda os testes, commita e publica. Se a fonte falhar, o site fica com a versão anterior. Para atualizar na hora: aba Actions, "Publicar", "Run workflow".
+
 ## Dados
 
 - Preços: arquivo semanal da Digital Extremes (PC), atualizado às segundas.
 - Armas: warframe.market e WFCD/warframe-items.
 - Valores base: wiki, conferidos com o Public Export oficial em 2026-12-24. A DE muda esses números às vezes (o dano físico subiu em dezembro de 2026). Se `npm run validate` apontar atributo suspeito, apague `.cache/`, rode de novo e confira a tabela.
 
-Projeto de fã, sem vínculo com a Digital Extremes.
+Código sob licença [MIT](LICENSE). Projeto de fã, sem vínculo com a Digital Extremes. Warframe e seus nomes pertencem à Digital Extremes.

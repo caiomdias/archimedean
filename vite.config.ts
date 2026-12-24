@@ -2,4 +2,5 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-export default defineConfig({ plugins: [react(), tailwindcss()] });
+// Caminho relativo: o GitHub Pages serve o app em /warframe-companion/, não na raiz.
+export default defineConfig({ base: './', plugins: [react(), tailwindcss()] });
