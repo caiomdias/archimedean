@@ -9,7 +9,7 @@ export const WFCD_MISC_URL = `${WFCD}/Misc.json`;
 
 export async function get(url: string): Promise<Response> {
   // O warframe.market recusa cliente sem identificação.
-  const res = await fetch(url, { headers: { 'User-Agent': 'warframe-companion/0.1' }, signal: AbortSignal.timeout(45_000) });
+  const res = await fetch(url, { headers: { 'User-Agent': 'archimedean/0.1' }, signal: AbortSignal.timeout(45_000) });
   if (!res.ok) throw new Error(`${url} respondeu ${res.status}`);
   return res;
 }

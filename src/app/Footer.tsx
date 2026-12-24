@@ -2,7 +2,7 @@ import { useI18n } from '../i18n/index.ts';
 
 const PRICES_SOURCE_URL = 'https://www-static.warframe.com/repos/weeklyRivensPC.json';
 
-const REPO_URL = 'https://github.com/caiomdias/warframe-companion';
+const REPO_URL = 'https://github.com/caiomdias/archimedean';
 
 const LINK = 'underline underline-offset-4 hover:text-ink';
 

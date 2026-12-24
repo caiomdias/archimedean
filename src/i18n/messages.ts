@@ -6,6 +6,7 @@ export type Lang = 'pt' | 'en';
 const pt = {
   locale: 'pt-BR',
   nav: { main: 'Módulos', rivens: 'Rivens', collapse: 'Recolher menu', expand: 'Expandir menu' },
+  tagline: 'Ferramentas de fã para Warframe',
   topbar: { language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
   empty: {
     title: 'Qual é o seu Riven?', body: 'Digite o nome da arma ou cole o texto do Riven.',
@@ -65,6 +66,7 @@ export type Messages = typeof pt;
 const en: Messages = {
   locale: 'en-US',
   nav: { main: 'Modules', rivens: 'Rivens', collapse: 'Collapse menu', expand: 'Expand menu' },
+  tagline: 'Fan-made tools for Warframe',
   topbar: { language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
   empty: {
     title: 'What is your Riven?', body: 'Type the weapon name or paste the Riven text.',

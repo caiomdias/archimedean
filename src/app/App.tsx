@@ -28,8 +28,15 @@ export function App() {
         <Sidebar active={module} onSelect={setModule} collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
         <div className={`flex min-h-dvh min-w-0 flex-1 flex-col md:pb-0 ${HAS_BOTTOM_BAR ? 'pb-20' : ''}`}>
           <header className="sticky top-0 z-10 flex items-center gap-2 bg-void px-4 py-3 md:px-8">
-            {/* Na tela inicial, o campo fica no centro. */}
-            {session && <RivenInput session={session} onOpen={(s) => { setModule('rivens'); setSession(s); }} />}
+            {/* Na tela inicial, o campo fica no centro e o nome ocupa o lugar dele. */}
+            {session ? (
+              <RivenInput session={session} onOpen={(s) => { setModule('rivens'); setSession(s); }} />
+            ) : (
+              <p className="leading-tight">
+                <span className="block text-lg font-bold text-riven">Archimedean</span>
+                <span className="block text-sm text-ink-soft">{t.tagline}</span>
+              </p>
+            )}
             <button type="button" className={`${ICON_BUTTON} ml-auto`} aria-label={t.topbar.language} title={t.topbar.language} onClick={() => setLang(lang === 'pt' ? 'en' : 'pt')}>
               <Languages size={18} aria-hidden />
               {lang.toUpperCase()}

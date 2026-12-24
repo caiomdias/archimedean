@@ -1,10 +1,10 @@
-# Warframe Companion
+# Archimedean
 
-App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
+Ferramentas de fã para Warframe. O nome vem dos Archimedeans, os cientistas dos Orokin. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
 Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Leitura de print ainda não existe.
 
-Para usar: https://caiomdias.github.io/warframe-companion/
+Para usar: https://caiomdias.github.io/archimedean/
 
 ## Fluxo
 
@@ -28,7 +28,7 @@ Acha que um peso está errado? Os números ficam em [`score.ts`](src/features/ri
 
 ## Contribuir
 
-1. Para dúvida ou ideia, abra uma [issue](https://github.com/caiomdias/warframe-companion/issues).
+1. Para dúvida ou ideia, abra uma [issue](https://github.com/caiomdias/archimedean/issues).
 2. Para mudar o código, faça um fork, rode `npm test` e `npm run build`, e abra um pull request.
 3. Ao mudar um peso, conte qual arma ou Riven motivou a mudança.
 

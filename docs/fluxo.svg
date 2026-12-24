@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="570" viewBox="0 0 680 570" role="img">
-  <title>Fluxo do Warframe Companion</title>
+  <title>Fluxo do Archimedean</title>
   <desc>O texto colado passa pelo leitor e preenche o formulário; a busca de arma vai direto ao formulário. Dele saem o cálculo do roll e a consulta dos dados da arma, que se juntam na decisão. A leitura de print, tracejada, ainda não existe.</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; text-anchor: middle; }
