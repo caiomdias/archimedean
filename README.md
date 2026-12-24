@@ -13,6 +13,27 @@ Para usar: https://caiomdias.github.io/warframe-companion/
 - Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
 - A decisão aparece só com a arma e se ajusta quando a nota sai.
 
+## Como o roll vira nota
+
+![Exemplo com uma Kuva Bramma: o valor é comparado com a faixa possível, cada atributo soma ou desconta pontos conforme o peso, e o total de 74 dá letra A](docs/nota.svg)
+
+- **A porcentagem é regra do jogo.** Faixa = `base × 1,2 × multiplicador × (0,9 a 1,1)`, no rank 8. O multiplicador depende de quantos positivos e negativos o Riven tem. Entre 97% e 100% dos valores de anúncios reais, conforme a classe, caem na faixa calculada (dezembro de 2026).
+- **A nota é opinião deste projeto.** 100 é um Riven perfeito: três positivos de peso máximo, no melhor valor, com um negativo que não atrapalha.
+- **Peso maior:** Tiro Múltiplo, Alcance em corpo a corpo, e crítico quando a arma tem crítico base alto. **Peso menor:** zoom, recuo e afins.
+- **Negativo:** o inofensivo não desconta; os outros descontam pouco ou muito, conforme o que se perde.
+
+**Limites.** Fora crítico e status, o peso é igual para todas as armas da classe. A nota separa bem roll bom de ruim, mas 75 não garante preço maior que 68. O preço mostrado é da arma, não do seu Riven.
+
+Acha que um peso está errado? Os números ficam em [`score.ts`](src/features/rivens/utils/score.ts). Veja como contribuir abaixo.
+
+## Contribuir
+
+1. Para dúvida ou ideia, abra uma [issue](https://github.com/caiomdias/warframe-companion/issues).
+2. Para mudar o código, faça um fork, rode `npm test` e `npm run build`, e abra um pull request.
+3. Ao mudar um peso, conte qual arma ou Riven motivou a mudança.
+
+Só o mantenedor faz merge na `main`.
+
 ## Comandos
 
 ```bash
@@ -40,7 +61,7 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 
 ## Publicação
 
-`.github/workflows/publicar.yml` publica no GitHub Pages a cada push na `main`. Toda segunda ele também atualiza o snapshot, roda os testes, commita e publica. Se a fonte falhar, o site fica com a versão anterior. Para atualizar na hora: aba Actions, "Publicar", "Run workflow".
+`.github/workflows/publicar.yml` publica no GitHub Pages a cada push na `main`. Toda segunda ele também atualiza o snapshot, roda os testes, grava os preços na branch `precos` e publica. A `main` é protegida, por isso o robô não escreve nela; a publicação usa o snapshot mais novo entre as duas. Se a fonte falhar, o site fica com a versão anterior. Para atualizar na hora: aba Actions, "Publicar", "Run workflow".
 
 ## Dados
 

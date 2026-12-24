@@ -40,6 +40,7 @@ const pt = {
     meaning: 'São a mediana das trocas de cada arma, uma referência, não uma oferta. A nota do roll é cálculo deste app.',
     weapons: 'Dados das armas:', and: 'e',
     fan: 'Projeto de fã, sem vínculo com a Digital Extremes.',
+    how: 'Como a nota é calculada', contribute: 'Código e contribuições no GitHub',
   },
   attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
   card: {
@@ -98,6 +99,7 @@ const en: Messages = {
     meaning: 'They are the median of trades for each weapon, a reference, not an offer. The roll score is this app\'s own calculation.',
     weapons: 'Weapon data:', and: 'and',
     fan: 'Fan project, not affiliated with Digital Extremes.',
+    how: 'How the score works (in Portuguese)', contribute: 'Code and contributions on GitHub',
   },
   attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
   card: {

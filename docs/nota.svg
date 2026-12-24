@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" role="img">
+  <title>Como o roll vira nota</title>
+  <desc>Exemplo com uma Kuva Bramma. Chance Crítica de 158,2 cai em 19% da faixa possível, de 151,9 a 185,6. Os pontos somam 28,4 de Chance Crítica, 32,1 de Dano Crítico e 23,3 de Viral, menos 9,7 da Recarga negativa. O total, 74, fica na letra A.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; fill: #2c2c2c; }
+    .h { font-size: 15px; font-weight: 600; } .s { font-size: 12px; fill: #555; } .n { font-weight: 600; } .m { text-anchor: middle; } .f { text-anchor: end; }
+    .fundo { fill: #fff; } .trilho { fill: #e6e3f0; } .roxo { fill: #6540b8; } .ruim { fill: #b3261e; } .marca { fill: #2c2c2c; }
+    .c { fill: #b97a52; } .b { fill: #a3adbd; } .a { fill: #e8b93f; } .sx { fill: #b794ff; } .letra { font-size: 16px; font-weight: 700; fill: #16111f; text-anchor: middle; }
+    @media (prefers-color-scheme: dark) {
+      .fundo { fill: #1b1726; } text { fill: #efefef; } .s { fill: #c4c0d0; } .trilho { fill: #342c4c; } .roxo { fill: #bda3f7; } .ruim { fill: #ff8277; } .marca { fill: #efefef; } .letra { fill: #16111f; }
+    }
+  </style>
+  <rect class="fundo" width="680" height="500" rx="12"/>
+
+  <text class="h" x="40" y="44">1. Onde o valor caiu na faixa do jogo</text>
+  <text x="40" y="82">Chance Crítica</text>
+  <rect class="trilho" x="200" y="73" width="360" height="10" rx="5"/><rect class="roxo" x="200" y="73" width="68" height="10" rx="5"/>
+  <text class="n m" x="268" y="66">158,2</text>
+  <text class="s" x="200" y="102">pior: 151,9</text><text class="s f" x="560" y="102">melhor: 185,6</text>
+  <text class="n f" x="640" y="83">19%</text>
+
+  <text class="h" x="40" y="150">2. Cada atributo vale pontos conforme o peso</text>
+  <text x="40" y="184">Dano Crítico</text><text class="s" x="200" y="184">peso 1</text><rect class="roxo" x="270" y="174" width="257" height="12" rx="3"/><text class="n f" x="640" y="185">+32,1</text>
+  <text x="40" y="212">Chance Crítica</text><text class="s" x="200" y="212">peso 1</text><rect class="roxo" x="270" y="202" width="227" height="12" rx="3"/><text class="n f" x="640" y="213">+28,4</text>
+  <text x="40" y="240">Viral</text><text class="s" x="200" y="240">peso 0,8</text><rect class="roxo" x="270" y="230" width="186" height="12" rx="3"/><text class="n f" x="640" y="241">+23,3</text>
+  <text x="40" y="268">Recarga (negativo)</text><text class="s" x="200" y="268">desconto</text><rect class="ruim" x="270" y="258" width="78" height="12" rx="3"/><text class="n f" x="640" y="269">−9,7</text>
+
+  <text class="h" x="40" y="322">3. A soma vira letra</text>
+  <text class="n m" x="484" y="350">74</text><path class="marca" d="M478 356h12l-6 8z"/>
+  <rect class="c" x="40" y="368" width="238" height="34" rx="4"/><text class="letra" x="159" y="391">C</text>
+  <rect class="b" x="282" y="368" width="116" height="34" rx="4"/><text class="letra" x="340" y="391">B</text>
+  <rect class="a" x="402" y="368" width="116" height="34" rx="4"/><text class="letra" x="460" y="391">A</text>
+  <rect class="sx" x="522" y="368" width="118" height="34" rx="4"/><text class="letra" x="581" y="391">S</text>
+  <text class="s" x="40" y="420">0</text><text class="s m" x="280" y="420">40</text><text class="s m" x="400" y="420">60</text><text class="s m" x="520" y="420">80</text><text class="s f" x="640" y="420">100</text>
+
+  <text class="s" x="40" y="464">Passo 1: regra do jogo. Passos 2 e 3: critério deste projeto, não da Digital Extremes.</text>
+</svg>
