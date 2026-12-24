@@ -1,7 +1,9 @@
-import { useEffect, useEffectEvent, useState } from 'react';
+import { ImageUp } from 'lucide-react';
+import { useEffect, useEffectEvent, useRef, useState, type MouseEvent } from 'react';
 import { Combobox } from '../../../components/ui/Combobox.tsx';
 import { useI18n } from '../../../i18n/index.ts';
 import { WEAPONS } from '../data/weapons.ts';
+import { readImage } from '../ocr/readImage.ts';
 import { interpret, type Interpretation } from '../utils/interpret.ts';
 import type { RivenSession } from './RivensPage.tsx';
 
@@ -12,25 +14,63 @@ interface Props {
   large?: boolean;
 }
 
-/** Campo único: nome da arma ou texto do Riven. Colar em qualquer ponto da tela também funciona. */
+/** Sair do campo fecha o aviso e move o botão no meio do toque, que se perderia. */
+const keepFocus = (e: MouseEvent) => e.preventDefault();
+
+/** O print aberto por último. O navegador só solta a imagem quando o endereço é revogado. */
+let printUrl: string | undefined;
+
+/** Campo único: nome da arma, texto ou print do Riven. Colar em qualquer ponto da tela também funciona. */
 export function RivenInput({ session, onOpen, large }: Props) {
   const { t } = useI18n();
   const [text, setText] = useState(session?.text ?? '');
   const [notice, setNotice] = useState<string | null>(null);
   const weapon = session?.weapon ?? null;
 
-  const open = (found: Interpretation, source: string) => {
+  const [step, setStep] = useState<'loading' | 'reading' | null>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+  /** Muda a cada leitura ou Riven aberto: resultado de print antigo é descartado. */
+  const turn = useRef(0);
+  useEffect(() => () => { turn.current++; }, []);
+
+  const open = (found: Interpretation, source: string, print?: string) => {
+    turn.current++;
+    setStep(null);
     // O texto lido fica no campo: sem isso, colar o mesmo Riven parece não fazer nada.
     const kept = found.reading ? source : '';
     setText(kept);
-    onOpen({ id: Date.now(), weapon: found.weapon, draft: found.reading?.draft ?? [], reading: found.reading, text: kept });
+    onOpen({ id: Date.now(), weapon: found.weapon, draft: found.reading?.draft ?? [], reading: found.reading, text: kept, print });
+  };
+
+  const openImage = async (file: Blob) => {
+    const mine = ++turn.current;
+    setNotice(null);
+    setStep('loading');
+    try {
+      const read = await readImage(file, (next) => { if (turn.current === mine) setStep(next); });
+      if (turn.current !== mine) return;
+      const found = interpret(read, WEAPONS, weapon)[0];
+      if (found?.reading?.draft.length) {
+        if (printUrl) URL.revokeObjectURL(printUrl);
+        printUrl = URL.createObjectURL(file);
+        open(found, read.replace(/\s+/g, ' '), printUrl);
+        return;
+      }
+      setNotice(t.input.imageEmpty);
+    } catch (e) {
+      console.error('Leitura do print', e);
+      if (turn.current !== mine) return;
+      setNotice(t.input.imageFailed);
+    }
+    setStep(null);
   };
 
   const onPaste = useEffectEvent((e: ClipboardEvent) => {
     const pasted = e.clipboardData?.getData('text/plain') ?? '';
-    if (!pasted && e.clipboardData?.files.length) {
+    const image = [...(e.clipboardData?.files ?? [])].find((f) => f.type.startsWith('image/'));
+    if (!pasted && image) {
       e.preventDefault();
-      setNotice(t.input.image);
+      void openImage(image);
       return;
     }
     // Número ou nome sozinho é colagem comum num campo.
@@ -55,18 +95,52 @@ export function RivenInput({ session, onOpen, large }: Props) {
     found,
   }));
 
+  const pickImage = () => fileRef.current?.click();
+
   return (
-    <Combobox
-      label={t.input.label}
-      emptyText={t.input.empty}
-      notice={notice}
-      onDismiss={() => setNotice(null)}
-      value={text}
-      onChange={(value) => { setText(value); setNotice(null); }}
-      items={items}
-      onSelect={(item) => open(item.found, text)}
-      large={large}
-      autoFocus={large}
-    />
+    <div className="w-full max-w-xl min-w-0">
+      <input
+        ref={fileRef}
+        type="file"
+        accept="image/*"
+        className="hidden"
+        onChange={(e) => {
+          const file = e.target.files?.[0];
+          // Limpa para a mesma imagem poder ser escolhida de novo.
+          e.target.value = '';
+          if (file) void openImage(file);
+        }}
+      />
+      <Combobox
+        label={t.input.label}
+        emptyText={t.input.empty}
+        notice={notice}
+        onDismiss={() => setNotice(null)}
+        value={text}
+        onChange={(value) => {
+          // Quem volta a digitar desistiu do print.
+          turn.current++;
+          setStep(null);
+          setText(value);
+          setNotice(null);
+        }}
+        items={items}
+        onSelect={(item) => open(item.found, text)}
+        progress={step && t.input.steps[step]}
+        action={!large && (
+          <button type="button" onMouseDown={keepFocus} onClick={pickImage} disabled={step !== null} aria-label={t.input.pick} title={t.input.pick} className="flex size-11 items-center justify-center rounded-md text-ink-soft hover:text-ink disabled:opacity-45">
+            <ImageUp size={18} aria-hidden />
+          </button>
+        )}
+        large={large}
+        autoFocus={large}
+      />
+      {large && (
+        <button type="button" onMouseDown={keepFocus} onClick={pickImage} disabled={step !== null} className="mt-3 flex min-h-11 items-center gap-2 rounded-md border border-line px-4 font-medium hover:bg-veil disabled:opacity-45">
+          <ImageUp size={18} aria-hidden />
+          {t.input.pick}
+        </button>
+      )}
+    </div>
   );
 }

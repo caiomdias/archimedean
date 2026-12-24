@@ -29,7 +29,10 @@
   },
   "dependencies": {
     "@fontsource-variable/saira": "^5.3.1",
+    "@paddleocr/paddleocr-js": "^0.4.2",
+    "@techstark/opencv-js": "^4.10.0-release.1",
     "lucide-react": "^1.96.0",
+    "onnxruntime-web": "^1.31.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }

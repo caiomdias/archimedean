@@ -9,19 +9,23 @@ const pt = {
   tagline: 'Ferramentas de fã para Warframe',
   topbar: { language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
   empty: {
-    title: 'Qual é o seu Riven?', body: 'Digite o nome da arma ou cole o texto do Riven.',
+    title: 'Qual é o seu Riven?', body: 'Digite o nome da arma, ou cole o texto ou o print do Riven.',
     example: 'Exemplos: Akarius, ou Akarius 144.7Multi 104.5Viral -94.3StatusD',
   },
   input: {
     label: 'Arma ou texto do Riven', stats: (n: number) => `Ler ${n} ${n === 1 ? 'atributo' : 'atributos'}`,
     empty: 'Não achei essa arma. Confira o nome, ou comece o texto do Riven por ele.',
-    image: 'Isso é uma imagem, e o app ainda não lê prints. Digite a arma ou cole o texto do Riven.',
+    pick: 'Escolher um print',
+    steps: { loading: 'Baixando o leitor de prints, cerca de 14 MB. Só na primeira vez.', reading: 'Lendo o print.' },
+    imageEmpty: 'Não achei um Riven nesse print. Recorte só o card, com os valores visíveis, e tente de novo.',
+    imageFailed: 'Não consegui ler o print. Confira a conexão e tente de novo, ou digite os valores.',
   },
   reading: {
     done: (weapon: string, n: number) => `Li ${weapon} com ${n} ${n === 1 ? 'atributo' : 'atributos'}.`,
     assumed: (weapon: string) => `O texto não traz uma arma conhecida, então usei ${weapon}. Confira.`,
     guess: (label: string, name: string) => `Entendi "${label}" como ${name}. Confira.`,
     unread: (parts: string) => `Não entendi: ${parts}.`,
+    checkPrint: 'Confira os valores com o print.', showPrint: 'Ver o print', printAlt: 'Print do Riven',
   },
   verdict: { keep: 'Guardar ou vender', 'god-roll-only': 'Depende do roll', 'check-market': 'Confira o mercado', reroll: 'Vale rerolar', transmute: 'Pode transmutar' } satisfies Record<Verdict, string>,
   reason: {
@@ -76,19 +80,23 @@ const en: Messages = {
   tagline: 'Fan-made tools for Warframe',
   topbar: { language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
   empty: {
-    title: 'What is your Riven?', body: 'Type the weapon name or paste the Riven text.',
+    title: 'What is your Riven?', body: 'Type the weapon name, or paste the Riven text or screenshot.',
     example: 'Examples: Akarius, or Akarius 144.7Multi 104.5Viral -94.3StatusD',
   },
   input: {
     label: 'Weapon or Riven text', stats: (n) => `Read ${n} ${n === 1 ? 'stat' : 'stats'}`,
     empty: 'Weapon not found. Check the name, or start the Riven text with it.',
-    image: 'That is an image, and the app cannot read screenshots yet. Type the weapon or paste the Riven text.',
+    pick: 'Choose a screenshot',
+    steps: { loading: 'Downloading the screenshot reader, about 14 MB. Only the first time.', reading: 'Reading the screenshot.' },
+    imageEmpty: 'No Riven found in that screenshot. Crop just the card, with the values visible, and try again.',
+    imageFailed: 'Could not read the screenshot. Check the connection and try again, or type the values.',
   },
   reading: {
     done: (weapon, n) => `Read ${weapon} with ${n} ${n === 1 ? 'stat' : 'stats'}.`,
     assumed: (weapon) => `The text has no known weapon, so I used ${weapon}. Please check.`,
     guess: (label, name) => `Read "${label}" as ${name}. Please check.`,
     unread: (parts) => `Could not read: ${parts}.`,
+    checkPrint: 'Check the values against the screenshot.', showPrint: 'Show the screenshot', printAlt: 'Riven screenshot',
   },
   verdict: { keep: 'Keep or sell', 'god-roll-only': 'Depends on the roll', 'check-market': 'Check the market', reroll: 'Worth rerolling', transmute: 'Safe to transmute' },
   reason: {

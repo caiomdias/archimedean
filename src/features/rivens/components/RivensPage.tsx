@@ -18,6 +18,8 @@ export interface RivenSession {
   reading: ParsedRiven | null;
   /** Texto que fica no campo. */
   text: string;
+  /** Endereço do print de onde o Riven foi lido. */
+  print?: string;
 }
 
 interface Props {
@@ -30,7 +32,7 @@ export function RivensPage({ session, onOpen }: Props) {
   if (session) {
     return (
       <>
-        {session.reading && <ReadingNotes reading={session.reading} />}
+        {session.reading && <ReadingNotes reading={session.reading} print={session.print} />}
         <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} />
       </>
     );
@@ -45,7 +47,7 @@ export function RivensPage({ session, onOpen }: Props) {
   );
 }
 
-function ReadingNotes({ reading }: { reading: ParsedRiven }) {
+function ReadingNotes({ reading, print }: { reading: ParsedRiven; print?: string }) {
   const { t, lang } = useI18n();
   const { name, weaponClass } = reading.weapon!;
   const doubts = [
@@ -54,10 +56,18 @@ function ReadingNotes({ reading }: { reading: ParsedRiven }) {
     reading.unread.length > 0 && t.reading.unread(reading.unread.join(', ')),
   ].filter(Boolean);
   return (
-    <p role="status" className="mb-4 text-ink-soft">
-      {t.reading.done(name, reading.draft.length)}
-      {doubts.length > 0 && <span className="text-hold"> {doubts.join(' ')}</span>}
-    </p>
+    <div className="mb-4 text-ink-soft">
+      <p role="status">
+        {t.reading.done(name, reading.draft.length)}{print && ` ${t.reading.checkPrint}`}
+        {doubts.length > 0 && <span className="text-hold"> {doubts.join(' ')}</span>}
+      </p>
+      {print && (
+        <details>
+          <summary className="flex min-h-11 w-fit cursor-pointer items-center underline underline-offset-4 hover:text-ink">{t.reading.showPrint}</summary>
+          <img src={print} alt={t.reading.printAlt} className="max-h-96 max-w-full rounded-md border border-line" />
+        </details>
+      )}
+    </div>
   );
 }
 

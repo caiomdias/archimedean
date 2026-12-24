@@ -2,7 +2,7 @@
 
 Ferramentas de fã para Warframe. O nome vem dos Archimedeans, os cientistas dos Orokin. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
-Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Leitura de print ainda não existe.
+Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
 
 Para usar: https://caiomdias.github.io/archimedean/
 
@@ -11,6 +11,8 @@ Para usar: https://caiomdias.github.io/archimedean/
 ![Fluxo do app: o texto colado passa pelo leitor e preenche o formulário, a busca de arma vai direto ao formulário, e a nota do roll se junta aos dados da arma para gerar a decisão](docs/fluxo.svg)
 
 - Tudo roda no navegador, sem servidor. Os preços vêm do snapshot salvo no app.
+- O print é lido no próprio aparelho pelo [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0). A imagem não é enviada. O leitor tem cerca de 14 MB e só é baixado no primeiro print.
+- Leitura melhor: um card por print, em inglês e recortado. Prints muito grandes podem perder o sinal ou parte do número.
 - A decisão aparece só com a arma e se ajusta quando a nota sai.
 
 ## Como o roll vira nota
@@ -53,7 +55,8 @@ Requer Node 24 ou mais novo (os scripts rodam TypeScript direto).
 
 - `src/app/modules.ts`: módulos do menu. Para criar um, veja o comentário no arquivo.
 - `src/i18n/messages.ts`: textos em PT-BR e EN.
-- `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido. O OCR futuro só precisa entregar uma string para ele.
+- `src/features/rivens/utils/parseText.ts`: lê Riven de texto corrido.
+- `src/features/rivens/ocr/`: leitura de print. `cleanOcr.ts` limpa as linhas lidas e entrega o texto ao `parseText.ts`.
 - `src/features/rivens/utils/draft.ts`: como o texto digitado vira um Riven (sinal escolhido ou deduzido, rank, atributo faltando).
 - `src/features/rivens/data/attributes.ts`: valores base por classe.
 - `src/features/rivens/utils/roll.ts`: fórmula, ranges e qualidade.
