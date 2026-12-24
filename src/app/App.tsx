@@ -7,7 +7,7 @@ import { searchByName } from '../features/rivens/utils/search.ts';
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
 import type { AppModule } from './modules.ts';
-import { Sidebar } from './Sidebar.tsx';
+import { HAS_BOTTOM_BAR, Sidebar } from './Sidebar.tsx';
 import { useStoredState } from './useStoredState.ts';
 
 const ICON_BUTTON = 'flex h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 rounded-md px-2 text-ink-soft hover:text-ink';
@@ -27,7 +27,7 @@ export function App() {
     <LangContext value={lang}>
       <div className="min-h-dvh md:flex">
         <Sidebar active={module} onSelect={setModule} collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
-        <div className="min-w-0 flex-1 pb-20 md:pb-0">
+        <div className={`min-w-0 flex-1 md:pb-0 ${HAS_BOTTOM_BAR ? 'pb-20' : ''}`}>
           <header className="sticky top-0 z-10 flex items-center gap-2 bg-void px-4 py-3 md:px-8">
             <Combobox
               label={t.topbar.search}

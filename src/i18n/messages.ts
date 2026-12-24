@@ -5,7 +5,7 @@ export type Lang = 'pt' | 'en';
 
 const pt = {
   locale: 'pt-BR',
-  nav: { main: 'Módulos', rivens: 'Rivens', farm: 'Farm e craft', syndicates: 'Sindicatos', liches: 'Liches e Coda', market: 'Mercado', soon: 'Em breve', collapse: 'Recolher menu', expand: 'Expandir menu' },
+  nav: { main: 'Módulos', rivens: 'Rivens', collapse: 'Recolher menu', expand: 'Expandir menu' },
   topbar: { search: 'Buscar arma', noWeapon: 'Nenhuma arma com esse nome', language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
   empty: { title: 'Qual é a arma do Riven?', body: 'Digite o nome na busca ou cole o texto do Riven. A decisão aparece na hora.' },
   paste: {
@@ -53,7 +53,7 @@ export type Messages = typeof pt;
 
 const en: Messages = {
   locale: 'en-US',
-  nav: { main: 'Modules', rivens: 'Rivens', farm: 'Farm & craft', syndicates: 'Syndicates', liches: 'Liches & Coda', market: 'Market', soon: 'Soon', collapse: 'Collapse menu', expand: 'Expand menu' },
+  nav: { main: 'Modules', rivens: 'Rivens', collapse: 'Collapse menu', expand: 'Expand menu' },
   topbar: { search: 'Search weapon', noWeapon: 'No weapon with that name', language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
   empty: { title: 'Which weapon is the Riven for?', body: 'Type its name in the search or paste the Riven text. The verdict shows right away.' },
   paste: {
