@@ -77,6 +77,33 @@ describe('evaluateDraft', () => {
   });
 });
 
+describe('quarto atributo digitado sem sinal', () => {
+  const nukor: RivenWeapon = { ...rifle, slug: 'nukor', weaponClass: 'pistol' };
+  const three: [string, string][] = [['multishot', '122'], ['base_damage_/_melee_damage', '240'], ['status_chance', '92']];
+
+  it('acha o negativo pelo valor, em qualquer posição', () => {
+    for (let i = 0; i < 4; i++) {
+      const rows = [...three];
+      rows.splice(i, 0, ['magazine_capacity', '45']);
+      const result = evaluateDraft(draft(...rows), nukor);
+      expect(result.score).not.toBeNull();
+      expect(result.entries.filter((e) => !e.positive).map((e) => e.slug)).toEqual(['magazine_capacity']);
+    }
+  });
+
+  it('aponta o atributo que não cabe e o que ele poderia ser', () => {
+    const { score, tooManyPositives } = evaluateDraft(draft(...three, ['toxin_damage', '51']), nukor);
+    expect(score).toBeNull();
+    expect(tooManyPositives?.suspect).toMatchObject({ slug: 'toxin_damage', raw: '51' });
+    expect(tooManyPositives?.suspect?.couldBe).not.toContain('toxin_damage');
+  });
+
+  it('sem os quatro valores, só avisa do limite de positivos', () => {
+    expect(evaluateDraft(draft(...three, ['toxin_damage', '']), nukor).tooManyPositives).toEqual({ suspect: null });
+    expect(evaluateDraft(draft(...three), nukor).tooManyPositives).toBeNull();
+  });
+});
+
 describe('canAdd', () => {
   it('limita a 4, sem repetir e com um splice', () => {
     expect(canAdd(draft(['zoom', '']), 'zoom')).toBe(false);

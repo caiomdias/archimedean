@@ -46,6 +46,9 @@ const pt = {
   attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
   card: {
     pick: 'Escolha os atributos do Riven na lista.', one: 'Um Riven tem pelo menos 2 atributos positivos.', twoNegatives: 'Um Riven tem no máximo 1 atributo negativo. Confira os sinais.',
+    fourPositives: 'Um Riven tem no máximo 3 positivos. Confira qual dos 4 é o negativo.',
+    suspect: (name: string, raw: string, couldBe: string[]) =>
+      `${name} ${raw} não cabe neste Riven; os outros três cabem. O quarto atributo é o negativo: confira o nome e o valor na carta.${couldBe.length ? ` Pelo valor, pode ser ${couldBe.join(' ou ')}.` : ''}`,
     missing: (positives: number, negatives: number) => {
       const parts = [positives && `${positives} ${positives === 1 ? 'positivo' : 'positivos'}`, negatives && `${negatives} negativo`].filter(Boolean);
       return `${positives + negatives === 1 ? 'Falta' : 'Faltam'} ${parts.join(' e ')}.`;
@@ -106,6 +109,9 @@ const en: Messages = {
   attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
   card: {
     pick: 'Pick the Riven stats from the list.', one: 'A Riven has at least 2 positive stats.', twoNegatives: 'A Riven has at most 1 negative stat. Check the signs.',
+    fourPositives: 'A Riven has at most 3 positive stats. Check which of the 4 is the negative.',
+    suspect: (name, raw, couldBe) =>
+      `${name} ${raw} does not fit this Riven; the other three do. The fourth stat is the negative: check its name and value on the card.${couldBe.length ? ` From the value, it could be ${couldBe.join(' or ')}.` : ''}`,
     missing: (positives, negatives) => `Missing: ${[positives && `${positives} positive`, negatives && `${negatives} negative`].filter(Boolean).join(' and ')}.`,
     missingScore: (worst, best) => `Depending on what it is, the score goes from ${worst} to ${best}.`,
     reads: (c) => `Reading as ${c}`, rank0: 'Rank 0 values', value: 'Value of', remove: 'Remove', clear: 'Clear stats', negative: 'Negative', to: 'to',

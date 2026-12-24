@@ -1,6 +1,7 @@
 import { Check, Dices, Flame, Hourglass, Store } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
+import { attributeName } from '../data/attributeNames.ts';
 import { PRICES_AT } from '../data/weapons.ts';
 import type { PriceStats, RivenWeapon } from '../types/index.ts';
 import type { EvaluatedDraft } from '../utils/draft.ts';
@@ -43,7 +44,9 @@ function ScoreBar({ score }: { score: number }) {
 
 /** O Riven montado como carta de mod, com a decisão no topo. */
 export function RivenCard({ weapon, result, onClear, children }: Props) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
+  const name = (slug: string) => attributeName(slug, lang, weapon.weaponClass);
+  const suspect = result.tooManyPositives?.suspect;
   const { verdict, reasons } = triage(weapon, result.score?.tier);
   const { className, icon: Icon } = LOOK[verdict];
   const { entries, config, score, rank, missing } = result;
@@ -52,6 +55,8 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
 
   const guidance = !entries.length ? t.card.pick
     : result.tooManyNegatives ? t.card.twoNegatives
+    : suspect ? t.card.suspect(name(suspect.slug), suspect.raw, suspect.couldBe.map(name))
+    : result.tooManyPositives ? t.card.fourPositives
     : !config ? t.card.one
     : entries.some((e) => e.issue) ? t.card.fix
     : t.card.pending;
@@ -94,7 +99,7 @@ export function RivenCard({ weapon, result, onClear, children }: Props) {
                 {missing.scores && <p className="text-ink-soft">{t.card.missingScore(grade(missing.scores.worst), grade(missing.scores.best))}</p>}
               </div>
             ) : (
-              <p className="text-ink-soft">{guidance}</p>
+              <p role="status" className={result.tooManyPositives || result.tooManyNegatives ? 'text-hold' : 'text-ink-soft'}>{guidance}</p>
             )}
           </div>
 

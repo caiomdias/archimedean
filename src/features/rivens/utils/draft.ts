@@ -1,5 +1,5 @@
 import { ATTRIBUTES } from '../data/attributes.ts';
-import type { RivenAttribute, RivenWeapon } from '../types/index.ts';
+import type { RivenAttribute, RivenWeapon, WeaponClass } from '../types/index.ts';
 import { attributeRange, checkAttribute, MAX_RANK, MULTIPLIERS, rollConfig, type AttributeRange, type RollConfig } from './roll.ts';
 import { scoreRoll, type RollScore } from './score.ts';
 import { attributesFor } from './search.ts';
@@ -39,6 +39,15 @@ export interface EvaluatedDraft {
   /** Só existe com tudo preenchido e dentro do range: erro de digitação não gera nota. */
   score: RollScore | null;
   tooManyNegatives: boolean;
+  /** Quatro positivos não existem. `suspect` é o que não cabe junto dos outros três. */
+  tooManyPositives: { suspect: Suspect | null } | null;
+}
+
+export interface Suspect {
+  slug: string;
+  raw: string;
+  /** Atributos cujo lado negativo aceita esse valor. */
+  couldBe: string[];
 }
 
 /** Aceita "169,9", "+169.9%", "x1.5" e o sinal de menos tipográfico. */
@@ -55,7 +64,19 @@ function readSign(slug: string, value: number): boolean {
   return slug === 'recoil' ? value <= 0 : value >= 0;
 }
 
-function readEntries(draft: DraftEntry[]) {
+const RANKS = [MAX_RANK, 0];
+const FULL: RollConfig = '3+1-';
+
+function fits(entries: { slug: string; value: number | null; positive: boolean }[], weaponClass: WeaponClass, config: RollConfig, rank: number) {
+  return entries.every((e) => e.value === null || checkAttribute({ slug: e.slug, value: e.value, positive: e.positive }, weaponClass, config, rank).inRange);
+}
+
+function canBeUnsignedNegative(slug: string): boolean {
+  const attr = ATTRIBUTES[slug]!;
+  return attr.sign === 'both' && attr.unit !== 'faction' && slug !== 'recoil';
+}
+
+function readEntries(draft: DraftEntry[], weaponClass: WeaponClass) {
   const entries = draft.map(({ slug, raw }) => {
     const value = parseValue(raw);
     const attr = ATTRIBUTES[slug]!;
@@ -69,13 +90,13 @@ function readEntries(draft: DraftEntry[]) {
   });
 
   // Riven tem no máximo 3 positivos: o quarto, digitado sem sinal, é o negativo.
+  // Vale o que faz os quatro valores caberem; sem isso, o último, que é onde a carta mostra o negativo.
   if (entries.length === MAX_ATTRIBUTES && entries.every((e) => e.positive)) {
-    const last = entries[MAX_ATTRIBUTES - 1]!;
-    const attr = ATTRIBUTES[last.slug]!;
-    if (attr.sign === 'both' && attr.unit !== 'faction' && last.slug !== 'recoil') {
-      last.positive = false;
-      if (last.value !== null) last.value = -last.value;
-    }
+    const flip = (index: number) => entries.map((e, i) => (i === index ? { ...e, positive: false, value: e.value === null ? null : -e.value } : e));
+    const options = [3, 2, 1, 0].filter((i) => canBeUnsignedNegative(entries[i]!.slug));
+    const match = options.find((i) => entries[i]!.value !== null && RANKS.some((r) => fits(flip(i), weaponClass, FULL, r)));
+    const chosen = match ?? options.find((i) => i === MAX_ATTRIBUTES - 1);
+    if (chosen !== undefined) return flip(chosen);
   }
   return entries;
 }
@@ -103,22 +124,34 @@ function possibleScores(known: RivenAttribute[], positive: boolean, config: Roll
   return scores.length ? { worst: scores[0]!, best: scores.at(-1)! } : null;
 }
 
+/** Com três valores certos e um que não cabe, o erro está nesse: aponta o que ele poderia ser. */
+function findSuspect(entries: ReturnType<typeof readEntries>, weapon: RivenWeapon): Suspect | null {
+  if (entries.some((e) => e.value === null || e.issue)) return null;
+  for (const rank of RANKS) {
+    const suspects = entries.filter((e) => fits(entries.filter((o) => o !== e), weapon.weaponClass, FULL, rank));
+    if (suspects.length !== 1) continue;
+    const { slug, raw, value } = suspects[0]!;
+    const couldBe = attributesFor(weapon).filter((s) => canBeUnsignedNegative(s) && !entries.some((e) => e.slug === s)
+      && checkAttribute({ slug: s, value: -value!, positive: false }, weapon.weaponClass, FULL, rank).inRange);
+    return { slug, raw, couldBe };
+  }
+  return null;
+}
+
 export function evaluateDraft(draft: DraftEntry[], weapon: RivenWeapon): EvaluatedDraft {
-  const read = readEntries(draft);
+  const read = readEntries(draft, weapon.weaponClass);
   const negatives = read.filter((e) => !e.positive).length;
   const positives = read.length - negatives;
   const current = positives >= 2 && positives <= MAX_POSITIVES && negatives <= 1 ? rollConfig(read) : null;
 
   const filled = read.filter((e): e is typeof e & { value: number } => e.value !== null && e.issue === null);
-  const fits = (candidate: RollConfig, r: number) =>
-    filled.length > 0 && filled.every((e) => checkAttribute(e, weapon.weaponClass, candidate, r).inRange);
 
   // O jogo mostra valores do rank atual; Riven recém-aberto está no 0.
   let config = current;
   let rank = MAX_RANK;
   if (current) {
-    const candidates = [MAX_RANK, 0].flatMap((r) => [current, ...GROWS_TO[current]].map((c) => ({ c, r })));
-    const match = candidates.find(({ c, r }) => fits(c, r));
+    const candidates = RANKS.flatMap((r) => [current, ...GROWS_TO[current]].map((c) => ({ c, r })));
+    const match = filled.length > 0 && candidates.find(({ c, r }) => fits(filled, weapon.weaponClass, c, r));
     if (match) ({ c: config, r: rank } = match);
   }
   const incomplete = config !== current;
@@ -140,7 +173,8 @@ export function evaluateDraft(draft: DraftEntry[], weapon: RivenWeapon): Evaluat
     const single = gap.positives + gap.negatives === 1;
     missing = { ...gap, scores: valid && single ? possibleScores(attributes, gap.positives === 1, config, rank, weapon) : null };
   }
-  return { entries, config, missing, rank, score: complete ? scoreRoll({ attributes, rank }, weapon) : null, tooManyNegatives: negatives > 1 };
+  return { entries, config, missing, rank, score: complete ? scoreRoll({ attributes, rank }, weapon) : null, tooManyNegatives: negatives > 1,
+    tooManyPositives: positives > MAX_POSITIVES ? { suspect: findSuspect(read, weapon) } : null };
 }
 
 /** Um Riven aceita 4 atributos e só um de splicing. */
