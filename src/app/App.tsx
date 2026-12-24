@@ -1,9 +1,7 @@
 import { Languages, Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { Combobox } from '../components/ui/Combobox.tsx';
+import { RivenInput } from '../features/rivens/components/RivenInput.tsx';
 import { RivensPage, type RivenSession } from '../features/rivens/components/RivensPage.tsx';
-import { WEAPONS } from '../features/rivens/data/weapons.ts';
-import { searchByName } from '../features/rivens/utils/search.ts';
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
 import type { AppModule } from './modules.ts';
@@ -29,15 +27,8 @@ export function App() {
         <Sidebar active={module} onSelect={setModule} collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
         <div className={`min-w-0 flex-1 md:pb-0 ${HAS_BOTTOM_BAR ? 'pb-20' : ''}`}>
           <header className="sticky top-0 z-10 flex items-center gap-2 bg-void px-4 py-3 md:px-8">
-            <Combobox
-              label={t.topbar.search}
-              emptyText={t.topbar.noWeapon}
-              search={(q) => searchByName(WEAPONS, q)}
-              getKey={(w) => w.slug}
-              getLabel={(w) => w.name}
-              onSelect={(w) => { setModule('rivens'); setSession({ id: Date.now(), weapon: w, draft: [] }); }}
-              autoFocus
-            />
+            {/* Na tela inicial, o campo fica no centro. */}
+            {session && <RivenInput session={session} onOpen={(s) => { setModule('rivens'); setSession(s); }} />}
             <button type="button" className={`${ICON_BUTTON} ml-auto`} aria-label={t.topbar.language} title={t.topbar.language} onClick={() => setLang(lang === 'pt' ? 'en' : 'pt')}>
               <Languages size={18} aria-hidden />
               {lang.toUpperCase()}

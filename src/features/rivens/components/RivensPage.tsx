@@ -1,17 +1,23 @@
 import { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
+import { attributeName } from '../data/attributeNames.ts';
 import type { RivenWeapon } from '../types/index.ts';
 import { evaluateDraft, MAX_ATTRIBUTES, type DraftEntry } from '../utils/draft.ts';
+import type { ParsedRiven } from '../utils/parseText.ts';
 import { AttributeList } from './AttributeList.tsx';
 import { AttributeRow } from './AttributeRow.tsx';
-import { PasteBox } from './PasteBox.tsx';
 import { RivenCard } from './RivenCard.tsx';
+import { RivenInput } from './RivenInput.tsx';
 
 /** Um Riven aberto. `id` novo recomeça o formulário, mesmo com a arma igual. */
 export interface RivenSession {
   id: number;
   weapon: RivenWeapon;
   draft: DraftEntry[];
+  /** O que o leitor entendeu, quando o Riven veio de um texto. */
+  reading: ParsedRiven | null;
+  /** Texto que fica no campo. */
+  text: string;
 }
 
 interface Props {
@@ -21,17 +27,37 @@ interface Props {
 
 export function RivensPage({ session, onOpen }: Props) {
   const { t } = useI18n();
+  if (session) {
+    return (
+      <>
+        {session.reading && <ReadingNotes reading={session.reading} />}
+        <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} />
+      </>
+    );
+  }
   return (
-    <>
-      {!session && (
-        <div className="max-w-xl pt-10 pb-8 md:pt-20">
-          <h1 className="text-4xl leading-tight font-semibold text-balance">{t.empty.title}</h1>
-          <p className="mt-3 text-lg text-ink-soft">{t.empty.body}</p>
-        </div>
-      )}
-      <PasteBox weapon={session?.weapon ?? null} onRead={(weapon, draft) => onOpen({ id: Date.now(), weapon, draft })} />
-      {session && <Evaluator key={session.id} weapon={session.weapon} initialDraft={session.draft} />}
-    </>
+    <div className="max-w-xl pt-6 md:pt-20">
+      <h1 className="text-4xl leading-tight font-semibold text-balance">{t.empty.title}</h1>
+      <p className="mt-3 mb-6 text-lg text-ink-soft">{t.empty.body}</p>
+      <RivenInput session={null} onOpen={onOpen} large />
+      <p className="mt-3 text-ink-soft">{t.empty.example}</p>
+    </div>
+  );
+}
+
+function ReadingNotes({ reading }: { reading: ParsedRiven }) {
+  const { t, lang } = useI18n();
+  const { name, weaponClass } = reading.weapon!;
+  const doubts = [
+    reading.weaponAssumed && t.reading.assumed(name),
+    ...reading.guesses.map((g) => t.reading.guess(g.label, attributeName(g.slug, lang, weaponClass))),
+    reading.unread.length > 0 && t.reading.unread(reading.unread.join(', ')),
+  ].filter(Boolean);
+  return (
+    <p role="status" className="mb-4 text-ink-soft">
+      {t.reading.done(name, reading.draft.length)}
+      {doubts.length > 0 && <span className="text-hold"> {doubts.join(' ')}</span>}
+    </p>
   );
 }
 

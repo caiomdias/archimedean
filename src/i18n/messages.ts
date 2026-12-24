@@ -6,15 +6,19 @@ export type Lang = 'pt' | 'en';
 const pt = {
   locale: 'pt-BR',
   nav: { main: 'Módulos', rivens: 'Rivens', collapse: 'Recolher menu', expand: 'Expandir menu' },
-  topbar: { search: 'Buscar arma', noWeapon: 'Nenhuma arma com esse nome', language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
-  empty: { title: 'Qual é a arma do Riven?', body: 'Digite o nome na busca ou cole o texto do Riven. A decisão aparece na hora.' },
-  paste: {
-    label: 'Colar texto do Riven', placeholder: 'Cole o texto do Riven, ex.: Akarius 144.7Multi 104.5Viral -94.3StatusD', read: 'Ler texto',
+  topbar: { language: 'Mudar para inglês', toLight: 'Usar tema claro', toDark: 'Usar tema escuro' },
+  empty: {
+    title: 'Qual é o seu Riven?', body: 'Digite o nome da arma ou cole o texto do Riven.',
+    example: 'Exemplos: Akarius, ou Akarius 144.7Multi 104.5Viral -94.3StatusD',
+  },
+  input: {
+    label: 'Arma ou texto do Riven', stats: (n: number) => `Ler ${n} ${n === 1 ? 'atributo' : 'atributos'}`,
+    empty: 'Não achei essa arma. Confira o nome, ou comece o texto do Riven por ele.',
+    image: 'Isso é uma imagem, e o app ainda não lê prints. Digite a arma ou cole o texto do Riven.',
+  },
+  reading: {
     done: (weapon: string, n: number) => `Li ${weapon} com ${n} ${n === 1 ? 'atributo' : 'atributos'}.`,
-    image: 'Isso é uma imagem, e o app ainda não lê prints. Cole o texto do Riven.',
     assumed: (weapon: string) => `O texto não traz uma arma conhecida, então usei ${weapon}. Confira.`,
-    noWeapon: 'Não achei a arma no texto. Escolha a arma na busca e cole de novo.',
-    noAttributes: 'Não achei atributos no texto. O formato é valor e nome, como 144.7 Multishot.',
     guess: (label: string, name: string) => `Entendi "${label}" como ${name}. Confira.`,
     unread: (parts: string) => `Não entendi: ${parts}.`,
   },
@@ -54,15 +58,19 @@ export type Messages = typeof pt;
 const en: Messages = {
   locale: 'en-US',
   nav: { main: 'Modules', rivens: 'Rivens', collapse: 'Collapse menu', expand: 'Expand menu' },
-  topbar: { search: 'Search weapon', noWeapon: 'No weapon with that name', language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
-  empty: { title: 'Which weapon is the Riven for?', body: 'Type its name in the search or paste the Riven text. The verdict shows right away.' },
-  paste: {
-    label: 'Paste Riven text', placeholder: 'Paste the Riven text, e.g. Akarius 144.7Multi 104.5Viral -94.3StatusD', read: 'Read text',
+  topbar: { language: 'Switch to Portuguese', toLight: 'Use light theme', toDark: 'Use dark theme' },
+  empty: {
+    title: 'What is your Riven?', body: 'Type the weapon name or paste the Riven text.',
+    example: 'Examples: Akarius, or Akarius 144.7Multi 104.5Viral -94.3StatusD',
+  },
+  input: {
+    label: 'Weapon or Riven text', stats: (n) => `Read ${n} ${n === 1 ? 'stat' : 'stats'}`,
+    empty: 'Weapon not found. Check the name, or start the Riven text with it.',
+    image: 'That is an image, and the app cannot read screenshots yet. Type the weapon or paste the Riven text.',
+  },
+  reading: {
     done: (weapon, n) => `Read ${weapon} with ${n} ${n === 1 ? 'stat' : 'stats'}.`,
-    image: 'That is an image, and the app cannot read screenshots yet. Paste the Riven text.',
     assumed: (weapon) => `The text has no known weapon, so I used ${weapon}. Please check.`,
-    noWeapon: 'No weapon found in the text. Pick the weapon in the search and paste again.',
-    noAttributes: 'No stats found in the text. The format is value and name, like 144.7 Multishot.',
     guess: (label, name) => `Read "${label}" as ${name}. Please check.`,
     unread: (parts) => `Could not read: ${parts}.`,
   },

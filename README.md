@@ -2,7 +2,7 @@
 
 App de apoio ao jogador de Warframe. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
-Uso: escolha a arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Também dá para colar o texto do Riven em qualquer ponto da tela, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`. Leitura de print ainda não existe.
+Uso: digite o nome da arma, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Leitura de print ainda não existe.
 
 Para usar: https://caiomdias.github.io/warframe-companion/
 
