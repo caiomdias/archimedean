@@ -39,7 +39,7 @@ const hasNativeIncarnon = (i: WfcdItem) => i.tags?.includes('Incarnon') ?? false
 const incarnonChances = (i: WfcdItem, stat: 'crit_chance' | 'status_chance') =>
   (i.attacks ?? []).filter((a) => a.name?.includes('Incarnon Form')).map((a) => (a[stat] === undefined ? undefined : a[stat] / 100));
 
-/** Montadas em peças: o dano muda com a montagem, e a fonte só traz uma parte. */
+/** Montadas em peças: os atributos mudam com a montagem. A fonte traz crítico e status zerados nas Zaws e só parte do dano. */
 const MODULAR = new Set(['zaw', 'kitgun']);
 
 /** Por ataque, não pelo total da arma: a Dread só chega a 25% de Colisivo na forma Incarnon. */
@@ -66,14 +66,15 @@ const weapons = market.data
     const key = name.toLowerCase();
     const rows = prices.get(key) ?? [];
     const items = stats.get(key) ?? [];
+    const modular = MODULAR.has(w.group);
     return {
       slug: w.slug,
       name,
       weaponClass: resolveClass(rows[0]?.itemType, w.group, w.rivenType),
       incarnon: genesis.has(key) || items.some(hasNativeIncarnon),
-      critChance: highest(items.flatMap((i) => [i.criticalChance, ...incarnonChances(i, 'crit_chance')])),
-      statusChance: highest(items.flatMap((i) => [i.procChance, ...incarnonChances(i, 'status_chance')])),
-      physical: MODULAR.has(w.group) ? null : physicalShare(items),
+      critChance: modular ? null : highest(items.flatMap((i) => [i.criticalChance, ...incarnonChances(i, 'crit_chance')])),
+      statusChance: modular ? null : highest(items.flatMap((i) => [i.procChance, ...incarnonChances(i, 'status_chance')])),
+      physical: modular ? null : physicalShare(items),
       unrolled: toPrice(rows.find((r) => !r.rerolled)),
       rerolled: toPrice(rows.find((r) => r.rerolled)),
     };

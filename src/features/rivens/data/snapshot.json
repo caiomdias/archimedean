@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:13:57.145Z",
+ "generatedAt": "2026-12-24T19:02:59.151Z",
  "pricesAt": "2026-12-21T01:00:03.000Z",
  "platform": "pc",
  "weapons": [
@@ -1158,8 +1158,8 @@
    "name": "Balla",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 60,
@@ -2302,8 +2302,8 @@
    "name": "Cyath",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 10,
@@ -2558,8 +2558,8 @@
    "name": "Dehtat",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 12.5,
@@ -2748,8 +2748,8 @@
    "name": "Dokrahm",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 69,
@@ -5450,8 +5450,8 @@
    "name": "Kronsh",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 20,
@@ -6143,8 +6143,8 @@
    "name": "Mewan",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 20.5,
@@ -6750,8 +6750,8 @@
    "name": "Ooltha",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 117,
@@ -7226,8 +7226,8 @@
    "name": "Plague Keewar",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 15,
@@ -7249,8 +7249,8 @@
    "name": "Plague Kripath",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 19,
@@ -7686,8 +7686,8 @@
    "name": "Rabvee",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 20,
@@ -8233,8 +8233,8 @@
    "name": "Sepfahn",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": 0,
-   "statusChance": 0,
+   "critChance": null,
+   "statusChance": null,
    "physical": null,
    "unrolled": {
     "median": 23,

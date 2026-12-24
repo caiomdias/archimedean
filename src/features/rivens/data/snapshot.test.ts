@@ -32,6 +32,12 @@ describe('snapshot', () => {
     expect(find('tombfinger')?.physical).toBeNull();
   });
 
+  it('deixa crítico e status sem dado em arma montada em peças', () => {
+    for (const slug of ['ooltha', 'plague_kripath', 'tombfinger']) {
+      expect(find(slug), slug).toMatchObject({ critChance: null, statusChance: null });
+    }
+  });
+
   it('usa a classe oficial para arch-gun e kitgun', () => {
     expect(find('imperator')?.weaponClass).toBe('archgun');
     expect(find('tombfinger')?.weaponClass).toBe('pistol');
