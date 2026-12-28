@@ -2,7 +2,7 @@
 
 Ferramentas de fã para Warframe. O nome vem dos Archimedeans, os cientistas dos Orokin. O primeiro módulo avalia mods Riven: range e qualidade de cada atributo, nota do roll e a decisão de guardar, rerolar, conferir o mercado ou transmutar.
 
-Uso: digite o nome do Riven, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Vale para qualquer Riven: primária, secundária, corpo a corpo, archgun, Zaw, Kitgun e arma de companheiro. O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
+Uso: digite o nome do Riven, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Vale para qualquer Riven: primária, secundária, corpo a corpo, archgun, Zaw, Kitgun e arma de companheiro. Digite `velado` para ver o preço dos Rivens velados, por tipo. O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
 
 Para usar: https://caiomdias.github.io/archimedean/
 

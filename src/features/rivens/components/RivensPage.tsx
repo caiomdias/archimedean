@@ -10,6 +10,7 @@ import { AttributeRow } from './AttributeRow.tsx';
 import { ReadLogNotice } from './ReadLogNotice.tsx';
 import { RivenCard } from './RivenCard.tsx';
 import { RivenInput } from './RivenInput.tsx';
+import { VeiledPrices } from './VeiledPrices.tsx';
 
 /** Um Riven aberto. `id` novo recomeça o formulário, mesmo com a arma igual. */
 export interface RivenSession {
@@ -24,13 +25,23 @@ export interface RivenSession {
   print?: { url: string; readId: string };
 }
 
+/** A busca por Riven velado, que não tem arma nem atributos. */
+export interface VeiledSession {
+  id: number;
+  weapon: null;
+  text: string;
+}
+
+export type Session = RivenSession | VeiledSession;
+
 interface Props {
-  session: RivenSession | null;
-  onOpen: (session: RivenSession) => void;
+  session: Session | null;
+  onOpen: (session: Session) => void;
 }
 
 export function RivensPage({ session, onOpen }: Props) {
   const { t } = useI18n();
+  if (session?.weapon === null) return <VeiledPrices />;
   if (session) {
     return (
       <>

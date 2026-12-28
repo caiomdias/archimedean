@@ -1,6 +1,6 @@
 import { writeFile } from 'node:fs/promises';
-import type { PhysicalShare, PriceStats, RivenSnapshot, RivenWeapon } from '../src/features/rivens/types/index.ts';
-import { get, parseWeekly, resolveClass, WEAPONS_URL, WEEKLY_URL, WFCD_MISC_URL, WFCD_WEAPON_URLS, type WeeklyRow } from './sources.ts';
+import type { PhysicalShare, PriceStats, RivenSnapshot, RivenWeapon, VeiledPrice } from '../src/features/rivens/types/index.ts';
+import { get, parseWeekly, resolveClass, veiledType, WEAPONS_URL, WEEKLY_URL, WFCD_MISC_URL, WFCD_WEAPON_URLS, type WeeklyRow } from './sources.ts';
 
 interface MarketWeapon { slug: string; group: string; rivenType: string; i18n: { en: { name: string } } }
 interface WfcdAttack { name?: string; crit_chance?: number; status_chance?: number; damage?: Record<string, number> }
@@ -81,6 +81,17 @@ const weapons = market.data
   })
   .sort((a, b) => a.slug.localeCompare(b.slug));
 
+// Sem arma na linha, o Riven ainda está velado.
+const veiledRows = weekly.filter((row) => !row.compatibility);
+const veiled = veiledRows
+  .flatMap((row): VeiledPrice[] => {
+    const type = veiledType(row.itemType);
+    const price = toPrice(row);
+    return type && price ? [{ type, price }] : [];
+  })
+  .sort((a, b) => b.price.median - a.price.median);
+const unknownVeiled = veiledRows.filter((row) => !veiledType(row.itemType)).map((row) => row.itemType);
+
 const known = new Set(weapons.map((w) => w.name.toLowerCase()));
 const orphanPrices = [...prices.keys()].filter((k) => !known.has(k));
 const orphanGenesis = [...genesis].filter((k) => !known.has(k));
@@ -92,11 +103,14 @@ const snapshot: RivenSnapshot = {
   pricesAt: modified ? new Date(modified).toISOString() : null,
   platform: 'pc',
   weapons,
+  veiled,
 };
 await writeFile(OUT, `${JSON.stringify(snapshot, null, 1)}\n`);
 
 console.log(`${weapons.length} armas, ${weapons.filter((w) => w.unrolled).length} com preço sem reroll, ${weapons.filter((w) => w.incarnon).length} Incarnon`);
 console.log('Sem atributos da arma:', weapons.filter((w) => w.critChance === null).map((w) => w.name).join(', ') || 'nenhuma');
 console.log('Sem dano físico conhecido:', weapons.filter((w) => !w.physical).map((w) => w.name).join(', ') || 'nenhuma');
+console.log('Velados:', veiled.map((v) => `${v.type} ${v.price.median}p`).join(', ') || 'nenhum');
+if (unknownVeiled.length) console.warn('Velado de tipo desconhecido:', unknownVeiled.join(', '));
 if (orphanPrices.length) console.warn('Preço sem arma:', orphanPrices.join(', '));
 if (orphanGenesis.length) console.warn('Genesis sem arma:', orphanGenesis.join(', '));

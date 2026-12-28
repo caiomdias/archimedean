@@ -1,7 +1,7 @@
 import { Languages, Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { RivenInput } from '../features/rivens/components/RivenInput.tsx';
-import { RivensPage, type RivenSession } from '../features/rivens/components/RivensPage.tsx';
+import { RivensPage, type Session } from '../features/rivens/components/RivensPage.tsx';
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
 import type { AppModule } from './modules.ts';
@@ -16,7 +16,7 @@ export function App() {
   const [theme, setTheme] = useStoredState<'dark' | 'light'>('theme', 'dark', ['dark', 'light']);
   const [collapsed, setCollapsed] = useStoredState<boolean>('sidebar', false, [true, false]);
   const [module, setModule] = useState<AppModule['id']>('rivens');
-  const [session, setSession] = useState<RivenSession | null>(null);
+  const [session, setSession] = useState<Session | null>(null);
   const t = MESSAGES[lang];
 
   useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);

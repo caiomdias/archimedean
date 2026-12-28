@@ -29,12 +29,22 @@ export interface RivenWeapon {
   rerolled: PriceStats | null;
 }
 
+export const VEILED_TYPES = ['rifle', 'shotgun', 'pistol', 'melee', 'archgun', 'kitgun', 'zaw'] as const;
+export type VeiledType = (typeof VEILED_TYPES)[number];
+
+export interface VeiledPrice {
+  type: VeiledType;
+  price: PriceStats;
+}
+
 export interface RivenSnapshot {
   generatedAt: string;
   /** Data de publicação do arquivo semanal da Digital Extremes. */
   pricesAt: string | null;
   platform: 'pc';
   weapons: RivenWeapon[];
+  /** Velados com troca na semana, do mais caro ao mais barato. */
+  veiled: VeiledPrice[];
 }
 
 export interface RivenAttribute {

@@ -1,4 +1,4 @@
-import type { WeaponClass } from '../src/features/rivens/types/index.ts';
+import { VEILED_TYPES, type VeiledType, type WeaponClass } from '../src/features/rivens/types/index.ts';
 
 const WFCD = 'https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json';
 export const WEEKLY_URL = 'https://www-static.warframe.com/repos/weeklyRivensPC.json';
@@ -30,6 +30,12 @@ export interface WeeklyRow {
 export function parseWeekly(text: string): WeeklyRow[] {
   const json = text.replace(/^(\s*)(\w+):/gm, '$1"$2":').replace(/: '(.*)'(,?)$/gm, (_, s: string, comma: string) => `: ${JSON.stringify(s)}${comma}`);
   return JSON.parse(json) as WeeklyRow[];
+}
+
+/** "Rifle Riven Mod" vira "rifle". Null em tipo que o app não conhece. */
+export function veiledType(itemType: string): VeiledType | null {
+  const type = itemType.replace(' Riven Mod', '').toLowerCase();
+  return VEILED_TYPES.find((t) => t === type) ?? null;
 }
 
 const DE_CLASS: Record<string, WeaponClass> = {

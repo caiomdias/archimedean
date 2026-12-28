@@ -1,4 +1,5 @@
 import type { EntryIssue } from '../features/rivens/utils/draft.ts';
+import type { VeiledType } from '../features/rivens/types/index.ts';
 import type { Reason, Verdict } from '../features/rivens/utils/triage.ts';
 
 export type Lang = 'pt' | 'en';
@@ -40,6 +41,12 @@ const pt = {
   } satisfies Record<Reason, string>,
   transmuteCost: 'Junte 4 Rivens e 1 Riven Transmuter para gerar um velado.',
   price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana das trocas de Rivens com este nome no PC, qualquer que seja o roll. Semana publicada em ${d}.` },
+  veiled: {
+    name: 'Riven velado', detail: 'preço por tipo', thin: 'poucas trocas',
+    body: 'Ainda não tem nome nem atributos, então não há nota. O preço depende só do tipo.',
+    types: { rifle: 'Rifle', shotgun: 'Escopeta', pistol: 'Pistola', melee: 'Corpo a corpo', archgun: 'Archgun', kitgun: 'Kitgun', zaw: 'Zaw' } as Record<VeiledType, string>,
+    source: (d: string) => `Mediana das trocas no PC. Semana publicada em ${d}. Tipo sem troca na semana não aparece.`,
+  },
   readLog: {
     on: 'Para melhorar a leitura de prints, o app envia o texto lido do card, a avaliação mostrada e as correções que você fizer. A imagem não sai do seu aparelho.',
     off: 'O envio das leituras de print está desligado.', turnOff: 'Desligar envio', turnOn: 'Ligar envio',
@@ -115,6 +122,12 @@ const en: Messages = {
   },
   transmuteCost: 'Combine 4 Rivens and 1 Riven Transmuter for a veiled one.',
   price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades of Rivens with this name, whatever the roll. Week published ${d}.` },
+  veiled: {
+    name: 'Veiled Riven', detail: 'price by type', thin: 'few trades',
+    body: 'It has no name or stats yet, so there is no score. The price depends only on the type.',
+    types: { rifle: 'Rifle', shotgun: 'Shotgun', pistol: 'Pistol', melee: 'Melee', archgun: 'Archgun', kitgun: 'Kitgun', zaw: 'Zaw' },
+    source: (d) => `Median PC trades. Week published ${d}. Types with no trades that week are not listed.`,
+  },
   readLog: {
     on: 'To improve screenshot reading, the app sends the text read from the card, the rating shown and any corrections you make. The image never leaves your device.',
     off: 'Sending of screenshot readings is off.', turnOff: 'Turn off sending', turnOn: 'Turn on sending',

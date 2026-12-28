@@ -7,11 +7,12 @@ import { withWeaponName } from '../ocr/cleanOcr.ts';
 import { readImage } from '../ocr/readImage.ts';
 import { logRead } from '../ocr/readLog.ts';
 import { interpret, type Interpretation } from '../utils/interpret.ts';
-import type { RivenSession } from './RivensPage.tsx';
+import { matchVeiled } from '../utils/veiled.ts';
+import type { RivenSession, Session } from './RivensPage.tsx';
 
 interface Props {
-  session: RivenSession | null;
-  onOpen: (session: RivenSession) => void;
+  session: Session | null;
+  onOpen: (session: Session) => void;
   /** Versão da tela inicial, com foco automático. */
   large?: boolean;
 }
@@ -42,6 +43,13 @@ export function RivenInput({ session, onOpen, large }: Props) {
     const kept = found.reading ? source : '';
     setText(kept);
     onOpen({ id: Date.now(), weapon: found.weapon, draft: found.reading?.draft ?? [], reading: found.reading, text: kept, print });
+  };
+
+  const openVeiled = () => {
+    turn.current++;
+    setStep(null);
+    setText(t.veiled.name);
+    onOpen({ id: Date.now(), weapon: null, text: t.veiled.name });
   };
 
   const openImage = async (file: Blob) => {
@@ -101,12 +109,15 @@ export function RivenInput({ session, onOpen, large }: Props) {
     return () => document.removeEventListener('paste', listener);
   }, []);
 
-  const items = interpret(text, WEAPONS, weapon).map((found) => ({
+  const veiledMatch = matchVeiled(text);
+  // "Kitgun velado" não é nome errado de arma: só o velado aparece.
+  const rivens = veiledMatch === 'exact' ? [] : interpret(text, WEAPONS, weapon).map((found) => ({
     key: found.weapon.slug,
     label: found.weapon.name,
     detail: found.reading ? t.input.stats(found.reading.draft.length) : undefined,
-    found,
+    select: () => open(found, text),
   }));
+  const items = veiledMatch ? [...rivens, { key: 'veiled', label: t.veiled.name, detail: t.veiled.detail, select: openVeiled }] : rivens;
 
   const pickImage = () => fileRef.current?.click();
 
@@ -138,7 +149,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
           setNotice(null);
         }}
         items={items}
-        onSelect={(item) => open(item.found, text)}
+        onSelect={(item) => item.select()}
         progress={step && t.input.steps[step]}
         action={!large && (
           <button type="button" onMouseDown={keepFocus} onClick={pickImage} disabled={step !== null} aria-label={t.input.pick} title={t.input.pick} className="flex size-11 items-center justify-center rounded-md text-ink-soft hover:text-ink disabled:opacity-45">
