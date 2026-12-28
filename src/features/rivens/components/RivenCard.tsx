@@ -2,12 +2,12 @@ import { Check, Dices, Flame, Hourglass, Store } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
 import { attributeName } from '../data/attributeNames.ts';
-import { PRICES_AT } from '../data/weapons.ts';
 import type { PriceStats, RivenWeapon } from '../types/index.ts';
 import { shownSign, withoutSign, type EvaluatedDraft } from '../utils/draft.ts';
 import { MAX_RANK } from '../utils/roll.ts';
 import { TIER_CUTS, type RollScore } from '../utils/score.ts';
 import { triage, type Verdict } from '../utils/triage.ts';
+import { PriceDisclaimer } from './PriceDisclaimer.tsx';
 import { TierCrest } from './TierCrest.tsx';
 
 const LOOK: Record<Verdict, { className: string; icon: typeof Check }> = {
@@ -102,7 +102,7 @@ export function RivenCard({ weapon, result, compact, searching, onExpand, onStop
             <div className="flex gap-1.5"><dt>{t.price.unrolled}</dt><dd className="font-semibold text-ink">{price(weapon.unrolled)}</dd></div>
             <div className="flex gap-1.5"><dt>{t.price.rerolled}</dt><dd className="font-semibold text-ink">{price(weapon.rerolled)}</dd></div>
           </dl>
-          {PRICES_AT && <p className="text-sm text-ink-soft">{t.price.source(new Date(PRICES_AT).toLocaleDateString(t.locale, { timeZone: 'UTC' }))}</p>}
+          <PriceDisclaimer about={t.price.source} />
           </div>
 
           {entries.length > 0 && <ul className={`divide-y divide-veil-high border-y border-veil-high ${compact ? '@max-2xl:border-t-0 @2xl:mt-4' : 'mt-4'} ${inSearch}`}>{children}</ul>}

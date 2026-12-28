@@ -1,6 +1,7 @@
 import { useI18n } from '../../../i18n/index.ts';
-import { PRICES_AT, VEILED } from '../data/weapons.ts';
+import { VEILED } from '../data/weapons.ts';
 import { isThinData } from '../utils/triage.ts';
+import { PriceDisclaimer } from './PriceDisclaimer.tsx';
 
 /** Riven velado ainda não tem nome nem atributos: só dá para mostrar o preço do tipo. */
 export function VeiledPrices() {
@@ -20,7 +21,7 @@ export function VeiledPrices() {
             </div>
           ))}
         </dl>
-        {PRICES_AT && <p className="mt-3 text-sm text-ink-soft">{t.veiled.source(new Date(PRICES_AT).toLocaleDateString(t.locale, { timeZone: 'UTC' }))}</p>}
+        <div className="mt-2"><PriceDisclaimer about={t.veiled.source} /></div>
       </div>
     </article>
   );

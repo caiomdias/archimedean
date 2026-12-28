@@ -40,12 +40,12 @@ const pt = {
     'weak-roll': 'O roll atual é fraco para este Riven.',
   } satisfies Record<Reason, string>,
   transmuteCost: 'Junte 4 Rivens e 1 Riven Transmuter para gerar um velado.',
-  price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', source: (d: string) => `Mediana das trocas de Rivens com este nome no PC, qualquer que seja o roll. Semana publicada em ${d}.` },
+  price: { unrolled: 'Sem reroll', rerolled: 'Com reroll', none: 'sem dado', reference: 'Preço de referência', about: 'Sobre o preço', source: 'Mediana das trocas de Rivens com este nome no PC, qualquer que seja o roll.', notOffer: 'Não é oferta nem garantia de venda.', week: (d: string) => `Dados da Digital Extremes, semana publicada em ${d}.` },
   veiled: {
     name: 'Riven velado', detail: 'preço por tipo', thin: 'poucas trocas',
     body: 'Ainda não tem nome nem atributos, então não há nota. O preço depende só do tipo.',
     types: { rifle: 'Rifle', shotgun: 'Escopeta', pistol: 'Pistola', melee: 'Corpo a corpo', archgun: 'Archgun', kitgun: 'Kitgun', zaw: 'Zaw' } as Record<VeiledType, string>,
-    source: (d: string) => `Mediana das trocas no PC. Semana publicada em ${d}. Tipo sem troca na semana não aparece.`,
+    source: 'Mediana das trocas de Rivens velados no PC. Tipo sem troca na semana não aparece.',
   },
   readLog: {
     on: 'Para melhorar a leitura de prints, o app envia o texto lido do card, a avaliação mostrada e as correções que você fizer. A imagem não sai do seu aparelho.',
@@ -121,12 +121,12 @@ const en: Messages = {
     'weak-roll': 'The current roll is weak for this Riven.',
   },
   transmuteCost: 'Combine 4 Rivens and 1 Riven Transmuter for a veiled one.',
-  price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', source: (d) => `Median PC trades of Rivens with this name, whatever the roll. Week published ${d}.` },
+  price: { unrolled: 'Unrolled', rerolled: 'Rerolled', none: 'no data', reference: 'Reference price', about: 'About the price', source: 'Median PC trades of Rivens with this name, whatever the roll.', notOffer: 'Not an offer or a guaranteed sale.', week: (d) => `Data from Digital Extremes, week published ${d}.` },
   veiled: {
     name: 'Veiled Riven', detail: 'price by type', thin: 'few trades',
     body: 'It has no name or stats yet, so there is no score. The price depends only on the type.',
     types: { rifle: 'Rifle', shotgun: 'Shotgun', pistol: 'Pistol', melee: 'Melee', archgun: 'Archgun', kitgun: 'Kitgun', zaw: 'Zaw' },
-    source: (d) => `Median PC trades. Week published ${d}. Types with no trades that week are not listed.`,
+    source: 'Median PC trades of veiled Rivens. Types with no trades that week are not listed.',
   },
   readLog: {
     on: 'To improve screenshot reading, the app sends the text read from the card, the rating shown and any corrections you make. The image never leaves your device.',
