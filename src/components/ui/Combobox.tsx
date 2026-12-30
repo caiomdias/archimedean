@@ -76,7 +76,7 @@ export function Combobox<T extends ComboboxItem>({ label, value, onChange, items
               setIndex((i) => (i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length);
             }
           }}
-          className={`w-full rounded-md border border-line bg-veil pl-10 ${action ? 'pr-12' : 'pr-3'} text-ellipsis placeholder:text-ink-soft ${large ? 'h-14 text-lg' : 'h-11'}`}
+          className={`w-full rounded-md border border-line bg-veil pl-10 ${action ? 'pr-12 pointer-coarse:pr-23' : 'pr-3'} text-ellipsis placeholder:text-ink-soft ${large ? 'h-14 text-lg' : 'h-11'}`}
         />
         {action && <div className="absolute inset-y-0 right-0 flex items-center">{action}</div>}
       </div>

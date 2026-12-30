@@ -1,8 +1,13 @@
 import { cleanOcr } from './cleanOcr.ts';
 import type { WorkerReply, WorkerRequest } from './ocr.worker.ts';
 
-/** Acima disso, o ganho de leitura não paga a memória, sobretudo no celular. */
-const MAX_SIDE = 2560;
+export type ImageSource = 'camera' | 'file';
+
+/**
+ * Maior lado lido, em pixels. Num print de tela cheia o card é pequeno e precisa dos pixels.
+ * Na foto ele ocupa boa parte, e em letra grande demais o leitor perde o sinal de menos.
+ */
+const MAX_SIDE: Record<ImageSource, number> = { file: 2560, camera: 1920 };
 
 interface Engine {
   worker: Worker;
@@ -39,21 +44,22 @@ function start(): Engine {
   return { worker, ready, waiting };
 }
 
-async function pixels(file: Blob): Promise<ImageData> {
+async function pixels(file: Blob, source: ImageSource): Promise<ImageData> {
   const bitmap = await createImageBitmap(file);
-  const scale = Math.min(1, MAX_SIDE / Math.max(bitmap.width, bitmap.height));
+  const scale = Math.min(1, MAX_SIDE[source] / Math.max(bitmap.width, bitmap.height));
   const canvas = document.createElement('canvas');
   canvas.width = Math.max(1, Math.round(bitmap.width * scale));
   canvas.height = Math.max(1, Math.round(bitmap.height * scale));
   const context = canvas.getContext('2d', { willReadFrequently: true })!;
+  context.imageSmoothingQuality = 'high';
   context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
   bitmap.close();
   return context.getImageData(0, 0, canvas.width, canvas.height);
 }
 
-/** Lê o texto do card num print. Tudo no aparelho: a imagem não é enviada. */
-export async function readImage(file: Blob, onStep: (step: 'loading' | 'reading') => void): Promise<string> {
-  const image = await pixels(file);
+/** Lê o texto do card num print ou numa foto. Tudo no aparelho: a imagem não é enviada. */
+export async function readImage(file: Blob, source: ImageSource, onStep: (step: 'loading' | 'reading') => void): Promise<string> {
+  const image = await pixels(file, source);
   onStep('loading');
   engine ??= start();
   const { worker, ready, waiting } = engine;

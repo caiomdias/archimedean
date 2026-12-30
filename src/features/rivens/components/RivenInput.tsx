@@ -1,10 +1,10 @@
-import { ImageUp } from 'lucide-react';
-import { useEffect, useEffectEvent, useRef, useState, type MouseEvent } from 'react';
+import { Camera, ImageUp } from 'lucide-react';
+import { useEffect, useEffectEvent, useRef, useState, type ChangeEvent, type MouseEvent } from 'react';
 import { Combobox } from '../../../components/ui/Combobox.tsx';
 import { useI18n } from '../../../i18n/index.ts';
 import { WEAPONS } from '../data/weapons.ts';
 import { withWeaponName } from '../ocr/cleanOcr.ts';
-import { readImage } from '../ocr/readImage.ts';
+import { readImage, type ImageSource } from '../ocr/readImage.ts';
 import { logRead } from '../ocr/readLog.ts';
 import { interpret, type Interpretation } from '../utils/interpret.ts';
 import { matchVeiled } from '../utils/veiled.ts';
@@ -32,6 +32,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
 
   const [step, setStep] = useState<'loading' | 'reading' | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const cameraRef = useRef<HTMLInputElement>(null);
   /** Muda a cada leitura ou Riven aberto: resultado de print antigo é descartado. */
   const turn = useRef(0);
   useEffect(() => () => { turn.current++; }, []);
@@ -52,7 +53,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
     onOpen({ id: Date.now(), weapon: null, text: t.veiled.name });
   };
 
-  const openImage = async (file: Blob) => {
+  const openImage = async (file: Blob, from: ImageSource) => {
     const mine = ++turn.current;
     setNotice(null);
     setStep('loading');
@@ -61,7 +62,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
     let startedAt = performance.now();
     const elapsed = () => Math.round(performance.now() - startedAt);
     try {
-      const read = await readImage(file, (next) => {
+      const read = await readImage(file, from, (next) => {
         if (next === 'reading') startedAt = performance.now();
         if (turn.current === mine) setStep(next);
       });
@@ -76,7 +77,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
         return;
       }
       logRead(readId, elapsed(), 'empty');
-      setNotice(t.input.imageEmpty);
+      setNotice(from === 'camera' ? t.input.photoEmpty : t.input.imageEmpty);
     } catch (e) {
       console.error('Leitura do print', e);
       if (turn.current !== mine) return;
@@ -91,7 +92,7 @@ export function RivenInput({ session, onOpen, large }: Props) {
     const image = [...(e.clipboardData?.files ?? [])].find((f) => f.type.startsWith('image/'));
     if (!pasted && image) {
       e.preventDefault();
-      void openImage(image);
+      void openImage(image, 'file');
       return;
     }
     // Número ou nome sozinho é colagem comum num campo.
@@ -119,22 +120,23 @@ export function RivenInput({ session, onOpen, large }: Props) {
   }));
   const items = veiledMatch ? [...rivens, { key: 'veiled', label: t.veiled.name, detail: t.veiled.detail, select: openVeiled }] : rivens;
 
-  const pickImage = () => fileRef.current?.click();
+  const onFile = (from: ImageSource) => (e: ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    // Limpa para a mesma imagem poder ser escolhida de novo.
+    e.target.value = '';
+    if (file) void openImage(file, from);
+  };
+
+  /** A câmera só aparece em tela de toque: no computador, o navegador ignora o pedido e abre a escolha de arquivo. */
+  const sources = [
+    { label: t.input.camera, icon: Camera, pick: () => cameraRef.current?.click(), show: 'hidden pointer-coarse:flex' },
+    { label: t.input.pick, icon: ImageUp, pick: () => fileRef.current?.click(), show: 'flex' },
+  ];
 
   return (
     <div className="w-full max-w-xl min-w-0">
-      <input
-        ref={fileRef}
-        type="file"
-        accept="image/*"
-        className="hidden"
-        onChange={(e) => {
-          const file = e.target.files?.[0];
-          // Limpa para a mesma imagem poder ser escolhida de novo.
-          e.target.value = '';
-          if (file) void openImage(file);
-        }}
-      />
+      <input ref={fileRef} type="file" accept="image/*" className="hidden" onChange={onFile('file')} />
+      <input ref={cameraRef} type="file" accept="image/*" capture="environment" className="hidden" onChange={onFile('camera')} />
       <Combobox
         label={t.input.label}
         emptyText={t.input.empty}
@@ -151,19 +153,23 @@ export function RivenInput({ session, onOpen, large }: Props) {
         items={items}
         onSelect={(item) => item.select()}
         progress={step && t.input.steps[step]}
-        action={!large && (
-          <button type="button" onMouseDown={keepFocus} onClick={pickImage} disabled={step !== null} aria-label={t.input.pick} title={t.input.pick} className="flex size-11 items-center justify-center rounded-md text-ink-soft hover:text-ink disabled:opacity-45">
-            <ImageUp size={18} aria-hidden />
+        action={!large && sources.map(({ label, icon: Icon, pick, show }) => (
+          <button key={label} type="button" onMouseDown={keepFocus} onClick={pick} disabled={step !== null} aria-label={label} title={label} className={`${show} size-11 items-center justify-center rounded-md text-ink-soft hover:text-ink disabled:opacity-45`}>
+            <Icon size={18} aria-hidden />
           </button>
-        )}
+        ))}
         large={large}
         autoFocus={large}
       />
       {large && (
-        <button type="button" onMouseDown={keepFocus} onClick={pickImage} disabled={step !== null} className="mt-3 flex min-h-11 items-center gap-2 rounded-md border border-line px-4 font-medium hover:bg-veil disabled:opacity-45">
-          <ImageUp size={18} aria-hidden />
-          {t.input.pick}
-        </button>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {sources.map(({ label, icon: Icon, pick, show }) => (
+            <button key={label} type="button" onMouseDown={keepFocus} onClick={pick} disabled={step !== null} className={`${show} min-h-11 items-center gap-2 rounded-md border border-line px-4 font-medium hover:bg-veil disabled:opacity-45`}>
+              <Icon size={18} aria-hidden />
+              {label}
+            </button>
+          ))}
+        </div>
       )}
     </div>
   );

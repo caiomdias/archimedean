@@ -22,7 +22,8 @@ Para usar: https://caiomdias.github.io/archimedean/
 - O [PaddleOCR.js](https://github.com/PaddlePaddle/PaddleOCR) (Apache 2.0) lê o print no próprio aparelho. A imagem não é enviada.
 - O leitor tem cerca de 14 MB e só é baixado no primeiro print. Os modelos ficam no repositório, sem depender de outro servidor.
 - Melhor resultado: um card por print, em inglês e recortado. Em print muito grande, o leitor pode perder o sinal ou parte do número.
-- Confira sempre os valores: "Ver o print" mostra a imagem junto da carta.
+- No celular, "Tirar foto" abre a câmera. Chegue perto, com o card inteiro, reto e sem reflexo. Foto lê um pouco pior que print, e o erro mais comum é perder o sinal de menos.
+- Confira sempre os valores: "Ver a imagem" mostra o print ou a foto junto da carta.
 
 ## O que é enviado
 
@@ -35,7 +36,7 @@ Só a leitura de print gera registro. Serve para achar e corrigir erros do leito
 
 - **Nunca vai:** a imagem, nem o texto de um print sem Riven.
 - **Sem identificar a pessoa:** o id é de cada leitura, e o evento leva um IP neutro no lugar do real.
-- **Para desligar:** "Desligar envio", na tela inicial ou em "Ver o print". Quem ativou "não rastrear" no navegador já começa desligado.
+- **Para desligar:** "Desligar envio", na tela inicial ou em "Ver a imagem". Quem ativou "não rastrear" no navegador já começa desligado.
 - **Em desenvolvimento, nada é enviado.** Se publicar um fork, troque ou esvazie `PROJECT_KEY` em [`readLog.ts`](src/features/rivens/ocr/readLog.ts); vazia, o registro e o aviso somem.
 
 ## Como o roll vira nota
