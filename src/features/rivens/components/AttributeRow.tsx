@@ -3,6 +3,7 @@ import { useI18n } from '../../../i18n/index.ts';
 import { ATTRIBUTES } from '../data/attributes.ts';
 import { attributeName } from '../data/attributeNames.ts';
 import type { WeaponClass } from '../types/index.ts';
+import { rollLetter } from '../utils/roll.ts';
 import { isSignLocked, shownSign, toggleSign, typeValue, withoutSign, type EvaluatedEntry } from '../utils/draft.ts';
 
 interface Props {
@@ -33,7 +34,7 @@ export function AttributeRow({ entry, weaponClass, compact, onChange, onRemove, 
       <label htmlFor={`value-${slug}`} className="condensed text-lg leading-tight font-medium">
         {name}{' '}
         {!positive && <span className="inline-block text-sm font-normal text-ink-soft">{t.card.negative}</span>}{' '}
-        {compact && quality !== null && <span className="inline-block text-sm font-normal text-ink-soft @2xl:hidden">{Math.round(quality)}%</span>}
+        {compact && quality !== null && <span className="inline-block text-sm font-normal text-ink-soft @2xl:hidden">{rollLetter(quality)}, {Math.round(quality)}%</span>}
       </label>
       <div className={`flex h-11 rounded-md border bg-void ${issue ? 'border-hold' : 'border-line'}`}>
         {isSignLocked(slug, weaponClass) ? (
@@ -76,7 +77,9 @@ export function AttributeRow({ entry, weaponClass, compact, onChange, onRemove, 
             <span aria-hidden className="h-1.5 flex-1 overflow-hidden rounded-full bg-veil-high">
               {quality !== null && <span className={`block h-full min-w-1.5 rounded-full ${minus ? 'bg-burn' : 'bg-keep'} transition-[width] motion-reduce:transition-none`} style={{ width: `${quality}%` }} />}
             </span>
-            <span className="w-10 shrink-0 text-right font-semibold text-ink">{quality !== null && `${Math.round(quality)}%`}</span>
+            <span className="flex w-18 shrink-0 justify-between font-semibold text-ink">
+              {quality !== null && <><span>{rollLetter(quality)}</span><span>{Math.round(quality)}%</span></>}
+            </span>
           </div>
         )}
         {issue && <p role="status" className="text-hold">{t.issue[issue]}</p>}

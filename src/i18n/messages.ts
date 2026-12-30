@@ -1,5 +1,6 @@
 import type { EntryIssue } from '../features/rivens/utils/draft.ts';
 import type { VeiledType } from '../features/rivens/types/index.ts';
+import type { RollConfig } from '../features/rivens/utils/roll.ts';
 import type { Reason, Verdict } from '../features/rivens/utils/triage.ts';
 
 export type Lang = 'pt' | 'en';
@@ -59,6 +60,10 @@ const pt = {
     how: 'Como a nota é calculada', contribute: 'Código e contribuições no GitHub',
   },
   attributes: { title: 'Atributos', filter: 'Filtrar atributos', none: 'Nenhum atributo com esse nome', spliced: 'Splicing', full: 'O Riven já tem 4 atributos. Remova um para trocar.' },
+  ranges: {
+    title: 'Faixas possíveis', shape: 'Formato do Riven', rank: 'Rank', stat: 'Atributo', positive: 'Positivo', negative: 'Negativo', none: 'não existe', rare: 'raro',
+    shapes: { '3+1-': '3 positivos, 1 negativo', '3+': '3 positivos', '2+1-': '2 positivos, 1 negativo', '2+': '2 positivos' } as Record<RollConfig, string>,
+  },
   card: {
     pick: 'Escolha os atributos do Riven na lista.', one: 'Um Riven tem pelo menos 2 atributos positivos.', twoNegatives: 'Um Riven tem no máximo 1 atributo negativo. Confira os sinais.',
     fourPositives: 'Um Riven tem no máximo 3 positivos. Confira qual dos 4 é o negativo.',
@@ -75,6 +80,9 @@ const pt = {
     soFar: (n: number) => (n ? `${n} de 4:` : 'Nenhum atributo ainda. Escolha abaixo.'), expand: 'Ver tudo',
     inferredNegative: 'Lido como negativo: só assim os valores cabem. Confira na carta.',
     score: 'Nota do roll', pending: 'Preencha todos os valores para ver a nota.', fix: 'Corrija os valores marcados para ver a nota.', harmless: 'Negativo inofensivo',
+    letter: 'Letra de cada atributo: S a F', aboutLetter: 'Sobre a letra',
+    letterMeaning: 'Diz quão alto o valor saiu dentro da faixa possível. No negativo, S é a menor perda. Não diz se o atributo serve para a arma: isso está na nota do roll.',
+    copyLink: 'Copiar link', copied: 'Link copiado', copyFailed: 'Copie o endereço da página',
   },
   issue: {
     'invalid-number': 'Digite só o número, como 95.5.',
@@ -140,6 +148,10 @@ const en: Messages = {
     how: 'How the score works (in Portuguese)', contribute: 'Code and contributions on GitHub',
   },
   attributes: { title: 'Stats', filter: 'Filter stats', none: 'No stat with that name', spliced: 'Splicing', full: 'The Riven already has 4 stats. Remove one to swap.' },
+  ranges: {
+    title: 'Possible ranges', shape: 'Riven shape', rank: 'Rank', stat: 'Stat', positive: 'Positive', negative: 'Negative', none: 'none', rare: 'rare',
+    shapes: { '3+1-': '3 positive, 1 negative', '3+': '3 positive', '2+1-': '2 positive, 1 negative', '2+': '2 positive' },
+  },
   card: {
     pick: 'Pick the Riven stats from the list.', one: 'A Riven has at least 2 positive stats.', twoNegatives: 'A Riven has at most 1 negative stat. Check the signs.',
     fourPositives: 'A Riven has at most 3 positive stats. Check which of the 4 is the negative.',
@@ -153,6 +165,9 @@ const en: Messages = {
     soFar: (n) => (n ? `${n} of 4:` : 'No stats yet. Pick one below.'), expand: 'Show all',
     inferredNegative: 'Read as negative: the values only fit that way. Check the card.',
     score: 'Roll score', pending: 'Fill in every value to see the score.', fix: 'Fix the marked values to see the score.', harmless: 'Harmless negative',
+    letter: 'Letter for each stat: S to F', aboutLetter: 'About the letter',
+    letterMeaning: 'Shows how high the value landed within its possible range. On a negative, S is the smallest loss. It does not say whether the stat suits the weapon: the roll score does.',
+    copyLink: 'Copy link', copied: 'Link copied', copyFailed: 'Copy the page address',
   },
   issue: {
     'invalid-number': 'Type just the number, like 95.5.',

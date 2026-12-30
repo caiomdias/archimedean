@@ -35,6 +35,15 @@ export interface AttributeCheck extends AttributeRange {
   quality: number;
 }
 
+/** Nota mínima de cada letra, em qualidade de 0 a 100. É a escala da comunidade, em passos de 1% do valor central. */
+const LETTERS = [[97.5, 'S'], [87.5, 'A+'], [77.5, 'A'], [67.5, 'A-'], [57.5, 'B+'], [42.5, 'B'], [32.5, 'B-'], [22.5, 'C+'], [12.5, 'C'], [2.5, 'C-']] as const;
+export type RollLetter = (typeof LETTERS)[number][1] | 'F';
+
+/** Quão alto o valor saiu dentro da faixa. Não diz se o atributo serve para a arma. */
+export function rollLetter(quality: number): RollLetter {
+  return LETTERS.find(([min]) => quality >= min)?.[1] ?? 'F';
+}
+
 export function rollConfig(attributes: Pick<RivenAttribute, 'positive'>[]): RollConfig {
   const positives = attributes.filter((a) => a.positive).length;
   const negatives = attributes.length - positives;

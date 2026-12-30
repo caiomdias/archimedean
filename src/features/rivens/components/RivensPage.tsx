@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../../i18n/index.ts';
 import { attributeName } from '../data/attributeNames.ts';
 import type { RivenWeapon } from '../types/index.ts';
+import { rivenHash } from '../utils/link.ts';
 import { evaluateDraft, MAX_ATTRIBUTES, type DraftEntry } from '../utils/draft.ts';
 import type { ParsedRiven } from '../utils/parseText.ts';
 import { corrections, logCorrection } from '../ocr/readLog.ts';
 import { AttributeList } from './AttributeList.tsx';
 import { AttributeRow } from './AttributeRow.tsx';
+import { RangeTable } from './RangeTable.tsx';
 import { ReadLogNotice } from './ReadLogNotice.tsx';
 import { RivenCard } from './RivenCard.tsx';
 import { RivenInput } from './RivenInput.tsx';
@@ -106,12 +108,21 @@ function useCorrectionLog(readId: string | undefined, weapon: RivenWeapon, read:
   }, [readId, weapon, read]);
 }
 
+/** Deixa o endereço da página igual ao Riven aberto. A espera junta as teclas: o navegador limita trocas seguidas. */
+function useAddress(weapon: RivenWeapon, draft: DraftEntry[]) {
+  useEffect(() => {
+    const timer = setTimeout(() => history.replaceState(null, '', rivenHash(weapon, draft)), 300);
+    return () => clearTimeout(timer);
+  }, [weapon, draft]);
+}
+
 /** No toque, focar um campo abre o teclado por cima da lista. */
 const isTouch = () => matchMedia('(pointer: coarse)').matches;
 
 function Evaluator({ weapon, initialDraft, readId }: { weapon: RivenWeapon; initialDraft: DraftEntry[]; readId?: string }) {
   const [draft, setDraft] = useState(initialDraft);
   useCorrectionLog(readId, weapon, initialDraft, draft);
+  useAddress(weapon, draft);
   const [focusSlug, setFocusSlug] = useState<string | null>(null);
   const filterRef = useRef<HTMLInputElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -195,15 +206,18 @@ function Evaluator({ weapon, initialDraft, readId }: { weapon: RivenWeapon; init
             ))}
           </RivenCard>
         </div>
-        <AttributeList
-          weapon={weapon}
-          draft={draft}
-          filterRef={filterRef}
-          searching={searching}
-          onSearch={() => setSearching(true)}
-          onAdd={add}
-          onRemove={remove}
-        />
+        <div>
+          <AttributeList
+            weapon={weapon}
+            draft={draft}
+            filterRef={filterRef}
+            searching={searching}
+            onSearch={() => setSearching(true)}
+            onAdd={add}
+            onRemove={remove}
+          />
+          <RangeTable weapon={weapon} />
+        </div>
       </div>
     </div>
   );

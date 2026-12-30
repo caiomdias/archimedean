@@ -4,6 +4,9 @@ Ferramentas de fã para Warframe. O nome vem dos Archimedeans, os cientistas dos
 
 Uso: digite o nome do Riven, marque os atributos na lista e digite os valores. Funciona só com o teclado (`Enter` avança). Vale para qualquer Riven: primária, secundária, corpo a corpo, archgun, Zaw, Kitgun e arma de companheiro. Digite `velado` para ver o preço dos Rivens velados, por tipo. O mesmo campo aceita o texto do Riven, como `Akarius 144.7Multi 104.5Viral -94.3StatusD`, e colar funciona em qualquer ponto da tela. Dá para colar ou escolher um print do card: o app lê os valores, preenche a carta e você confere.
 
+- **Faixas possíveis**, abaixo da lista de atributos, mostra o mínimo e o máximo de cada atributo da arma, por formato e rank.
+- **Copiar link** gera um endereço que abre o mesmo Riven. Os valores ficam depois do `#`, parte que o navegador não envia ao servidor.
+
 Para usar: https://caiomdias.github.io/archimedean/
 
 ## Arquitetura
@@ -40,6 +43,7 @@ Só a leitura de print gera registro. Serve para achar e corrigir erros do leito
 ![Exemplo com uma Kuva Bramma: o valor é comparado com a faixa possível, cada atributo soma ou desconta pontos conforme o peso, e o total de 74 dá letra A](docs/nota.svg)
 
 - **A porcentagem é regra do jogo.** Faixa = `base × 1,2 × multiplicador × (0,9 a 1,1)`, no rank 8; nos outros, vale a fração `(rank + 1) / 9`. O multiplicador depende de quantos positivos e negativos o Riven tem. Entre 97% e 100% dos valores de anúncios reais, conforme a classe, caem na faixa calculada (dezembro de 2026).
+- **A letra de cada atributo, de S a F, só resume a porcentagem.** S a partir de 97,5%, B no meio, F abaixo de 2,5%. É a escala que a comunidade usa, e é diferente da nota do roll: um S em zoom continua valendo pouco.
 - **Dano físico raro é aviso, não erro.** Arma com menos de 25% de um dano físico normalmente não recebe esse atributo ([wiki](https://wiki.warframe.com/w/Riven_Mods)). O app olha cada ataque e variante; Zaw e Kitgun ficam de fora.
 - **A nota é opinião deste projeto.** 100 é um Riven perfeito: três positivos de peso máximo, no melhor valor, com um negativo que não atrapalha.
 - **Peso maior:** Tiro Múltiplo, Alcance em corpo a corpo, e crítico quando a arma tem crítico base alto. **Peso menor:** zoom, recuo e afins.

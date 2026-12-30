@@ -2,6 +2,8 @@ import { Languages, Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { RivenInput } from '../features/rivens/components/RivenInput.tsx';
 import { RivensPage, type Session } from '../features/rivens/components/RivensPage.tsx';
+import { WEAPONS } from '../features/rivens/data/weapons.ts';
+import { readRivenHash } from '../features/rivens/utils/link.ts';
 import { LangContext, type Lang } from '../i18n/index.ts';
 import { MESSAGES } from '../i18n/messages.ts';
 import type { AppModule } from './modules.ts';
@@ -11,16 +13,36 @@ import { useStoredState } from './useStoredState.ts';
 
 const ICON_BUTTON = 'flex h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 rounded-md px-2 text-ink-soft hover:text-ink';
 
+/** Riven que veio num link. */
+function linkedSession(): Session | null {
+  const linked = readRivenHash(location.hash, WEAPONS);
+  return linked && { id: Date.now(), ...linked, reading: null, text: '' };
+}
+
 export function App() {
   const [lang, setLang] = useStoredState<Lang>('lang', 'pt', ['pt', 'en']);
   const [theme, setTheme] = useStoredState<'dark' | 'light'>('theme', 'dark', ['dark', 'light']);
   const [collapsed, setCollapsed] = useStoredState<boolean>('sidebar', false, [true, false]);
   const [module, setModule] = useState<AppModule['id']>('rivens');
-  const [session, setSession] = useState<Session | null>(null);
+  const [session, setSession] = useState<Session | null>(linkedSession);
   const t = MESSAGES[lang];
 
   useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);
   useEffect(() => { document.documentElement.lang = t.locale; }, [t]);
+
+  // Colar outro link na mesma aba só muda o fim do endereço, sem recarregar a página.
+  useEffect(() => {
+    const onHashChange = () => {
+      const linked = linkedSession();
+      if (linked) { setModule('rivens'); setSession(linked); }
+    };
+    addEventListener('hashchange', onHashChange);
+    return () => removeEventListener('hashchange', onHashChange);
+  }, []);
+  // Riven velado não tem link: sem isso, o endereço ficaria com o Riven anterior.
+  useEffect(() => {
+    if (session?.weapon === null) history.replaceState(null, '', location.pathname + location.search);
+  }, [session]);
 
   return (
     <LangContext value={lang}>
