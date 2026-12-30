@@ -4,7 +4,7 @@ const WFCD = 'https://raw.githubusercontent.com/WFCD/warframe-items/master/data/
 export const WEEKLY_URL = 'https://www-static.warframe.com/repos/weeklyRivensPC.json';
 export const WEAPONS_URL = 'https://api.warframe.market/v2/riven/weapons';
 export const AUCTIONS_URL = 'https://api.warframe.market/v1/auctions/search?type=riven&sort_by=price_asc&weapon_url_name=';
-export const WFCD_WEAPON_URLS = ['Primary', 'Secondary', 'Melee', 'Arch-Gun'].map((f) => `${WFCD}/${f}.json`);
+export const WFCD_WEAPON_URLS = ['Primary', 'Secondary', 'Melee', 'Arch-Gun', 'SentinelWeapons'].map((f) => `${WFCD}/${f}.json`);
 export const WFCD_MISC_URL = `${WFCD}/Misc.json`;
 
 export async function get(url: string): Promise<Response> {

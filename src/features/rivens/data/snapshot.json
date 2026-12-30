@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:21:59.085Z",
+ "generatedAt": "2026-12-30T13:25:11.788Z",
  "pricesAt": "2026-12-28T01:00:03.000Z",
  "platform": "pc",
  "weapons": [
@@ -224,9 +224,13 @@
    "name": "Akaten",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.15,
+   "physical": {
+    "impact": 0,
+    "puncture": 0.5,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 375,
     "min": 50,
@@ -904,9 +908,13 @@
    "name": "Artax",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.02,
+   "statusChance": 0.35,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 20,
     "min": 5,
@@ -1241,9 +1249,13 @@
    "name": "Batoten",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.15,
+   "physical": {
+    "impact": 0.5,
+    "puncture": 0.5,
+    "slash": 0
+   },
    "unrolled": {
     "median": 150,
     "min": 5,
@@ -1603,9 +1615,13 @@
    "name": "Burst Laser",
    "weaponClass": "pistol",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.2,
+   "statusChance": 0.15,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.85,
+    "slash": 0.05
+   },
    "unrolled": {
     "median": 40,
     "min": 10,
@@ -2258,9 +2274,13 @@
    "name": "Cryotra",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.1,
+   "physical": {
+    "impact": 1,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 15,
     "min": 10,
@@ -2535,9 +2555,13 @@
    "name": "Deconstructor",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0,
+   "statusChance": 0.25,
+   "physical": {
+    "impact": 1,
+    "puncture": 1,
+    "slash": 1
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -2662,9 +2686,13 @@
    "name": "Deth Machine Rifle",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.04,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.05,
+    "slash": 0.85
+   },
    "unrolled": {
     "median": 20,
     "min": 10,
@@ -4599,9 +4627,13 @@
    "name": "Helstrum",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.05,
+   "statusChance": 0.3,
+   "physical": {
+    "impact": 0.55,
+    "puncture": 0.45,
+    "slash": 0
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -5689,9 +5721,13 @@
    "name": "Lacerten",
    "weaponClass": "melee",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.15,
+   "physical": {
+    "impact": 0.5,
+    "puncture": 0,
+    "slash": 0.5
+   },
    "unrolled": {
     "median": 346.5,
     "min": 2,
@@ -5793,9 +5829,13 @@
    "name": "Laser Rifle",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.17,
+   "statusChance": 0.075,
+   "physical": {
+    "impact": 0.1,
+    "puncture": 0.8,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 30,
     "min": 10,
@@ -6292,9 +6332,13 @@
    "name": "Multron",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.15,
+   "statusChance": 0.22,
+   "physical": {
+    "impact": 0,
+    "puncture": 1,
+    "slash": 0
+   },
    "unrolled": {
     "median": 14,
     "min": 8,
@@ -8945,9 +8989,13 @@
    "name": "Stinger",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.025,
+   "statusChance": 0.2,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 10,
     "min": 5,
@@ -9151,9 +9199,13 @@
    "name": "Sweeper",
    "weaponClass": "shotgun",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.1,
+   "statusChance": 0.05,
+   "physical": {
+    "impact": 0.85,
+    "puncture": 0.05,
+    "slash": 0.1
+   },
    "unrolled": {
     "median": 19.5,
     "min": 9,
@@ -9363,9 +9415,13 @@
    "name": "Tazicor",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.05,
+   "statusChance": 0.25,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 50,
     "min": 10,
@@ -10417,9 +10473,13 @@
    "name": "Verglas",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.14,
+   "statusChance": 0.36,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 335,
     "min": 80,
@@ -10669,9 +10729,13 @@
    "name": "Vulcax",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.2,
+   "statusChance": 0.1,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 11.5,
     "min": 10,
@@ -10719,9 +10783,13 @@
    "name": "Vulklok",
    "weaponClass": "rifle",
    "incarnon": false,
-   "critChance": null,
-   "statusChance": null,
-   "physical": null,
+   "critChance": 0.35,
+   "statusChance": 0.25,
+   "physical": {
+    "impact": 0,
+    "puncture": 0,
+    "slash": 0
+   },
    "unrolled": {
     "median": 17,
     "min": 10,

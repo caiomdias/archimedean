@@ -32,6 +32,12 @@ describe('snapshot', () => {
     expect(find('tombfinger')?.physical).toBeNull();
   });
 
+  it('traz crítico e status das armas de companheiro', () => {
+    // 36% é da Verglas Prime, a maior entre as variantes.
+    expect(find('verglas')).toMatchObject({ critChance: 0.14, statusChance: 0.36 });
+    expect(find('akaten')?.statusChance).toBe(0.15);
+  });
+
   it('deixa crítico e status sem dado em arma montada em peças', () => {
     for (const slug of ['ooltha', 'plague_kripath', 'tombfinger']) {
       expect(find(slug), slug).toMatchObject({ critChance: null, statusChance: null });
